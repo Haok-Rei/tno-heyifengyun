@@ -1,0 +1,162 @@
+[
+  {
+    "key": "democratic_group",
+    "source": "art/美术素材/国家精神写实20261108/S_ballot.png",
+    "texture": "gfx/interface/ideology_emblems/democratic.dds"
+  },
+  {
+    "key": "conservatism",
+    "source": "art/美术素材/高清主体20261108/C_parliament.png",
+    "texture": "gfx/interface/heyi_ideology_variants/conservatism.dds"
+  },
+  {
+    "key": "liberalism",
+    "source": "art/美术素材/国家精神写实20261108/S_torch.png",
+    "texture": "gfx/interface/heyi_ideology_variants/liberalism.dds"
+  },
+  {
+    "key": "socialism",
+    "source": "art/美术素材/国家精神写实20261108/S_handshake.png",
+    "texture": "gfx/interface/heyi_ideology_variants/socialism.dds"
+  },
+  {
+    "key": "populism",
+    "source": "art/美术素材/国家精神写实20261108/S_radio.png",
+    "texture": "gfx/interface/heyi_ideology_variants/populism.dds"
+  },
+  {
+    "key": "communism_group",
+    "source": "art/美术素材/高清主体20261108/C_hand.png",
+    "texture": "gfx/interface/ideology_emblems/communism.dds"
+  },
+  {
+    "key": "marxism",
+    "source": "art/美术素材/国家精神写实20261108/S_book.png",
+    "texture": "gfx/interface/heyi_ideology_variants/marxism.dds"
+  },
+  {
+    "key": "leninism",
+    "source": "art/美术素材/高清主体20261108/C_factory.png",
+    "texture": "gfx/interface/heyi_ideology_variants/leninism.dds"
+  },
+  {
+    "key": "stalinism",
+    "source": "art/美术素材/高清主体20261108/C_gear.png",
+    "texture": "gfx/interface/heyi_ideology_variants/stalinism.dds"
+  },
+  {
+    "key": "anti_revisionism",
+    "source": "art/美术素材/国家精神写实20261108/S_toad.png",
+    "texture": "gfx/interface/heyi_ideology_variants/anti_revisionism.dds"
+  },
+  {
+    "key": "anarchist_communism",
+    "source": "art/美术素材/国家精神写实20261108/S_torch.png",
+    "texture": "gfx/interface/heyi_ideology_variants/anarchist_communism.dds"
+  },
+  {
+    "key": "buddhist_socialism",
+    "source": "art/美术素材/国家精神写实20261108/Moon.png",
+    "texture": "gfx/interface/heyi_ideology_variants/buddhist_socialism.dds"
+  },
+  {
+    "key": "fascism_group",
+    "source": "art/美术素材/高清主体20261108/C_helmet.png",
+    "texture": "gfx/interface/ideology_emblems/fascism.dds"
+  },
+  {
+    "key": "nazism",
+    "source": "art/美术素材/高清主体20261108/C_handcuffs.png",
+    "texture": "gfx/interface/heyi_ideology_variants/nazism.dds"
+  },
+  {
+    "key": "gen_nazism",
+    "source": "art/美术素材/高清主体20261108/C_search.png",
+    "texture": "gfx/interface/heyi_ideology_variants/gen_nazism.dds"
+  },
+  {
+    "key": "fascism_ideology",
+    "source": "art/美术素材/高清主体20261108/C_soldier.png",
+    "texture": "gfx/interface/heyi_ideology_variants/fascism_ideology.dds"
+  },
+  {
+    "key": "falangism",
+    "source": "art/美术素材/国家精神写实20261108/S_shield.png",
+    "texture": "gfx/interface/heyi_ideology_variants/falangism.dds"
+  },
+  {
+    "key": "rexism",
+    "source": "art/美术素材/国家精神写实20261108/Padlock.png",
+    "texture": "gfx/interface/heyi_ideology_variants/rexism.dds"
+  },
+  {
+    "key": "emperor_fascism",
+    "source": "art/美术素材/高清主体20261108/C_house.png",
+    "texture": "gfx/interface/heyi_ideology_variants/emperor_fascism.dds"
+  },
+  {
+    "key": "neutrality_group",
+    "source": "art/美术素材/高清主体20261108/C_house.png",
+    "texture": "gfx/interface/ideology_emblems/neutrality.dds"
+  },
+  {
+    "key": "despotism",
+    "source": "art/美术素材/国家精神写实20261108/Padlock.png",
+    "texture": "gfx/interface/heyi_ideology_variants/despotism.dds"
+  },
+  {
+    "key": "oligarchism",
+    "source": "art/美术素材/国家精神写实20261108/Briefcase.png",
+    "texture": "gfx/interface/heyi_ideology_variants/oligarchism.dds"
+  },
+  {
+    "key": "anarchism",
+    "source": "art/美术素材/国家精神写实20261108/S_torch.png",
+    "texture": "gfx/interface/heyi_ideology_variants/anarchism.dds"
+  },
+  {
+    "key": "moderatism",
+    "source": "art/美术素材/国家精神写实20261108/S_scales.png",
+    "texture": "gfx/interface/heyi_ideology_variants/moderatism.dds"
+  },
+  {
+    "key": "centrism",
+    "source": "art/美术素材/国家精神写实20261108/S_clock.png",
+    "texture": "gfx/interface/heyi_ideology_variants/centrism.dds"
+  },
+  {
+    "key": "japan_militarism_ideology",
+    "source": "art/美术素材/高清主体20261108/C_helmet.png",
+    "texture": "gfx/interface/heyi_ideology_variants/japan_militarism_ideology.dds"
+  },
+  {
+    "key": "anarcho_capitalism_group",
+    "source": "art/美术素材/国家精神写实20261108/S_coin.png",
+    "texture": "gfx/interface/ideology_emblems/anarcho_capitalism.dds"
+  },
+  {
+    "key": "heyi_anarcho_capitalism",
+    "source": "art/美术素材/国家精神写实20261108/Briefcase.png",
+    "texture": "gfx/interface/heyi_ideology_variants/heyi_anarcho_capitalism.dds"
+  },
+  {
+    "key": "deconstructivism_group",
+    "source": "art/美术素材/国家精神写实20261108/S_projector.png",
+    "texture": "gfx/interface/ideology_emblems/deconstructivism.dds"
+  },
+  {
+    "key": "heyi_deconstructivism",
+    "source": "art/美术素材/国家精神写实20261108/Moon.png",
+    "texture": "gfx/interface/heyi_ideology_variants/heyi_deconstructivism.dds"
+  },
+  {
+    "key": "test_taking_group",
+    "source": "art/美术素材/国家精神写实20261108/S_exam.png",
+    "texture": "gfx/interface/ideology_emblems/test_taking.dds"
+  },
+  {
+    "key": "heyi_test_taking",
+    "source": "art/美术素材/国家精神写实20261108/S_book.png",
+    "texture": "gfx/interface/heyi_ideology_variants/heyi_test_taking.dds"
+  }
+]

@@ -135,7 +135,7 @@ export default function LeftSidebar({ state, hireAdvisor, dismissAdvisor, cancel
                 }
               >
                 <div className="nation-faction-row" style={{ '--faction-accent': s.color, '--faction-share': `${s.percentage}%` } as React.CSSProperties}>
-                  <span className="nation-faction-swatch" />
+                  <img className="nation-faction-emblem" src={`${import.meta.env.BASE_URL}ideology/${s.key}.png`} alt="" />
                   <span className="nation-faction-name">{s.dossier.name}</span>
                   <strong>{s.percentage.toFixed(0)}%</strong>
                 </div>

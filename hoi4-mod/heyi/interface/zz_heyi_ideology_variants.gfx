@@ -1,0 +1,27 @@
+spriteTypes = {
+    spriteType = { name = "GFX_ideology_conservatism" texturefile = "gfx/interface/heyi_ideology_variants/conservatism.dds" }
+    spriteType = { name = "GFX_ideology_liberalism" texturefile = "gfx/interface/heyi_ideology_variants/liberalism.dds" }
+    spriteType = { name = "GFX_ideology_socialism" texturefile = "gfx/interface/heyi_ideology_variants/socialism.dds" }
+    spriteType = { name = "GFX_ideology_populism" texturefile = "gfx/interface/heyi_ideology_variants/populism.dds" }
+    spriteType = { name = "GFX_ideology_marxism" texturefile = "gfx/interface/heyi_ideology_variants/marxism.dds" }
+    spriteType = { name = "GFX_ideology_leninism" texturefile = "gfx/interface/heyi_ideology_variants/leninism.dds" }
+    spriteType = { name = "GFX_ideology_stalinism" texturefile = "gfx/interface/heyi_ideology_variants/stalinism.dds" }
+    spriteType = { name = "GFX_ideology_anti_revisionism" texturefile = "gfx/interface/heyi_ideology_variants/anti_revisionism.dds" }
+    spriteType = { name = "GFX_ideology_anarchist_communism" texturefile = "gfx/interface/heyi_ideology_variants/anarchist_communism.dds" }
+    spriteType = { name = "GFX_ideology_buddhist_socialism" texturefile = "gfx/interface/heyi_ideology_variants/buddhist_socialism.dds" }
+    spriteType = { name = "GFX_ideology_nazism" texturefile = "gfx/interface/heyi_ideology_variants/nazism.dds" }
+    spriteType = { name = "GFX_ideology_gen_nazism" texturefile = "gfx/interface/heyi_ideology_variants/gen_nazism.dds" }
+    spriteType = { name = "GFX_ideology_fascism_ideology" texturefile = "gfx/interface/heyi_ideology_variants/fascism_ideology.dds" }
+    spriteType = { name = "GFX_ideology_falangism" texturefile = "gfx/interface/heyi_ideology_variants/falangism.dds" }
+    spriteType = { name = "GFX_ideology_rexism" texturefile = "gfx/interface/heyi_ideology_variants/rexism.dds" }
+    spriteType = { name = "GFX_ideology_emperor_fascism" texturefile = "gfx/interface/heyi_ideology_variants/emperor_fascism.dds" }
+    spriteType = { name = "GFX_ideology_despotism" texturefile = "gfx/interface/heyi_ideology_variants/despotism.dds" }
+    spriteType = { name = "GFX_ideology_oligarchism" texturefile = "gfx/interface/heyi_ideology_variants/oligarchism.dds" }
+    spriteType = { name = "GFX_ideology_anarchism" texturefile = "gfx/interface/heyi_ideology_variants/anarchism.dds" }
+    spriteType = { name = "GFX_ideology_moderatism" texturefile = "gfx/interface/heyi_ideology_variants/moderatism.dds" }
+    spriteType = { name = "GFX_ideology_centrism" texturefile = "gfx/interface/heyi_ideology_variants/centrism.dds" }
+    spriteType = { name = "GFX_ideology_japan_militarism_ideology" texturefile = "gfx/interface/heyi_ideology_variants/japan_militarism_ideology.dds" }
+    spriteType = { name = "GFX_ideology_heyi_anarcho_capitalism" texturefile = "gfx/interface/heyi_ideology_variants/heyi_anarcho_capitalism.dds" }
+    spriteType = { name = "GFX_ideology_heyi_deconstructivism" texturefile = "gfx/interface/heyi_ideology_variants/heyi_deconstructivism.dds" }
+    spriteType = { name = "GFX_ideology_heyi_test_taking" texturefile = "gfx/interface/heyi_ideology_variants/heyi_test_taking.dds" }
+}
