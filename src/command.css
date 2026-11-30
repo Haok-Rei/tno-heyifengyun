@@ -236,6 +236,7 @@ button:focus-visible,summary:focus-visible,[role=button]:focus-visible { outline
 @media(max-width:600px) {
   .game-workspace,.game-workspace.has-government,.game-workspace.has-decisions,.game-workspace.has-government.has-decisions { grid-template-columns:47px minmax(0,1fr); }
   .game-workspace.has-government.has-decisions { grid-template-rows:minmax(260px,1fr) minmax(125px,20vh) minmax(125px,20vh); grid-template-areas:'rail map' 'rail decisions' 'rail government'; }
+  .game-workspace.has-government:not(.has-decisions) { grid-template-rows:minmax(0,1fr) minmax(265px,42vh); }
   .game-workspace .government-drawer { left:auto; }
   .district-window { width:min(320px,calc(100% - 52px)); height:min(470px,calc(100% - 50px)); }
   .rail-feature-list button { min-height:44px; font-size:8px; }

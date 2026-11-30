@@ -4,15 +4,40 @@ scripted_gui = {
         parent_window_token = politics_tab
         window_name = "heyi_ruling_badge"
         triggers = {
-            communism_badge_visible = { has_government = communism NOT = { has_country_leader = { character = HEF_story_wang ruling_only = yes } } }
-            fascism_badge_visible = { has_government = fascism NOT = { has_country_leader = { character = HEF_route_yang ruling_only = yes } } }
-            democratic_badge_visible = { has_government = democratic }
-            neutrality_badge_visible = { has_government = neutrality }
-            anarcho_capitalism_badge_visible = { has_government = anarcho_capitalism }
-            deconstructivism_badge_visible = { has_government = deconstructivism }
-            test_taking_badge_visible = { has_government = test_taking }
+            conservatism_badge_visible = { has_government = democratic has_country_leader_ideology = conservatism }
+            liberalism_badge_visible = { has_government = democratic has_country_leader_ideology = liberalism }
+            socialism_badge_visible = { has_government = democratic has_country_leader_ideology = socialism }
+            populism_badge_visible = { has_government = democratic has_country_leader_ideology = populism }
+            democratic_badge_visible = { has_government = democratic NOR = { has_country_leader_ideology = conservatism has_country_leader_ideology = liberalism has_country_leader_ideology = socialism has_country_leader_ideology = populism } }
             red_toad_badge_visible = { has_government = communism has_country_leader = { character = HEF_story_wang ruling_only = yes } }
+            marxism_badge_visible = { has_government = communism NOT = { has_country_leader = { character = HEF_story_wang ruling_only = yes } } has_country_leader_ideology = marxism }
+            leninism_badge_visible = { has_government = communism NOT = { has_country_leader = { character = HEF_story_wang ruling_only = yes } } has_country_leader_ideology = leninism }
+            stalinism_badge_visible = { has_government = communism NOT = { has_country_leader = { character = HEF_story_wang ruling_only = yes } } has_country_leader_ideology = stalinism }
+            anti_revisionism_badge_visible = { has_government = communism NOT = { has_country_leader = { character = HEF_story_wang ruling_only = yes } } has_country_leader_ideology = anti_revisionism }
+            anarchist_communism_badge_visible = { has_government = communism NOT = { has_country_leader = { character = HEF_story_wang ruling_only = yes } } has_country_leader_ideology = anarchist_communism }
+            buddhist_socialism_badge_visible = { has_government = communism NOT = { has_country_leader = { character = HEF_story_wang ruling_only = yes } } has_country_leader_ideology = buddhist_socialism }
+            communism_badge_visible = { has_government = communism NOT = { has_country_leader = { character = HEF_story_wang ruling_only = yes } } NOR = { has_country_leader_ideology = marxism has_country_leader_ideology = leninism has_country_leader_ideology = stalinism has_country_leader_ideology = anti_revisionism has_country_leader_ideology = anarchist_communism has_country_leader_ideology = buddhist_socialism } }
             teacher_rod_badge_visible = { has_government = fascism has_country_leader = { character = HEF_route_yang ruling_only = yes } }
+            nazism_badge_visible = { has_government = fascism NOT = { has_country_leader = { character = HEF_route_yang ruling_only = yes } } has_country_leader_ideology = nazism }
+            gen_nazism_badge_visible = { has_government = fascism NOT = { has_country_leader = { character = HEF_route_yang ruling_only = yes } } has_country_leader_ideology = gen_nazism }
+            fascism_ideology_badge_visible = { has_government = fascism NOT = { has_country_leader = { character = HEF_route_yang ruling_only = yes } } has_country_leader_ideology = fascism_ideology }
+            falangism_badge_visible = { has_government = fascism NOT = { has_country_leader = { character = HEF_route_yang ruling_only = yes } } has_country_leader_ideology = falangism }
+            rexism_badge_visible = { has_government = fascism NOT = { has_country_leader = { character = HEF_route_yang ruling_only = yes } } has_country_leader_ideology = rexism }
+            emperor_fascism_badge_visible = { has_government = fascism NOT = { has_country_leader = { character = HEF_route_yang ruling_only = yes } } has_country_leader_ideology = emperor_fascism }
+            fascism_badge_visible = { has_government = fascism NOT = { has_country_leader = { character = HEF_route_yang ruling_only = yes } } NOR = { has_country_leader_ideology = nazism has_country_leader_ideology = gen_nazism has_country_leader_ideology = fascism_ideology has_country_leader_ideology = falangism has_country_leader_ideology = rexism has_country_leader_ideology = emperor_fascism } }
+            despotism_badge_visible = { has_government = neutrality has_country_leader_ideology = despotism }
+            oligarchism_badge_visible = { has_government = neutrality has_country_leader_ideology = oligarchism }
+            anarchism_badge_visible = { has_government = neutrality has_country_leader_ideology = anarchism }
+            moderatism_badge_visible = { has_government = neutrality has_country_leader_ideology = moderatism }
+            centrism_badge_visible = { has_government = neutrality has_country_leader_ideology = centrism }
+            japan_militarism_ideology_badge_visible = { has_government = neutrality has_country_leader_ideology = japan_militarism_ideology }
+            neutrality_badge_visible = { has_government = neutrality NOR = { has_country_leader_ideology = despotism has_country_leader_ideology = oligarchism has_country_leader_ideology = anarchism has_country_leader_ideology = moderatism has_country_leader_ideology = centrism has_country_leader_ideology = japan_militarism_ideology } }
+            heyi_anarcho_capitalism_badge_visible = { has_government = anarcho_capitalism has_country_leader_ideology = heyi_anarcho_capitalism }
+            anarcho_capitalism_badge_visible = { has_government = anarcho_capitalism NOR = { has_country_leader_ideology = heyi_anarcho_capitalism } }
+            heyi_deconstructivism_badge_visible = { has_government = deconstructivism has_country_leader_ideology = heyi_deconstructivism }
+            deconstructivism_badge_visible = { has_government = deconstructivism NOR = { has_country_leader_ideology = heyi_deconstructivism } }
+            heyi_test_taking_badge_visible = { has_government = test_taking has_country_leader_ideology = heyi_test_taking }
+            test_taking_badge_visible = { has_government = test_taking NOR = { has_country_leader_ideology = heyi_test_taking } }
         }
     }
 }

@@ -1,4 +1,5 @@
 spriteTypes = {
     spriteType = { name = "GFX_heyi_badge_red_toad" texturefile = "gfx/interface/ideology_emblems/red_toad.dds" }
     spriteType = { name = "GFX_heyi_badge_teacher_rod" texturefile = "gfx/interface/ideology_emblems/teacher_rod.dds" }
+    spriteType = { name = "GFX_heyi_badge_plaque" texturefile = "gfx/interface/ideology_emblems/plaque.dds" }
 }

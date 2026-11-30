@@ -127,3 +127,4 @@
   .event-choice-list { max-height:34dvh; }
 }
 @media (prefers-reduced-motion:reduce) { .event-choice-wrap button { transition:none; } }
+.event-photo-switch { display:block; width:100%; padding:3px 6px; color:#d9cfb4; background:#242a29; font-size:11px; text-align:center; }

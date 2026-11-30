@@ -29,7 +29,8 @@ export function Preview({anchor, children, width = 310, delay = 140, side, point
       const x = preferRight ? (right + el.offsetWidth <= innerWidth - 8 ? right : left) : (left >= 8 ? left : right);
       const credits = anchor.matches('.start-credits-trigger');
       const dockX = credits ? (left >= 8 ? left : rect.right-el.offsetWidth) : x;
-      const dockY = credits ? rect.bottom - el.offsetHeight : rect.top;
+      const plaqueAbove = anchor.querySelector('.nation-ruling-plaque') && left < 8 && right + el.offsetWidth > innerWidth - 8;
+      const dockY = plaqueAbove ? rect.top - el.offsetHeight - 6 : credits ? rect.bottom - el.offsetHeight : rect.top;
       el.style.left = Math.max(8, Math.min(point ? rect.left+point.x+14 : dockX, innerWidth-el.offsetWidth-8))+'px';
       el.style.top = Math.max(8, Math.min(point ? rect.top+point.y+14 : dockY, innerHeight-el.offsetHeight-8))+'px';
     }
