@@ -1,0 +1,16 @@
+guiTypes = {
+    containerWindowType = {
+        name = "heyi_ruling_badge"
+        position = { x = 240 y = 310 }
+        size = { width = 28 height = 28 }
+        iconType = { name = "communism_badge" spriteType = "GFX_ideology_communism_group" scale = 0.40 }
+        iconType = { name = "fascism_badge" spriteType = "GFX_ideology_fascism_group" scale = 0.40 }
+        iconType = { name = "democratic_badge" spriteType = "GFX_ideology_democratic_group" scale = 0.40 }
+        iconType = { name = "neutrality_badge" spriteType = "GFX_ideology_neutrality_group" scale = 0.40 }
+        iconType = { name = "anarcho_capitalism_badge" spriteType = "GFX_ideology_anarcho_capitalism_group" scale = 0.40 }
+        iconType = { name = "deconstructivism_badge" spriteType = "GFX_ideology_deconstructivism_group" scale = 0.40 }
+        iconType = { name = "test_taking_badge" spriteType = "GFX_ideology_test_taking_group" scale = 0.40 }
+        iconType = { name = "red_toad_badge" spriteType = "GFX_heyi_badge_red_toad" scale = 0.40 }
+        iconType = { name = "teacher_rod_badge" spriteType = "GFX_heyi_badge_teacher_rod" scale = 0.40 }
+    }
+}

@@ -79,6 +79,10 @@ export default function LeftSidebar({ state, hireAdvisor, dismissAdvisor, cancel
 
   const conicGradient = totalIdeology > 0 ? `conic-gradient(${pieSegments.map(s => `${s.color} ${s.startAngle}% ${s.startAngle + s.percentage}%`).join(', ')})` : '#394144';
   const leadingFaction = pieSegments[0];
+  const rulingKey = state.leader.ideology;
+  const rulingFaction = FACTION_COLORS[rulingKey] && getFactionDossier(state, rulingKey);
+  const rulingEmblem = rulingKey === 'radical_socialism' && state.leader.name === '王照凯' ? 'red_toad'
+    : rulingKey === 'reactionary' && state.leader.name === '杨玉乐' ? 'teacher_rod' : rulingKey;
   const heyiLight = getHeyiLightSnapshot(state);
   const activeFocusNode = getFocusNodes(state.currentFocusTree).find(node => node.id === state.activeFocus?.id);
 
@@ -113,7 +117,7 @@ export default function LeftSidebar({ state, hireAdvisor, dismissAdvisor, cancel
           <div className="nation-ideology-chart" role="img" aria-label={`意识形态分布；最大派系为${leadingFaction?.dossier.name ?? '未知'}，占${leadingFaction?.percentage.toFixed(0) ?? 0}%`}>
             <div className="nation-ideology-ring" style={{ background: conicGradient }} />
           </div>
-          <div className="nation-ideology-lead"><span>最大势力</span><strong>{leadingFaction?.dossier.name ?? '未知'}</strong><em>{leadingFaction?.percentage.toFixed(0) ?? 0}%</em></div>
+          <div className="nation-ideology-lead"> {rulingFaction && <img className="nation-ruling-emblem" src={`${import.meta.env.BASE_URL}ideology/${rulingEmblem}.png`} alt={`当前意识形态：${rulingFaction.name}`} title={`当前意识形态：${rulingFaction.name}`} />}<span>最大势力</span><strong>{leadingFaction?.dossier.name ?? '未知'}</strong><em>{leadingFaction?.percentage.toFixed(0) ?? 0}%</em></div>
         </div>
         <div className="nation-ideology-list">
             {pieSegments.map(s => (

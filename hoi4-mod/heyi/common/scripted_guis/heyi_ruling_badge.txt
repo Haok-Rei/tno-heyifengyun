@@ -1,0 +1,18 @@
+scripted_gui = {
+    heyi_ruling_badge = {
+        context_type = player_context
+        parent_window_token = politics_tab
+        window_name = "heyi_ruling_badge"
+        triggers = {
+            communism_badge_visible = { has_government = communism NOT = { has_country_leader = { character = HEF_story_wang ruling_only = yes } } }
+            fascism_badge_visible = { has_government = fascism NOT = { has_country_leader = { character = HEF_route_yang ruling_only = yes } } }
+            democratic_badge_visible = { has_government = democratic }
+            neutrality_badge_visible = { has_government = neutrality }
+            anarcho_capitalism_badge_visible = { has_government = anarcho_capitalism }
+            deconstructivism_badge_visible = { has_government = deconstructivism }
+            test_taking_badge_visible = { has_government = test_taking }
+            red_toad_badge_visible = { has_government = communism has_country_leader = { character = HEF_story_wang ruling_only = yes } }
+            teacher_rod_badge_visible = { has_government = fascism has_country_leader = { character = HEF_route_yang ruling_only = yes } }
+        }
+    }
+}

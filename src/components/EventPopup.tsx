@@ -26,6 +26,8 @@ export default function EventPopup({ event:incomingEvent, onConfirm, date, state
   const titleId = useId();
   const previewId = useId();
   const news = getEventPresentation(event) === 'news';
+  const eventSeal = ({ story_3: 'red_toad', story_4: 'red_toad',
+    phase1_yang_studio: 'teacher_rod', yang_yule_fake_teaching_skills: 'teacher_rod' } as Record<string, string>)[event.id];
   const submitted = event.campusSituation?.channel === 'document' || event.id.startsWith('yang_desk_');
   const kind = news ? '合一新闻网' : submitted ? '来件批阅' : '校园纪事';
   const newsSection = event.id.startsWith('bill_') ? '代表大会' : event.id.startsWith('jidi_') ? '校园经营'
@@ -78,7 +80,7 @@ export default function EventPopup({ event:incomingEvent, onConfirm, date, state
       </header>
       <div className="event-heading">
         {news && <div className="event-dateline"><span className="event-news-section">{newsSection}</span><span className="event-news-edition">HEFEI · CAMPUS NEWS</span><time>{dateText}</time></div>}
-        <h2 id={titleId} className="event-headline">{event.title}</h2>
+        <h2 id={titleId} className="event-headline">{eventSeal && <img src={`${import.meta.env.BASE_URL}ideology/${eventSeal}.png`} alt="" width="32" height="32" style={{ display: 'inline-block', verticalAlign: 'middle', marginRight: 7 }} />}{event.title}</h2>
       </div>
       {news ? <div className="event-news-reading">{photo}{body}</div> : <div className="event-story-reading">{body}</div>}
       <footer className="event-choice-footer">
