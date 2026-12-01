@@ -48,36 +48,6 @@ const MENU_ITEMS = [
 
 const TITLE_QUOTES = [
   '重拾民主，再塑合一。',
-  '此处禁止自习，除非你正在值日。',
-  '本节体育课由体育老师亲自代课。',
-  '请在铃响之前完成对铃声的表决。',
-  '教务处的公章今天也在等审批。',
-  '答案写在反面，反面另见附件。',
-  'B3联络员已读，暂未找到复印机。',
-  '食堂窗口的队尾具有高度流动性。',
-  '最后一张选票垫在桌脚下面。',
-  '此卷满分一百，装订线占了三分。',
-  '晚自习的自由讨论须保持安静。',
-  '礼堂放映准时开始，幕布正在借。',
-  '保温杯里泡着下一次教研会议。',
-  '有人把会议纪要写成了完形填空。',
-  '红蛤上线了，群公告又超了字数。',
-  '铃声响了两遍，第二遍用于勘误。',
-  '试卷已密封，订书机仍在考场内。',
-  '第一排看黑板，最后一排看风向。',
-  '请把匿名信上的班级姓名擦干净。',
-  '校门口的值日表比校史还长。',
-  '及第赠送的免费样卷附有价目表。',
-  '刚才那次下课属于模拟演练。',
-  '社团排练取消，改排练如何申请排练。',
-  '印刷机没墨了，决议仍然有效。',
-  '竞选海报贴歪了，支持率没有。',
-  '议会休会十分钟，去食堂的请快。',
-  '黑板擦由上一届委员会保管。',
-  '联合声明的最后一行是借笔启事。',
-  '走廊尽头的钟永远快两分钟。',
-  '今日没有拖堂，只是提前上了下一节。',
-  '请翻到书末，参考答案也有勘误。',
   '革命无罪，造反有理！',
   '我抛出一个问题，你们不思考，还在那里笑？',
   '怀天下抱负，做未来主人。',
@@ -85,7 +55,7 @@ const TITLE_QUOTES = [
 ] as const;
 
 export default function StartMenu({ onStartGame, onArtRoom, onSettings, onGallery }: StartMenuProps) {
-  const [quoteIndex, setQuoteIndex] = useState(() => Math.floor(Math.random() * TITLE_QUOTES.length));
+  const [quoteIndex, setQuoteIndex] = useState(0);
   const [isQuoteVisible, setIsQuoteVisible] = useState(true);
   const [archiveOpen, setArchiveOpen] = useState(false);
   const [pvOpen,setPvOpen]=useState(false);
@@ -188,10 +158,39 @@ export default function StartMenu({ onStartGame, onArtRoom, onSettings, onGaller
 
         <div className="start-menu-cards mt-auto mx-auto grid w-full max-w-6xl grid-cols-1 gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-4">
           {MENU_ITEMS.map((item) => (
-            <button key={item.key} className="campaign-menu-card" onClick={() => handleClick(item.key)} aria-label={item.label} title={item.hoverText}>
-              <img src={item.image} alt="" />
-              <span className="campaign-card-caption"><small>{item.subtitle}</small><strong>{item.label}</strong></span>
-            </button>
+            <div
+              key={item.key}
+              className="group relative overflow-hidden border border-cyan-300/60 bg-black/45 shadow-[0_0_0_1px_rgba(0,255,255,0.12),0_10px_32px_rgba(0,0,0,0.65)] transition-all duration-300 hover:-translate-y-1 hover:border-pink-300/80"
+            >
+              <div className="pointer-events-none absolute inset-0 z-20 border border-cyan-300/60 transition-all duration-300 group-hover:border-cyan-100 group-hover:shadow-[inset_0_0_26px_rgba(180,240,255,0.34),0_0_24px_rgba(140,224,255,0.25)]" />
+              <div className="pointer-events-none absolute inset-x-0 top-0 z-20 h-[2px] bg-gradient-to-r from-transparent via-cyan-100/80 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+              <div className="pointer-events-none absolute inset-y-0 left-0 z-20 w-[2px] bg-gradient-to-b from-transparent via-pink-200/60 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+              <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-[2px] bg-gradient-to-b from-transparent via-yellow-200/65 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+
+              <img
+                src={item.image}
+                alt={item.label}
+                className="h-64 w-full object-cover brightness-[0.72] contrast-[1.02] saturate-[1.08] transition-all duration-500 group-hover:scale-[1.04] group-hover:brightness-100 group-hover:contrast-[1.14] group-hover:saturate-[1.24] md:h-80"
+              />
+              <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(2,6,12,0.96)_0%,rgba(2,6,12,0.5)_42%,rgba(2,6,12,0.16)_100%)]" />
+
+              <div className="absolute inset-x-0 bottom-0 z-20 p-4">
+                <p className="mb-2 text-center text-xs uppercase tracking-[0.22em] text-cyan-200/90 md:text-sm">
+                  {item.subtitle}
+                </p>
+                <p className="mb-2 max-h-0 overflow-hidden text-center text-xs leading-relaxed opacity-0 transition-all duration-300 group-hover:max-h-16 group-hover:opacity-100 md:text-sm">
+                  <span className="text-cyan-200">{item.hoverText.slice(0, 10)}</span>
+                  <span className="text-pink-200">{item.hoverText.slice(10, 22)}</span>
+                  <span className="text-yellow-200">{item.hoverText.slice(22)}</span>
+                </p>
+                <button
+                  onClick={() => handleClick(item.key)}
+                  className="w-full border border-cyan-200 bg-black/70 px-4 py-2 text-base font-bold tracking-[0.12em] text-cyan-100 transition-all duration-300 hover:border-pink-300 hover:bg-pink-500/20 hover:text-white md:text-lg"
+                >
+                  {item.label}
+                </button>
+              </div>
+            </div>
           ))}
         </div>
 
