@@ -1,13 +1,13 @@
 {
   "sourceName": "TNO_向合一奔去_PV_V2.mp4",
-  "sourceSha256": "90779a73209972ee0c94e6ccd8c64dc729e0a2e32cfb9f97d81703ea89c376e6",
-  "sourceBytes": 626402113,
+  "sourceSha256": "4617769629a4f3e3b1c0c6b1c583068f7849b0ed0e44bf36d1ed8c56aba88b82",
+  "sourceBytes": 679178882,
   "durationSeconds": 251.066667,
   "resolution": "1920x1080",
   "video": "H.264 / CRF21 / capped 4500 kbit/s",
   "audio": "Original AAC copied without re-encoding",
   "segmentSeconds": 6,
   "segmentCount": 42,
-  "outputBytes": 149993497.0,
-  "largestSegmentBytes": 3817890.0
+  "outputBytes": 149877072.0,
+  "largestSegmentBytes": 3779794.0
 }
