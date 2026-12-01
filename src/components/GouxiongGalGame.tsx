@@ -113,7 +113,7 @@ export default function GouxiongGalGame({ state, onClose, onInteract }: Gouxiong
   };
 
   return (
-    <div className="fixed inset-0 z-[110] bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div className="station-panel station-GouxiongGalGame fixed inset-0 z-[110] bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
       <div className="w-full max-w-6xl h-[88vh] rounded-3xl overflow-hidden border border-zinc-700 shadow-2xl bg-zinc-900 flex">
         <aside className="w-72 bg-zinc-950 border-r border-zinc-800 flex flex-col">
           <div className="px-4 py-3 border-b border-zinc-800 flex items-center justify-between">

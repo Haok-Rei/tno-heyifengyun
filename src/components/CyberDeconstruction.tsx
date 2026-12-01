@@ -586,7 +586,7 @@ export default function CyberDeconstruction({ state, onClose, onInteract }: Cybe
   };
 
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div className="station-panel station-CyberDeconstruction fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4">
       <div className="bg-zinc-950 border-2 border-[#ec4899] w-full max-w-7xl flex flex-col shadow-[0_0_30px_rgba(236,72,153,0.3)] animate-fade-in relative overflow-hidden">
 
         {/* Header */}

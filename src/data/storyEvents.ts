@@ -1523,9 +1523,9 @@ export const STORY_EVENTS: Record<string, GameEvent> = {
       const flags = { ...state.flags, rebellion_started: true };
       applyTileCtrlDeltas(flags, { b3_a1a3: 10, b3_b1b2: 10, b3_tower: 10, dorm_1_4: 5 });
       return {
-        ...(state.flags.event_seen_strike_b3_success
-          ? { activeSuperEvent: FOCUS_COMPLETION_SUPER_EVENTS.charge_b3 }
-          : { activeEvent: FLAVOR_EVENTS.strike_b3_success }),
+        ...(state.flags.event_seen_phase1_before_charge
+          ? (state.flags.event_seen_strike_b3_success ? { activeSuperEvent: FOCUS_COMPLETION_SUPER_EVENTS.charge_b3 } : { activeEvent: FLAVOR_EVENTS.strike_b3_success })
+          : { activeEvent: FLAVOR_EVENTS.phase1_before_charge }),
         flags: { ...flags, story_6_triggered: true }
       };
     }

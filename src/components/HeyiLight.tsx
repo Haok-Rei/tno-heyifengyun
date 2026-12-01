@@ -1,12 +1,12 @@
 import { Preview } from './FocusHoverCard';
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from 'react';
-import { Pause, Play, X } from 'lucide-react';
+import { X } from 'lucide-react';
 import type { GameState } from '../types';
 import { getHeyiLightSnapshot, type HeyiZone } from '../engine/heyiLight';
 import HeyiLightSpirit from './HeyiLightSpirit';
 import CampusPhotoAlbum from './CampusPhotoAlbum';
 import HeyiInstrument from './HeyiInstrument';
-import { CAMPUS_CAPTIONS, CAMPUS_PANORAMAS, getCampusPhotoId, type CampusPhotoId } from '../config/campusPanoramas';
+import { CAMPUS_PANORAMAS, getCampusPhotoId, type CampusPhotoId } from '../config/campusPanoramas';
 import './heyiLight.css';
 import {CampusBuilding,CampusEntrance,CampusGatehouse,getStructureProfile} from './CampusStructures';
 import './campusStructures.css';
@@ -49,16 +49,17 @@ function Person({ x, y, teacher = false, tired = false, stride = 0, active, snap
       onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();onZone(zone,{x,y:y-35});}}} />
   </g>;
 }
-function Scene({ snapshot, chapter, branch, month, viewBox, active, onZone, onPointer }: {
-  snapshot: Snapshot; chapter: CampusChapter; branch: CampusBranch; month: number; viewBox: string; active: HeyiZone | null;
+function Scene({ panorama, markerLayer, snapshot, chapter, branch, month, viewBox, active, onZone, onPointer }: {
+  panorama: string; markerLayer: (el: SVGGElement | null) => void; snapshot: Snapshot; chapter: CampusChapter; branch: CampusBranch; month: number; viewBox: string; active: HeyiZone | null;
   onZone: (zone: HeyiZone | null, anchor?: Point) => void;
   onPointer: (event: PointerEvent<SVGElement>, zone: HeyiZone) => void;
 }) {
   const {route,mood}=snapshot;
   const profile=getStructureProfile(route,chapter,branch);
   const observation={snapshot,active,onZone,onPointer};
-  return <svg className="heyi-light-v2__scene" viewBox={viewBox} preserveAspectRatio="xMidYMid meet" role="img" aria-label={'合肥一中校门：'+snapshot.headline}>
+  return <svg className="heyi-light-v2__scene" viewBox={viewBox} preserveAspectRatio="xMidYMid meet" role="group" aria-label={'合肥一中校门：'+snapshot.headline}>
     <rect x="-500" width="2200" height="700" fill="#020b10" />
+    <image href={panorama} width="1200" height="700" opacity=".56" preserveAspectRatio="xMidYMid slice" />
     <CampusGround observation={observation}/>
     <CampusBuilding profile={profile} observation={observation}/>
     <CampusEdges observation={observation}/>
@@ -71,6 +72,7 @@ function Scene({ snapshot, chapter, branch, month, viewBox, active, onZone, onPo
     {route!=='despair'&&<Person x={562} y={586} tired={mood==='ruin'||route==='jidi'||route==='wu'} stride={2} active={active} snapshot={snapshot} onZone={onZone} onPointer={onPointer}/>}
     {route!=='despair'&&<Person x={680} y={600} tired={mood==='weary'||mood==='ruin'||route==='jidi'||route==='wu'} stride={3} active={active} snapshot={snapshot} onZone={onZone} onPointer={onPointer}/>}
     {route!=='despair'&&<Person x={835} y={570} teacher tired={route==='jidi_riot'||route==='wu'} active={active} snapshot={snapshot} onZone={onZone} onPointer={onPointer}/>}
+    <g ref={markerLayer} />
   </svg>;
 }
 export default function HeyiLight({ state, onClose, onReadPhoto }: Props) {
@@ -79,27 +81,11 @@ export default function HeyiLight({ state, onClose, onReadPhoto }: Props) {
   const chapter = getCampusArtChapter(state, artScene);
   const branch = getCampusArtBranch(state);
   const panorama = CAMPUS_PANORAMAS[getCampusPhotoId(state)];
-  const [sceneMode, setSceneMode] = useState<'panorama' | 'map'>('panorama');
-  const [still, setStill] = useState(false);
+  const [markerLayer,setMarkerLayer] = useState<SVGGElement | null>(null);
   const [selectedZone, setSelectedZone] = useState<HeyiZone>('gate');
   const [active, setActive] = useState<HeyiZone | null>(null);
   const [point, setPoint] = useState<Point>({ x: 0, y: 0 });
-  const [viewBox, setViewBox] = useState('0 0 1200 700');
   const sceneRef = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const scene = sceneRef.current;
-    if (!scene) return;
-    const update = () => {
-      const { width, height } = scene.getBoundingClientRect();
-      if (width < 1 || height < 1) return;
-      const worldWidth = Math.round(700 * width / height);
-      setViewBox(((1200 - worldWidth) / 2) + ' 0 ' + worldWidth + ' 700');
-    };
-    update();
-    const observer = new ResizeObserver(update);
-    observer.observe(scene);
-    return () => observer.disconnect();
-  }, []);
   const onZone = (zone: HeyiZone | null, anchor?: Point) => {
     setActive(zone);
     const bounds = sceneRef.current?.getBoundingClientRect();
@@ -147,24 +133,8 @@ export default function HeyiLight({ state, onClose, onReadPhoto }: Props) {
     </header>
     <div className="heyi-observation-layout">
       <div ref={sceneRef} className="heyi-light-v2__scene-wrap">
-        {sceneMode === 'panorama' && <div className="heyi-diorama" data-still={still} onPointerMove={e => {
-          if (still || e.pointerType !== 'mouse') return;
-          const el = e.currentTarget, box = el.getBoundingClientRect();
-          el.style.setProperty('--yaw', ((e.clientX - box.left) / box.width - .5) * 4 + 'deg');
-          el.style.setProperty('--pitch', (.5 - (e.clientY - box.top) / box.height) * 2 + 'deg');
-        }} onPointerLeave={e => { e.currentTarget.style.removeProperty('--yaw'); e.currentTarget.style.removeProperty('--pitch'); }}>
-          <div className="heyi-diorama__camera" key={panorama}><div className="heyi-diorama__stage"><img className="heyi-panorama" src={panorama} alt={snapshot.headline} data-mood={snapshot.mood} />
-            <img className="heyi-panorama heyi-panorama--foreground" src={panorama} alt="" aria-hidden="true" data-mood={snapshot.mood} />
-            </div></div>
-          <div className="heyi-print-caption"><span>合肥一中 · 滨湖校区</span><h3>{CAMPUS_CAPTIONS[getCampusPhotoId(state)]}</h3></div>
-          <button type="button" className="heyi-camera-control" aria-label={still ? '播放画卷动效' : '暂停画卷动效'} onClick={() => setStill(v=>!v)}>{still ? <Play size={14}/> : <Pause size={14}/>}</button>
-        </div>}
-        <CampusPhotoAlbum photos={state.campusPhotos ?? []} onRead={onReadPhoto} />
-        <div className="heyi-view-mode" role="group" aria-label="校园视图">
-          <button type="button" aria-pressed={sceneMode === 'panorama'} onClick={() => { setSceneMode('panorama'); setActive(null); }}>校园画卷</button>
-          <button type="button" aria-pressed={sceneMode === 'map'} onClick={() => setSceneMode('map')}>互动示意</button>
-        </div>
-        {sceneMode === 'map' && <Scene snapshot={artScene} chapter={chapter} branch={branch} month={state.date.getMonth()} viewBox={viewBox} active={active} onZone={onZone} onPointer={onPointer} />}
+        <Scene panorama={panorama} markerLayer={setMarkerLayer} snapshot={artScene} chapter={chapter} branch={branch} month={state.date.getMonth()} viewBox="0 0 1200 700" active={active} onZone={onZone} onPointer={onPointer} />
+        <CampusPhotoAlbum photos={state.campusPhotos ?? []} onRead={onReadPhoto} markerLayer={markerLayer} />
         {active && sceneRef.current && <Preview anchor={sceneRef.current} point={point} dismiss={()=>setActive(null)}><div className="heyi-light-v2__tooltip" role="status" style={{
           left: Math.min(point.x + 18, Math.max(8, (sceneRef.current?.clientWidth ?? 600) - 284)),
           top: Math.min(point.y + 18, Math.max(8, (sceneRef.current?.clientHeight ?? 400) - 118)),

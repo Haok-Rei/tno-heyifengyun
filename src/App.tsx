@@ -48,7 +48,7 @@ import ArtRoom from './components/ArtRoom';
 import ArtworkUnlockToast from './components/ArtworkUnlockToast';
 import GuidedTutorial, { GUIDE_STEPS } from './components/GuidedTutorial';
 import HeyiLight from './components/HeyiLight';
-import { getCampusPhotoId } from './config/campusPanoramas';
+import { newCampusPhotos } from './config/campusPanoramas';
 import { advanceHeyiLight, getHeyiSceneKey, getHeyiRoute, observeHeyiLight } from './engine/heyiLight';
 import { reconcileRouteSpirits } from './engine/routeSpirits';
 import './components/guidedTutorial.css';
@@ -4604,19 +4604,18 @@ export default function App() {
     if (tutorialStep !== null) return;
     setGameState(prev => ({ ...prev, isPaused: !prev.isPaused }));
   };
-  const campusPhotoId = getCampusPhotoId(gameState);
-  const hasCampusPhoto = gameState.campusPhotos?.some(photo => photo.id === campusPhotoId);
+  const pendingPhotoKey = newCampusPhotos(gameState).join(',');
   const unreadPhotos = gameState.campusPhotos?.filter(photo => !photo.seen).length ?? 0;
   useEffect(() => {
-    if (appMode !== 'game' || hasCampusPhoto) return;
+    if (appMode !== 'game' || !pendingPhotoKey) return;
     setGameState(prev => {
-      const id = getCampusPhotoId(prev);
+      const ids = newCampusPhotos(prev);
       const photos = prev.campusPhotos ?? [];
-      if (photos.some(photo => photo.id === id)) return prev;
+      if (!ids.length) return prev;
       const date = prev.date.toLocaleDateString('zh-CN');
-      return { ...prev, campusPhotos: [...photos, { id, date, seen: false }] };
+      return { ...prev, campusPhotos: [...photos, ...ids.map(id => ({ id, date, seen: false }))] };
     });
-  }, [appMode, campusPhotoId, hasCampusPhoto]);
+  }, [appMode, pendingPhotoKey]);
   const heyiSceneKey = getHeyiSceneKey(gameState);
   const observedHeyiKey = gameState.flags.heyi_light_observation?.key;
   useEffect(() => {

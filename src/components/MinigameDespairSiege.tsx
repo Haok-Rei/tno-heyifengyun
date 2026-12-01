@@ -42,7 +42,7 @@ export default function MinigameDespairSiege({state, onComplete, spendTPR}: Prop
 
   return (
     <div className="absolute inset-0 z-50 grid place-items-center bg-black/90 p-3">
-      <section role="dialog" aria-label="B3围城保卫战" className="strategy-minigame station-panel station-MinigameSiege w-full max-w-4xl max-h-[92vh] overflow-auto bg-tno-panel border border-tno-highlight p-4 sm:p-6">
+      <section role="dialog" aria-label="B3围城保卫战" className="strategy-minigame station-panel station-MinigameDespairSiege w-full max-w-4xl max-h-[92vh] overflow-auto bg-tno-panel border border-tno-highlight p-4 sm:p-6">
         <header className="flex flex-wrap items-center gap-4 border-b border-tno-border pb-4">
           <MechanicCrest kind="siege"/>
           <div className="flex-1 min-w-40">

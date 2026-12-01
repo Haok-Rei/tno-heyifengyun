@@ -207,3 +207,24 @@
 .heyi-trace__plot { position:relative; }
 .heyi-trace__plot input { position:absolute; inset:0 auto 0 2%; width:83%; height:100%; opacity:0; cursor:crosshair; }
 .heyi-trace__plot:has(input:focus-visible) { outline:1px solid #d7c396; }
+
+.heyi-instrument { position:relative; border:3px ridge #78837b; border-radius:5px; background:radial-gradient(ellipse at 18% 0%,#50605e66,transparent 65%),repeating-linear-gradient(1deg,#ffffff05 0 1px,transparent 1px 3px),linear-gradient(175deg,#36443e,#142321 46%,#091519 83%,#29342f); box-shadow:inset 0 1px 1px #cad2b379,inset 0 -4px 7px #000a,0 3px 5px #000a; }
+.heyi-dial svg { border-radius:48% 48% 8% 8%; background:linear-gradient(152deg,#516361,#172825 38%,#0c1818 70%,#33443c); box-shadow:inset 0 2px 3px #000a,0 1px 1px #bbbc9188; }
+.heyi-trace { background:linear-gradient(110deg,#091715c9,#19312c99); padding:3px 8px; box-shadow:inset 1px 2px 6px #0008,0 1px #b0ad8c55; }
+.heyi-photo-pin { cursor:pointer; outline:none; }
+.heyi-photo-pin .pin-ring { fill:none;stroke:#ffdc94;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:heyi-pin-pulse 2s ease-out infinite; }
+.heyi-photo-pin:focus-visible circle { stroke:#fff; stroke-width:3px; }
+@keyframes heyi-pin-pulse { from {transform:scale(.85);opacity:1} to {transform:scale(1.45);opacity:0} }
+.heyi-photo-trigger { right:12px;top:10px;bottom:auto; }
+.heyi-photo-dialog { width:fit-content; max-width:94vw; border:6px ridge #635845; border-radius:5px 10px 10px 5px; background:#dccfb1; box-shadow:4px 4px #938568,6px 6px #484334,0 22px 68px #000a; }
+.heyi-photo-dialog article { padding:10px clamp(8px,3vw,30px); background:linear-gradient(90deg,#96866a,#e7dcbc 4%,#f0e6ce 70%,#d6c7a8); color:#312e24; }
+.heyi-photo-dialog header,.heyi-photo-dialog small { color:#615541; }
+.heyi-photo-dialog article > img { margin:6px auto; width:auto; height:auto; max-width:100%; max-height:62dvh; border:6px solid #fcf7e7; box-shadow:1px 4px 8px #382c1955; }
+.heyi-photo-dialog footer { border-top:1px solid #ac9d7d; }
+@media(prefers-reduced-motion:reduce) { .heyi-photo-pin .pin-ring {animation:none;} }
+
+.heyi-contact-sheet { display:flex; max-width:min(78vw,760px); overflow:auto; gap:9px; padding:9px 3px; }
+.heyi-contact-sheet button { flex:none; padding:3px; display:grid; background:#f6edd8; border:1px solid #a69880; color:#403929; }
+.heyi-contact-sheet button[aria-current=true] { outline:2px solid #755732; outline-offset:-1px; }
+.heyi-contact-sheet img { width:65px; height:36px; object-fit:cover; }
+@media(max-width:780px) { .heyi-photo-pin .pin-face {transform:scale(1.75);} }

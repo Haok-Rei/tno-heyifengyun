@@ -206,12 +206,12 @@ test('9.6.3 opening requires all three student focuses and stages the uprising a
   state.currentFocusTree='phase1';
   assert.equal(b3.onStart,undefined);
   const completed=b3.onComplete!(state);
-  assert.equal(completed.activeEvent?.id,'phase1_before_charge');
+  assert.equal(completed.activeEvent?.id,'story_6');
   assert.equal(completed.activeStoryEvents,undefined);
-  const intro=FLAVOR_EVENTS.phase1_before_charge.effect!({...state,...completed});
-  assert.equal(intro.activeEvent?.id,'story_6');
+  const intro=STORY_EVENTS.story_6.effect!({...state,...completed});
+  assert.equal(intro.activeEvent?.id,'phase1_before_charge');
   assert.equal(intro.currentFocusTree,undefined);
-  const banner=STORY_EVENTS.story_6.effect!({...state,...completed,...intro});
+  const banner=FLAVOR_EVENTS.phase1_before_charge.effect!({...state,...completed,...intro});
   assert.equal(banner.activeSuperEvent,undefined);
   assert.equal(banner.activeEvent?.id,'strike_b3_success');
   const pact=FLAVOR_EVENTS.strike_b3_success.effect!({...state,...completed,...intro,...banner});

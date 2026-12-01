@@ -97,3 +97,25 @@
  .station-MinigameSiege .siege-columns > * { width:100%; }
  .station-panel form input { min-width:0; }
 }
+
+.station-MinigameFrequencyWar { --station-metal:#70dbb6; --station-grain:90deg; }
+.station-MinigamePrintWorkshop { --station-metal:#b9a37b; --station-grain:0deg; }
+.station-MinigameSiege { --station-metal:#ca8c66; --station-grain:135deg; }
+.station-MinigameDespairSiege { --station-metal:#a38172; --station-grain:145deg; }
+.station-MinigamePosterWar { --station-metal:#e4a34f; --station-grain:-35deg; }
+.station-MinigameNegotiation { --station-metal:#d1bd87; --station-grain:20deg; }
+.station-MinigameCrackdown { --station-metal:#cc7159; --station-grain:45deg; }
+.station-StudentAssembly { --station-metal:#a6c5c4; --station-grain:90deg; }
+.station-RedToadPolitburo { --station-metal:#c66c58; --station-grain:135deg; }
+.station-ReformCommittee { --station-metal:#aac089; --station-grain:0deg; }
+.station-JidiCorporateUI { --station-metal:#d4bc75; --station-grain:90deg; }
+.station-WuCrackdownConsole { --station-metal:#91a77f; --station-grain:45deg; }
+.station-YangYuleDesk { --station-metal:#aa8158; --station-grain:0deg; }
+.station-CyberDeconstruction { --station-metal:#7ed0d1; --station-grain:90deg; }
+.station-GouxiongGalGame { --station-metal:#cc9db7; --station-grain:-45deg; }
+.station-MinigameDespairSiege {--station-art:url('../assets/event-features/despair_siege_held_event.webp');}
+.station-YangYuleDesk {--station-art:url('../assets/campus-panorama/yang.webp');}
+.station-CyberDeconstruction,.station-GouxiongGalGame {--station-art:url('../assets/campus-panorama/gouxiong.webp');}
+.station-panel { border-color:var(--station-metal); background-image:repeating-linear-gradient(var(--station-grain),#ffffff04 0 1px,transparent 1px 6px),linear-gradient(105deg,#091317fa,#101a20ef 62%,#141b21ba),var(--station-art); box-shadow:inset 0 3px var(--station-metal),inset 0 -2px #000a,0 10px 42px #0009; }
+.station-panel :is(h1,h2) { text-shadow:0 2px 3px #000a; }
+.station-panel button:enabled:hover { outline:1px solid var(--station-metal); outline-offset:-1px; }

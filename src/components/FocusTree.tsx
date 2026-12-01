@@ -127,10 +127,10 @@ export const PHASE1_NODES: FocusNode[] = [
   { id: 'charge_b3', title: '冲上B3教学楼！', description: '所有矛盾在这里汇聚。吴福军的保安队在楼下集结，杨玉乐拨不通封安宝的电话。走廊里的街垒已经堆了三小时，一个女生的额头撞上了消防栓。血沿着她的脸颊流下来——然后，所有人心里的最后一丝畏惧碎了。', days: 5, x: 810, y: 820, requires: ['steel_toad'],
     canStart: (s) => s.stats.radicalAnger > 80,
     onComplete: (s) => ({
-      activeEvent: FLAVOR_EVENTS.phase1_before_charge,
+      activeEvent: STORY_EVENTS.story_6,
       flags: { ...s.flags, rebellion_started: true, yy_charge_b3_done_date: s.date.getTime() }
     }),
-    effectsText: ['开启校园地图斗争阶段', "触发事件：临界点／B3楼的黑天红字旗／B3楼顶的统一战线／联合革命委员会的胜利（按剧情分流）"],
+    effectsText: ['开启校园地图斗争阶段', "触发事件：B3楼的黑天红字旗／临界点／B3楼顶的统一战线／联合革命委员会的胜利（按剧情分流）"],
     requiresText: ['激进愤怒度 > 80']
   },
   { id: 'phase1_jidi_deal', title: '及第“培优”特许协议', description: '艺术礼堂地下层刚一封顶，成箱印着及第蓝白LOGO的冲刺密卷便被悄悄推进了校园。封安祥与新东方讲师李竞凯开始在重点班试水高价“强基培优”，资本的触角正式伸向高三课堂。', days: 8, x: 80, y: 350, requires: ['build_art'],
