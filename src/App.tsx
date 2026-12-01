@@ -48,6 +48,7 @@ import ArtRoom from './components/ArtRoom';
 import ArtworkUnlockToast from './components/ArtworkUnlockToast';
 import GuidedTutorial, { GUIDE_STEPS } from './components/GuidedTutorial';
 import HeyiLight from './components/HeyiLight';
+import { getCampusPhotoId } from './config/campusPanoramas';
 import { advanceHeyiLight, getHeyiSceneKey, getHeyiRoute, observeHeyiLight } from './engine/heyiLight';
 import { reconcileRouteSpirits } from './engine/routeSpirits';
 import './components/guidedTutorial.css';
@@ -4456,7 +4457,9 @@ export default function App() {
           lawSystem: newLawSystem,
         })), paperUpkeep);
         const cleaned = reconcileRouteSpirits(cleanAssemblyCrises(nextDay));
-        return { ...cleaned, heyiLightValue: advanceHeyiLight(cleaned) };
+        const value = advanceHeyiLight(cleaned);
+        const history = cleaned.heyiLightHistory ?? [cleaned.heyiLightValue ?? 50];
+        return { ...cleaned, heyiLightValue: value, heyiLightHistory: [...history.slice(-13), value] };
       });
     }, delay);
 
@@ -4601,6 +4604,19 @@ export default function App() {
     if (tutorialStep !== null) return;
     setGameState(prev => ({ ...prev, isPaused: !prev.isPaused }));
   };
+  const campusPhotoId = getCampusPhotoId(gameState);
+  const hasCampusPhoto = gameState.campusPhotos?.some(photo => photo.id === campusPhotoId);
+  const unreadPhotos = gameState.campusPhotos?.filter(photo => !photo.seen).length ?? 0;
+  useEffect(() => {
+    if (appMode !== 'game' || hasCampusPhoto) return;
+    setGameState(prev => {
+      const id = getCampusPhotoId(prev);
+      const photos = prev.campusPhotos ?? [];
+      if (photos.some(photo => photo.id === id)) return prev;
+      const date = prev.date.toLocaleDateString('zh-CN');
+      return { ...prev, campusPhotos: [...photos, { id, date, seen: false }] };
+    });
+  }, [appMode, campusPhotoId, hasCampusPhoto]);
   const heyiSceneKey = getHeyiSceneKey(gameState);
   const observedHeyiKey = gameState.flags.heyi_light_observation?.key;
   useEffect(() => {
@@ -5519,7 +5535,7 @@ export default function App() {
           <button aria-pressed={isChronicleOpen} onClick={() => setIsChronicleOpen(v=>!v)}><span><RailChronicle size={18} strokeWidth={1.5} aria-hidden="true"/></span>编年史</button>
           <button data-tour="rail-tutorial" aria-label="重新开始教学" onClick={reopenTutorial}><span><RailHelp size={18} strokeWidth={1.5} aria-hidden="true"/></span>教学</button>
           {featureEntries.length > 0 && <div className="rail-feature-list" aria-label="已解锁的特色系统">
-            {featureEntries.map(entry => <button key={entry.id} data-tour={entry.id === 'heyi-light' ? 'heyi-light' : undefined} className={entry.active ? 'active' : ''} aria-pressed={entry.active} title={entry.label} onClick={entry.active ? entry.close : entry.open}><span>{getMechanismEntryArt(entry.id) ? <img src={getMechanismEntryArt(entry.id)} alt="" draggable={false}/> : entry.glyph}</span>{entry.label}</button>)}
+            {featureEntries.map(entry => <button key={entry.id} data-tour={entry.id === 'heyi-light' ? 'heyi-light' : undefined} className={entry.active ? 'active' : ''} aria-pressed={entry.active} title={entry.label} onClick={entry.active ? entry.close : entry.open}><span>{getMechanismEntryArt(entry.id) ? <img src={getMechanismEntryArt(entry.id)} alt="" draggable={false}/> : entry.glyph}</span>{entry.label}{entry.id === 'heyi-light' && unreadPhotos > 0 && <b aria-hidden="true" title={unreadPhotos + ' 张新照片'}>{unreadPhotos}</b>}</button>)}
           </div>}
           <button className="rail-menu" onClick={openInGameMenu}><span><RailSettings size={18} strokeWidth={1.5} aria-hidden="true"/></span>菜单</button>
         </nav>
@@ -5570,7 +5586,9 @@ export default function App() {
             isElectionUIOpen={isElectionUIOpen}
             setIsElectionUIOpen={setIsElectionUIOpen}
           />
-          {isHeyiLightOpen && <HeyiLight state={gameState} onClose={() => setIsHeyiLightOpen(false)} />}
+          {isHeyiLightOpen && <HeyiLight state={gameState} onReadPhoto={id => setGameState(prev => ({
+            ...prev, campusPhotos: prev.campusPhotos?.map(photo => photo.id === id ? { ...photo, seen: true } : photo),
+          }))} onClose={() => setIsHeyiLightOpen(false)} />}
           </div>
           <CommandLedger state={gameState} setGameState={setGameState} onLocate={tile=>{selectTile(tile);setTeamTab(true)}} />
           

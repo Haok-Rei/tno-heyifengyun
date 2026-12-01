@@ -143,3 +143,26 @@
   .heyi-light-v2__trend em { white-space:nowrap; }
   .heyi-observation__zones button { padding-inline:4px; }
 }
+
+.heyi-diorama { position:absolute; inset:0; overflow:hidden; perspective:1000px; background:#091317; }
+.heyi-diorama__stage { position:absolute; inset:-2%; transform-style:preserve-3d; transform:rotateX(var(--pitch,.25deg)) rotateY(var(--yaw,-.45deg)); transition:transform .2s ease-out; }
+.heyi-panorama--foreground { mask-image:linear-gradient(transparent 69%,#000 98%); transform:translateZ(17px) scale(.985); pointer-events:none; }
+.heyi-diorama__mat { position:absolute; inset:2.8%; transform:translateZ(26px); border:1px solid #eadcbc36; box-shadow:0 0 0 24px #06101326,inset 0 0 24px #10151325; pointer-events:none; }
+.heyi-photo-trigger,.heyi-photo-dialog button { display:inline-flex; align-items:center; justify-content:center; gap:7px; padding:7px 10px; background:#0c1b20f2; color:#edd9b0; border:1px solid #86795f; cursor:pointer; font-size:12px; }
+.heyi-photo-trigger { position:absolute; z-index:1; left:12px; bottom:12px; }
+.heyi-photo-dialog { position:fixed; inset:0; margin:auto; width:min(92vw,970px); max-height:92dvh; padding:0; background:#101d21; border:1px solid #8a8069; color:#e8ddc6; box-shadow:0 18px 80px #000b; }
+.heyi-photo-dialog::backdrop { background:#02080ce6; }
+.heyi-photo-dialog header,.heyi-photo-dialog footer { display:flex; justify-content:space-between; align-items:center; padding:9px 14px; gap:10px; flex-wrap:wrap; }
+.heyi-photo-dialog header,.heyi-photo-dialog small { font-size:11px; color:#bdc6bc; }
+.heyi-photo-dialog article > img { display:block; width:100%; max-height:68dvh; object-fit:contain; background:#070e11; }
+.heyi-photo-dialog h3 { font: bold 19px SimSun,serif; margin:2px 0; }
+.heyi-photo-dialog nav { display:flex; align-items:center; gap:8px; font:11px monospace; }
+.heyi-photo-dialog button:disabled { opacity:.4; cursor:default; }
+.heyi-history { margin-top:10px; padding:8px 0 0; border-top:1px solid #425559; color:#afc8bf; }
+.heyi-history div { display:flex; justify-content:space-between; align-items:baseline; gap:8px; font-size:11px; }
+.heyi-history strong { font-variant-numeric:tabular-nums; color:#d7dcc9; }
+.heyi-history svg { display:block; width:100%; height:37px; margin-top:4px; }
+.heyi-light-v2__readout strong { margin:0 auto 0 5px; }
+.heyi-light-v2__trend em { font-variant-numeric:tabular-nums; white-space:nowrap; color:#dcc69f; }
+@media(max-width:480px) { .heyi-light-v2__value { width:auto; flex:1; min-width:0; } .heyi-light-v2__title { flex:none; } .heyi-photo-trigger { bottom:6px; left:6px; } }
+@media(prefers-reduced-motion:reduce) { .heyi-diorama__stage,.heyi-panorama--foreground,.heyi-diorama__mat { transform:none; transition:none; } }
