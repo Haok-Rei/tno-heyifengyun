@@ -9,7 +9,7 @@ import { type LawSystemState, LAWS, LAW_CATEGORIES, getLawSystem, LAW_CHANGE_COS
 import HoverWindow from './HoverWindow';
 import { FocusArt, SpiritArt, LawArt } from './StrategicArt';
 import { FACTION_COLORS, getFactionDossier } from '../data/factionDossiers';
-import emblemProfiles from '../data/ideologyEmblems.json';
+import { getLeaderDoctrine } from '../data/leaderDoctrines';
 import CharacterProfile from './CharacterProfile';
 import { getAdvisorProfile, getLeaderTraits } from '../data/characterProfiles';
 import { getAvailableAdvisors, getAdvisorCost as advisorCost } from '../data/advisors';
@@ -75,16 +75,15 @@ export default function LeftSidebar({ state, hireAdvisor, dismissAdvisor, cancel
     const percentage = totalIdeology > 0 ? (Math.max(0, value) / totalIdeology) * 100 : 0;
     const startAngle = currentAngle;
     currentAngle += percentage;
-    return { key, percentage, startAngle, color: FACTION_COLORS[key] ?? '#a1a1aa', dossier: getFactionDossier(state, key) };
+    const dossier = getFactionDossier(state, key);
+    return { key, doctrine: getLeaderDoctrine(key, dossier.leader, dossier), percentage, startAngle, color: FACTION_COLORS[key] ?? '#a1a1aa', dossier };
   });
 
   const conicGradient = totalIdeology > 0 ? `conic-gradient(${pieSegments.map(s => `${s.color} ${s.startAngle}% ${s.startAngle + s.percentage}%`).join(', ')})` : '#394144';
   const leadingFaction = pieSegments[0];
   const rulingKey = state.leader.ideology;
-  const rulingFaction = FACTION_COLORS[rulingKey] && getFactionDossier(state, rulingKey);
-  const rulingEmblem = rulingKey === 'radical_socialism' && state.leader.name === '王照凯' ? 'red_toad'
-    : rulingKey === 'reactionary' && state.leader.name === '杨玉乐' ? 'teacher_rod' : rulingKey;
-  const emblemProfile = emblemProfiles[rulingEmblem as keyof typeof emblemProfiles];
+  const rulingFaction = getFactionDossier(state, rulingKey);
+  const doctrine = getLeaderDoctrine(rulingKey, state.leader.name, rulingFaction);
   const heyiLight = getHeyiLightSnapshot(state);
   const activeFocusNode = getFocusNodes(state.currentFocusTree).find(node => node.id === state.activeFocus?.id);
 
@@ -110,15 +109,15 @@ export default function LeftSidebar({ state, hireAdvisor, dismissAdvisor, cancel
             </div>
           </div>
         </HoverWindow>
-        {rulingFaction && emblemProfile && <HoverWindow placement="right" width={280} content={
+        {doctrine && <HoverWindow placement="right" width={280} content={
           <div className="ruling-dossier">
-            <strong>{emblemProfile[0]}</strong><p>{emblemProfile[1]}</p>
+            <strong>{doctrine.name}</strong><p>{(rulingFaction.leader === state.leader.name ? rulingFaction.description : state.leader.description)}</p>
             <small>{state.leader.name} · {rulingFaction.period}</small>
           </div>
         }>
-          <div className="nation-ruling-plaque" tabIndex={0} aria-label={`当局意识形态，${emblemProfile[0]}。${emblemProfile[1]}`}>
-            <img src={`${import.meta.env.BASE_URL}ideology/${rulingEmblem}.png`} alt="" />
-            <div><small>当局意识形态</small><strong>{['teacher_rod','red_toad'].includes(rulingEmblem) ? emblemProfile[0] : rulingFaction.name}</strong></div>
+          <div className="nation-ruling-plaque" tabIndex={0} aria-label={`当局意识形态，${doctrine.name}。${(rulingFaction.leader === state.leader.name ? rulingFaction.description : state.leader.description)}`}>
+            <img src={`${import.meta.env.BASE_URL}doctrine/${doctrine.id}.png`} alt="" />
+            <div><small>当局意识形态</small><strong>{doctrine.name}</strong></div>
           </div>
         </HoverWindow>}
       </div>
@@ -140,7 +139,7 @@ export default function LeftSidebar({ state, hireAdvisor, dismissAdvisor, cancel
                 placement="right"
                 content={
                   <div className="nation-faction-dossier" style={{ '--faction-accent': s.color } as React.CSSProperties}>
-                    <div className="nation-faction-dossier-heading"><img className="nation-faction-emblem" src={`${import.meta.env.BASE_URL}ideology/${s.key}.png`} alt="" /><strong>{s.dossier.name}</strong><span>{s.dossier.period}</span></div>
+                    <div className="nation-faction-dossier-heading"><img className="nation-faction-emblem" src={`${import.meta.env.BASE_URL}doctrine/${s.doctrine.id}.png`} alt="" /><div><strong>{s.dossier.name}</strong><p className="faction-doctrine">{s.doctrine.name}</p></div><span>{s.dossier.period}</span></div>
                     <div className="nation-faction-dossier-leader">
                       <img src={s.dossier.portraitDomain === 'advisor' ? getAdvisorPortraitUrl(s.dossier.portrait, s.dossier.portrait) : getLeaderPortraitUrl(s.dossier.portrait)} alt="" loading="lazy" />
                       <div><small>当前领导人</small><strong>{s.dossier.leader}</strong><span>{s.dossier.role}</span></div>

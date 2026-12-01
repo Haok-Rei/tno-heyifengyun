@@ -1,0 +1,14 @@
+heyi_has_named_doctrine = { OR = {
+    has_country_leader = { character = HEF_feng_anbao ruling_only = yes }
+    has_country_leader = { character = HEF_story_pan ruling_only = yes }
+    has_country_leader = { character = HEF_pan_renyue ruling_only = yes }
+    has_country_leader = { character = HEF_story_wang ruling_only = yes }
+    has_country_leader = { character = HEF_route_lu ruling_only = yes }
+    has_country_leader = { character = HEF_route_haobang ruling_only = yes }
+    has_country_leader = { character = HEF_route_yang ruling_only = yes }
+    has_country_leader = { character = HEF_route_gouxiong ruling_only = yes }
+    has_country_leader = { character = HEF_jidi_feng ruling_only = yes }
+    has_country_leader = { character = HEF_jidi_vacant ruling_only = yes }
+    has_country_leader = { character = HEF_study_party ruling_only = yes }
+    has_country_leader = { character = HEF_wu_commander ruling_only = yes }
+} }

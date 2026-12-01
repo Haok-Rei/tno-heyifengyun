@@ -1,0 +1,18 @@
+spriteTypes = {
+spriteType = { name = "GFX_leader_guard_compact" texturefile = "gfx/interface/leader_doctrines/guard_compact.dds" }
+spriteType = { name = "GFX_leader_campus" texturefile = "gfx/interface/leader_doctrines/campus.dds" }
+spriteType = { name = "GFX_leader_parliament" texturefile = "gfx/interface/leader_doctrines/parliament.dds" }
+spriteType = { name = "GFX_leader_coalition" texturefile = "gfx/interface/leader_doctrines/coalition.dds" }
+spriteType = { name = "GFX_leader_reform" texturefile = "gfx/interface/leader_doctrines/reform.dds" }
+spriteType = { name = "GFX_leader_toad_orthodox" texturefile = "gfx/interface/leader_doctrines/toad_orthodox.dds" }
+spriteType = { name = "GFX_leader_red_toad" texturefile = "gfx/interface/leader_doctrines/red_toad.dds" }
+spriteType = { name = "GFX_leader_purge" texturefile = "gfx/interface/leader_doctrines/purge.dds" }
+spriteType = { name = "GFX_leader_commune" texturefile = "gfx/interface/leader_doctrines/commune.dds" }
+spriteType = { name = "GFX_leader_teacher_rod" texturefile = "gfx/interface/leader_doctrines/teacher_rod.dds" }
+spriteType = { name = "GFX_leader_cyber" texturefile = "gfx/interface/leader_doctrines/cyber.dds" }
+spriteType = { name = "GFX_leader_capital" texturefile = "gfx/interface/leader_doctrines/capital.dds" }
+spriteType = { name = "GFX_leader_vacant" texturefile = "gfx/interface/leader_doctrines/vacant.dds" }
+spriteType = { name = "GFX_leader_exam_reform" texturefile = "gfx/interface/leader_doctrines/exam_reform.dds" }
+spriteType = { name = "GFX_leader_exam" texturefile = "gfx/interface/leader_doctrines/exam.dds" }
+spriteType = { name = "GFX_leader_guard_rule" texturefile = "gfx/interface/leader_doctrines/guard_rule.dds" }
+}

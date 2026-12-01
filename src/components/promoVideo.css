@@ -51,3 +51,23 @@
 .start-pv-trigger:hover::before,.start-pv-trigger:focus-visible::before {transform:scale(1.08)}
 .start-pv-trigger i {top:50%;translate:0 -50%;font-size:13px;color:#e2cc94}
 @media(prefers-reduced-motion:reduce){.start-pv-trigger::before{transition:none}}
+
+.start-menu .start-pv-trigger { width:max-content; max-width:100%; padding-inline:5px 22px; white-space:nowrap; }
+.start-pv-trigger span { flex:none; }
+.start-menu .campaign-menu-card { position:relative; overflow:hidden; padding:0; min-width:0; border:1px solid #947b55; background:#161d1d; color:#efe4c7; text-align:left; isolation:isolate; }
+.campaign-menu-card img { width:100%; height:clamp(110px,28vh,295px); object-fit:cover; filter:saturate(.76); transition:transform .25s; }
+.campaign-card-caption { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:flex-end; padding:clamp(10px,2vw,24px); background:linear-gradient(0deg,#0a1214fa,transparent 88%); }
+.campaign-card-caption small { color:#d0bb8a; text-transform:uppercase; letter-spacing:.10em; font-size:clamp(8px,.83vw,12px); }
+.campaign-card-caption strong { font:700 clamp(18px,2vw,32px) SimSun,serif; letter-spacing:.13em; white-space:nowrap; }
+.campaign-menu-card:is(:hover,:focus-visible) { outline:2px solid #ddc694; outline-offset:1px; }
+.campaign-menu-card:is(:hover,:focus-visible) img { transform:scale(1.035); }
+@media(max-width:767px){.campaign-menu-card img{height:clamp(95px,17vh,140px)}}
+@media(max-width:480px){.start-menu .start-pv-trigger{width:46px;padding:0}}
+@media(prefers-reduced-motion:reduce){.campaign-menu-card img{transition:none}}
+.start-menu .start-menu-archive { flex-direction:row-reverse; align-items:center; gap:8px; right:clamp(14px,2vw,32px); top:15px; }
+.start-menu .start-version-trigger { top:10px; left:clamp(14px,2vw,32px); }
+.start-menu .start-version-trigger img,.start-menu .start-credits-trigger img { width:clamp(60px,8vw,104px); height:clamp(60px,8vw,104px); object-fit:contain; }
+.start-menu .start-pv-trigger { position:relative; top:auto; right:auto; margin:0; }
+@media(min-width:620px) and (max-width:1023px){.campaign-menu-card img {height:clamp(110px,21vh,182px)}}
+@media(max-width:480px){.start-menu .start-menu-archive{right:38px;gap:4px}}
+@media(max-height:600px){.start-menu .start-version-trigger img,.start-menu .start-credits-trigger img{width:48px;height:48px}.start-menu .start-menu-archive{top:4px}.start-menu>div.relative {padding-top:60px}.campaign-menu-card img{height:95px}}

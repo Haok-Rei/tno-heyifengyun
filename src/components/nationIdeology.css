@@ -124,3 +124,7 @@
 .nation-module--spirits,.nation-module--focus { padding: 9px !important; }
 .nation-module--focus .nation-focus-card { padding: 7px !important; }
 .nation-module--cabinet .nation-advisor-empty { min-height: 88px; }
+
+.nation-ruling-plaque { flex-direction:column; justify-content:center; gap:0; padding:3px 1px 5px; text-align:center; }
+.nation-ruling-plaque strong,.nation-ruling-plaque small { white-space:nowrap; }
+.nation-faction-dossier .faction-doctrine { margin:2px 0 0; font-size:11px; color:#dacaab; }

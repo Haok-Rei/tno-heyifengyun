@@ -4,6 +4,22 @@ guiTypes = {
         position = { x = 12 y = 260 }
         size = { width = 46 height = 44 }
         iconType = { name = "badge_frame" spriteType = "GFX_heyi_badge_plaque" scale = 1.28 alwaystransparent = yes }
+        iconType = { name = "leader_guard_compact" spriteType = "GFX_leader_guard_compact" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_guard_compact" }
+        iconType = { name = "leader_campus" spriteType = "GFX_leader_campus" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_campus" }
+        iconType = { name = "leader_parliament" spriteType = "GFX_leader_parliament" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_parliament" }
+        iconType = { name = "leader_coalition" spriteType = "GFX_leader_coalition" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_coalition" }
+        iconType = { name = "leader_reform" spriteType = "GFX_leader_reform" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_reform" }
+        iconType = { name = "leader_toad_orthodox" spriteType = "GFX_leader_toad_orthodox" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_toad_orthodox" }
+        iconType = { name = "leader_red_toad" spriteType = "GFX_leader_red_toad" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_red_toad" }
+        iconType = { name = "leader_purge" spriteType = "GFX_leader_purge" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_purge" }
+        iconType = { name = "leader_commune" spriteType = "GFX_leader_commune" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_commune" }
+        iconType = { name = "leader_teacher_rod" spriteType = "GFX_leader_teacher_rod" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_teacher_rod" }
+        iconType = { name = "leader_cyber" spriteType = "GFX_leader_cyber" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_cyber" }
+        iconType = { name = "leader_capital" spriteType = "GFX_leader_capital" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_capital" }
+        iconType = { name = "leader_vacant" spriteType = "GFX_leader_vacant" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_vacant" }
+        iconType = { name = "leader_exam_reform" spriteType = "GFX_leader_exam_reform" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_exam_reform" }
+        iconType = { name = "leader_exam" spriteType = "GFX_leader_exam" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_exam" }
+        iconType = { name = "leader_guard_rule" spriteType = "GFX_leader_guard_rule" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_guard_rule" }
         iconType = { name = "conservatism_badge" spriteType = "GFX_ideology_conservatism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_conservatism" }
         iconType = { name = "liberalism_badge" spriteType = "GFX_ideology_liberalism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_liberalism" }
         iconType = { name = "socialism_badge" spriteType = "GFX_ideology_socialism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_socialism" }
