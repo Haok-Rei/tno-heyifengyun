@@ -1,7 +1,7 @@
 {
   "name": "hefei-order",
   "private": true,
-  "version": "9.6.12",
+  "version": "9.6.13",
   "type": "module",
   "scripts": {
     "writing": "node scripts/writing/editor.mjs",

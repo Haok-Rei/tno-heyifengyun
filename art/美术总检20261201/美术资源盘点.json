@@ -1,0 +1,266 @@
+{
+  "网页资源": {
+    ".": 1,
+    "campaign-art": 81,
+    "campus-panorama": 13,
+    "dispatch": 91,
+    "endings": 9,
+    "event-features": 467,
+    "event-scenes": 16,
+    "events": 25,
+    "flags": 4,
+    "gouxiong-art": 16,
+    "heyi-light": 192,
+    "hoi4": 302,
+    "loading": 66,
+    "portraits": 4,
+    "route-art-v2": 517,
+    "ui": 4
+  },
+  "网页公开目录": {
+    "doctrine": 30,
+    "ideology": 9,
+    "media": 1
+  },
+  "原生模组纹理": {
+    "event_pictures": 63,
+    "event_pictures/art_refresh_973": 3,
+    "event_pictures/dispatch": 60,
+    "event_pictures/features": 354,
+    "flags": 144,
+    "flags/medium": 144,
+    "flags/small": 144,
+    "fonts/heyi": 52,
+    "heyi/campaign_961": 69,
+    "interface": 3,
+    "interface/campus_panels": 2702,
+    "interface/goals": 208,
+    "interface/heyi": 1,
+    "interface/heyi_frontend": 13,
+    "interface/heyi_ideology_variants": 25,
+    "interface/heyi_light": 192,
+    "interface/ideas": 62,
+    "interface/ideologies": 4,
+    "interface/ideology_emblems": 10,
+    "interface/leader_doctrines": 30,
+    "interface/mechanism_icons": 69,
+    "interface/paper_research": 13,
+    "interface/regions": 164,
+    "interface/route_icons": 332,
+    "leaders/BAO": 1,
+    "leaders/HEF": 44,
+    "leaders/HFC": 1,
+    "leaders/HS6": 1,
+    "leaders/HS8": 1,
+    "leaders/LUY": 1,
+    "leaders/SHU": 1,
+    "leaders/YAO": 1,
+    "loadingscreens": 236
+  },
+  "项目美术源文件": {
+    "campus-reference": 3,
+    "事件配图": 39,
+    "人像": 83,
+    "国旗": 6,
+    "新闻图": 21,
+    "校园意识形态徽章": 42,
+    "版本快照": 22,
+    "结局CG-2026-10-23": 9,
+    "美术总检20261201": 57,
+    "美术素材": 64,
+    "载入图": 66
+  },
+  "同内容资源": {
+    "event-features": [],
+    "dispatch": [],
+    "route-art-v2": [],
+    "hoi4": [
+      [
+        "expanded/Ballot.png",
+        "pieces/Ballot.png"
+      ],
+      [
+        "expanded/Banner.png",
+        "pieces/Banner.png"
+      ],
+      [
+        "expanded/Bear.png",
+        "pieces/Bear.png"
+      ],
+      [
+        "expanded/Blueprints.png",
+        "pieces/Blueprints.png"
+      ],
+      [
+        "expanded/Book Open.png",
+        "pieces/Book Open.png"
+      ],
+      [
+        "expanded/Book.png",
+        "pieces/Book.png"
+      ],
+      [
+        "expanded/Brush.png",
+        "pieces/Brush.png"
+      ],
+      [
+        "expanded/Building.png",
+        "pieces/Building.png"
+      ],
+      [
+        "expanded/Bunker.png",
+        "pieces/Bunker.png"
+      ],
+      [
+        "expanded/Capitol.png",
+        "pieces/Capitol.png"
+      ],
+      [
+        "expanded/Cash Fan.png",
+        "pieces/Cash Fan.png"
+      ],
+      [
+        "expanded/Cash Flow Negative.png",
+        "pieces/Cash Flow Negative.png"
+      ],
+      [
+        "expanded/Circular Arrows.png",
+        "pieces/Circular Arrows.png"
+      ],
+      [
+        "expanded/Clock.png",
+        "pieces/Clock.png"
+      ],
+      [
+        "expanded/Computer.png",
+        "pieces/Computer.png"
+      ],
+      [
+        "expanded/Documents Classified.png",
+        "pieces/Documents Classified.png"
+      ],
+      [
+        "expanded/Fire.png",
+        "pieces/Fire.png"
+      ],
+      [
+        "expanded/Fist Colored.png",
+        "pieces/Fist Colored.png"
+      ],
+      [
+        "expanded/Guillotine.png",
+        "pieces/Guillotine.png"
+      ],
+      [
+        "expanded/Hand Writing.png",
+        "pieces/Hand Writing.png"
+      ],
+      [
+        "expanded/Handcuffs Broken.png",
+        "pieces/Handcuffs Broken.png"
+      ],
+      [
+        "expanded/Hands Shaking.png",
+        "pieces/Hands Shaking.png"
+      ],
+      [
+        "expanded/Hands Shaking2.png",
+        "pieces/Hands Shaking2.png"
+      ],
+      [
+        "expanded/Karl Marx.png",
+        "pieces/Karl Marx.png"
+      ],
+      [
+        "expanded/Map with Knife.png",
+        "pieces/Map with Knife.png"
+      ],
+      [
+        "expanded/Megaphone.png",
+        "pieces/Megaphone.png"
+      ],
+      [
+        "expanded/Padlock.png",
+        "pieces/Padlock.png"
+      ],
+      [
+        "expanded/Paper.png",
+        "pieces/Paper.png"
+      ],
+      [
+        "expanded/Parliament.png",
+        "pieces/Parliament.png"
+      ],
+      [
+        "expanded/Rifle.png",
+        "pieces/Rifle.png"
+      ],
+      [
+        "expanded/Rose.png",
+        "pieces/Rose.png"
+      ],
+      [
+        "expanded/Scales Golden.png",
+        "pieces/Scales Golden.png"
+      ],
+      [
+        "expanded/Shield Forward.png",
+        "pieces/Shield Forward.png"
+      ],
+      [
+        "expanded/Soldier Saluting.png",
+        "pieces/Soldier Saluting.png"
+      ],
+      [
+        "expanded/Spy.png",
+        "pieces/Spy.png"
+      ],
+      [
+        "expanded/Star Red.png",
+        "pieces/Star Red.png"
+      ]
+    ]
+  },
+  "原生图标注册": {
+    "heyi_district_procurement": [
+      "gfx/interface/route_icons/heyi_simple_heyi_district_procurement.dds"
+    ],
+    "heyi_district_research": [
+      "gfx/interface/route_icons/heyi_simple_heyi_district_research.dds"
+    ],
+    "heyi_campus_civil_war": [
+      "gfx/interface/ideas/heyi_campus_civil_war.dds",
+      "gfx/interface/route_icons/heyi_ri_campus_civil_war.dds"
+    ],
+    "heyi_law_balanced": [
+      "gfx/interface/ideas/heyi_law_balanced.dds",
+      "gfx/interface/route_icons/heyi_ri_law_balanced.dds"
+    ],
+    "heyi_law_free_schedule": [
+      "gfx/interface/ideas/heyi_law_free_schedule.dds",
+      "gfx/interface/route_icons/heyi_ri_law_free_schedule.dds"
+    ],
+    "heyi_law_student_assembly_hr": [
+      "gfx/interface/ideas/heyi_law_student_assembly_hr.dds",
+      "gfx/interface/route_icons/heyi_ri_law_student_assembly_hr.dds"
+    ],
+    "heyi_wu_spirit_wu_expansion_spirit": [
+      "gfx/interface/route_icons/heyi_ri_wu_spirit_wu_expansion_spirit.dds"
+    ],
+    "heyi_shushan_academic_cooperation": [
+      "gfx/interface/route_icons/heyi_ri_shushan_academic_cooperation.dds"
+    ],
+    "heyi_story_education_marketization": [
+      "gfx/interface/route_icons/heyi_ri_story_education_marketization.dds"
+    ],
+    "heyi_story_spirit_path_of_democracy": [
+      "gfx/interface/route_icons/heyi_ri_story_spirit_path_of_democracy.dds"
+    ]
+  },
+  "原生启用场景": {
+    "载入画廊新条目": 15,
+    "活动事件贴图": 4,
+    "私聊照片": 4
+  },
+  "网页联网图库占位": []
+}

@@ -1,0 +1,14 @@
+guiTypes = { containerWindowType = { name = "heyi_gouxiong_photo_window" position = { x = -390 y = -270 } size = { width = 780 height = 540 } orientation = center moveable = yes click_to_front = yes
+background = { name = "Background" spriteType = "GFX_heyi_ui_gouxiong_photo_background" }
+instantTextboxType = { name = "heyi_ui_gouxiong_photo_title" position = { x = 22 y = 8 } text = "heyi_ui_gouxiong_photo_title" font = "heyi_ui_30b" maxWidth = 590 maxHeight = 42 text_color_code = L alwaystransparent = yes }
+buttonType = { name = "heyi_ui_gouxiong_photo_close" position = { x = 693 y = 13 } quadTextureSprite = "GFX_heyi_ui_gouxiong_photo_close_button" buttonText = "heyi_ui_gouxiong_photo_close" buttonFont = "heyi_ui_14" pdx_tooltip = "heyi_ui_gouxiong_photo_close_tip" clicksound = click_default }
+iconType = { name = "heyi_ui_gouxiong_photo_scene_dabi" spriteType = "GFX_heyi_ui_gouxiong_photo_scene_dabi" position = { x = 31 y = 82 } scale = 1 alwaystransparent = yes }
+iconType = { name = "heyi_ui_gouxiong_photo_scene_maodun" spriteType = "GFX_heyi_ui_gouxiong_photo_scene_maodun" position = { x = 31 y = 82 } scale = 1 alwaystransparent = yes }
+iconType = { name = "heyi_ui_gouxiong_photo_scene_lante" spriteType = "GFX_heyi_ui_gouxiong_photo_scene_lante" position = { x = 31 y = 82 } scale = 1 alwaystransparent = yes }
+iconType = { name = "heyi_ui_gouxiong_photo_scene_wushuo" spriteType = "GFX_heyi_ui_gouxiong_photo_scene_wushuo" position = { x = 31 y = 82 } scale = 1 alwaystransparent = yes }
+instantTextboxType = { name = "heyi_ui_gouxiong_photo_caption_dabi" position = { x = 32 y = 461 } text = "heyi_ui_gouxiong_photo_caption_dabi" font = "heyi_ui_18b" maxWidth = 714 maxHeight = 44 text_color_code = L alwaystransparent = yes }
+instantTextboxType = { name = "heyi_ui_gouxiong_photo_caption_maodun" position = { x = 32 y = 461 } text = "heyi_ui_gouxiong_photo_caption_maodun" font = "heyi_ui_18b" maxWidth = 714 maxHeight = 44 text_color_code = L alwaystransparent = yes }
+instantTextboxType = { name = "heyi_ui_gouxiong_photo_caption_lante" position = { x = 32 y = 461 } text = "heyi_ui_gouxiong_photo_caption_lante" font = "heyi_ui_18b" maxWidth = 714 maxHeight = 44 text_color_code = L alwaystransparent = yes }
+instantTextboxType = { name = "heyi_ui_gouxiong_photo_caption_wushuo" position = { x = 32 y = 461 } text = "heyi_ui_gouxiong_photo_caption_wushuo" font = "heyi_ui_18b" maxWidth = 714 maxHeight = 44 text_color_code = L alwaystransparent = yes }
+instantTextboxType = { name = "heyi_ui_gouxiong_photo_disclosure" position = { x = 32 y = 511 } text = "heyi_ui_gouxiong_photo_disclosure" font = "heyi_ui_12" maxWidth = 716 maxHeight = 18 text_color_code = g alwaystransparent = yes }
+} }

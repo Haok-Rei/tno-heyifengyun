@@ -52,42 +52,13 @@ const STORY_EVENT_ASSET_URLS: Partial<Record<AssetKey, string>> = [...Object.key
 }, {} as Partial<Record<AssetKey, string>>);
 
 export const ASSET_URLS: Record<AssetKey, string> = {
-  placeholder_default: 'https://picsum.photos/seed/asset_fallback/800/500?grayscale',
+  placeholder_default: loadingArt('校道晨修'),
 
   news_default: NEWS_ARTWORK.schoolOpening,
   storyevent_default: loadingArt('B3夜读'),
 
-  leader_feng_anbao: 'https://i.postimg.cc/0KD1kzvY/feng-an-bao.png',
-  leader_wang_zhaokai: 'https://i.postimg.cc/CKzd8r22/wang-zhao-kai4.png',
-  leader_pan_renyue: 'https://i.postimg.cc/Hr5z6b2F/pan-ren-yue5.png',
-  leader_lu_bohan: 'https://i.postimg.cc/WpQKcDjd/lu-bo-han.png',
-  leader_gouxiong: 'https://i.postimg.cc/RFygTHhx/gou-xiong2.png',
-  leader_hao_bang: 'https://i.postimg.cc/v81jK7Rf/hao-bang.png',
-  leader_feng_anxiang: 'https://i.postimg.cc/Prrg7J9c/feng-an-xiang.png',
-  leader_yang_yule: 'https://i.postimg.cc/2bPfN4sV/yang-yu-le4.jpg',
-  leader_vacant: 'https://picsum.photos/seed/vacant/200/300',
 
-  advisor_default: 'https://picsum.photos/seed/advisor/100/150?grayscale',
-  advisor_zhou_chen: 'https://picsum.photos/seed/zhou_chen/100/150?grayscale',
-  advisor_li_jingkai: 'https://picsum.photos/seed/li_jingkai/100/150?grayscale',
-  advisor_you_guanglei: 'https://picsum.photos/seed/you_guanglei/100/150?grayscale',
-  advisor_wu_fujun: 'https://picsum.photos/seed/wu_fujun/100/150?grayscale',
-  advisor_yang_yule: 'https://picsum.photos/seed/yang_yule_advisor/100/150?grayscale',
-  advisor_jiang_haobang: 'https://i.postimg.cc/v81jK7Rf/hao-bang.png',
-  advisor_wang_juanhao_vanguard: 'https://i.postimg.cc/KYfFy03C/wang-jun-hao.png',
-  advisor_wang_zhaokai_advisor: 'https://i.postimg.cc/CKzd8r22/wang-zhao-kai4.png',
-  advisor_gouxiong_advisor: 'https://i.postimg.cc/RFygTHhx/gou-xiong2.png',
-  advisor_lu_bohan: 'https://i.postimg.cc/WpQKcDjd/lu-bo-han.png',
-  advisor_shi_ji: 'https://i.postimg.cc/fW6FQ3Zk/shi-ji.png',
-  advisor_zhou_hongbing: 'https://i.postimg.cc/mZcqn3xH/zhou-hong-bin.jpg',
 
-  faction_default: 'https://picsum.photos/seed/faction_default/200/300?grayscale',
-  faction_orthodox: 'https://i.postimg.cc/CKzd8r22/wang-zhao-kai4.png',
-  faction_libertarian_socialist: 'https://i.postimg.cc/v81jK7Rf/hao-bang.png',
-  faction_anarchist: 'https://i.postimg.cc/fW6FQ3Zk/shi-ji.png',
-  faction_internet_philosopher: 'https://i.postimg.cc/mZcqn3xH/zhou-hong-bin.jpg',
-  faction_authoritarian: 'https://i.postimg.cc/WpQKcDjd/lu-bo-han.png',
-  faction_gouxiong: 'https://i.postimg.cc/RFygTHhx/gou-xiong2.png',
 
   ending_game_over_pan: ENDING_ARTWORK['game_over_pan'],
   ending_game_over_wang: ENDING_ARTWORK['game_over_wang'],
@@ -137,18 +108,18 @@ export const ASSET_URLS: Record<AssetKey, string> = {
   superevent_despair_corridor: loadingArt('B3三层'),
   superevent_wu_crackdown: loadingArt('总攻前夜'),
 
-  mechanic_jidi_rnd_product_1: 'https://i.postimg.cc/NKKPM6GV/jd1.png',
-  mechanic_jidi_rnd_product_2: 'https://i.postimg.cc/QFvYWFVq/jd2.png',
-  mechanic_jidi_rnd_product_3: 'https://i.postimg.cc/bZZFJxY0/jd3.png',
-  mechanic_newOriental_rnd_product_1: 'https://i.postimg.cc/G44S2F3K/jd4.png',
-  mechanic_newOriental_rnd_product_2: 'https://i.postimg.cc/zy42RyVz/jd5.png',
-  mechanic_newOriental_rnd_product_3: 'https://i.postimg.cc/bGbC0qtq/jd6.png',
-  mechanic_teachers_rnd_product_1: 'https://i.postimg.cc/zLWtwqgh/jd7.png',
-  mechanic_teachers_rnd_product_2: 'https://i.postimg.cc/5Hv75fCY/jd8.png',
-  mechanic_teachers_rnd_product_3: 'https://i.postimg.cc/HJ5Z0Ty0/jd9.png',
-  mechanic_cyber_deconstruction_cover: 'https://picsum.photos/seed/mechanic_cyber_deconstruction_cover/200/300',
-  mechanic_yang_desk_wood_pattern: 'https://www.transparenttextures.com/patterns/wood-pattern.png',
-  mechanic_yang_desk_diagmonds_pattern: 'https://www.transparenttextures.com/patterns/diagmonds-light.png',
+  mechanic_jidi_rnd_product_1: new URL("../assets/event-features/jidi_rnd_product_1.webp", import.meta.url).href,
+  mechanic_jidi_rnd_product_2: new URL("../assets/event-features/jidi_rnd_product_2.webp", import.meta.url).href,
+  mechanic_jidi_rnd_product_3: new URL("../assets/event-features/jidi_rnd_product_3.webp", import.meta.url).href,
+  mechanic_newOriental_rnd_product_1: new URL("../assets/event-features/newOriental_rnd_product_1.webp", import.meta.url).href,
+  mechanic_newOriental_rnd_product_2: new URL("../assets/event-features/newOriental_rnd_product_2.webp", import.meta.url).href,
+  mechanic_newOriental_rnd_product_3: new URL("../assets/event-features/newOriental_rnd_product_3.webp", import.meta.url).href,
+  mechanic_teachers_rnd_product_1: new URL("../assets/event-features/teachers_rnd_product_1.webp", import.meta.url).href,
+  mechanic_teachers_rnd_product_2: new URL("../assets/event-features/teachers_rnd_product_2.webp", import.meta.url).href,
+  mechanic_teachers_rnd_product_3: new URL("../assets/event-features/teachers_rnd_product_3.webp", import.meta.url).href,
+  mechanic_cyber_deconstruction_cover: new URL("../assets/gouxiong-art/projection.webp", import.meta.url).href,
+  mechanic_yang_desk_wood_pattern: new URL("../assets/ui/desk-wood.webp", import.meta.url).href,
+  mechanic_yang_desk_diagmonds_pattern: new URL("../assets/ui/desk-paper.webp", import.meta.url).href,
 
   ui_main_background: loadingArt('及第之梦'),
   ui_thumbnail_1: loadingArt('B3革命'),
@@ -200,27 +171,27 @@ export const ASSET_URLS: Record<AssetKey, string> = {
 
 export const GOUXIONG_AVATAR_ASSETS = {
   gx: LOCAL_GOUXIONG_PORTRAIT,
-  dabi: 'https://picsum.photos/seed/dabi_avatar/256/256',
-  maodun: 'https://picsum.photos/seed/maodun_avatar/256/256',
-  lante: 'https://picsum.photos/seed/lante_avatar/256/256',
-  wushuo: 'https://picsum.photos/seed/wushuo_avatar/256/256',
+  dabi: new URL("../assets/gouxiong-art/dabi.webp", import.meta.url).href,
+  maodun: new URL("../assets/gouxiong-art/maodun.webp", import.meta.url).href,
+  lante: new URL("../assets/gouxiong-art/lante.webp", import.meta.url).href,
+  wushuo: new URL("../assets/gouxiong-art/wushuo.webp", import.meta.url).href,
 } as const;
 
 export const GOUXIONG_CYBER_POSTER_ASSETS: Record<string, string> = {
-  demon_slayer: 'https://picsum.photos/seed/gx_poster_demon_slayer/800/1200',
-  aot: 'https://picsum.photos/seed/gx_poster_aot/800/1200',
-  takagi: 'https://picsum.photos/seed/gx_poster_takagi/800/1200',
-  mygo: 'https://picsum.photos/seed/gx_poster_mygo/800/1200',
-  frieren: 'https://picsum.photos/seed/gx_poster_frieren/800/1200',
-  bochi: 'https://picsum.photos/seed/gx_poster_bochi/800/1200',
-  eva: 'https://picsum.photos/seed/gx_poster_eva/800/1200',
+  demon_slayer: new URL("../assets/gouxiong-art/demon_slayer.webp", import.meta.url).href,
+  aot: new URL("../assets/gouxiong-art/aot.webp", import.meta.url).href,
+  takagi: new URL("../assets/gouxiong-art/takagi.webp", import.meta.url).href,
+  mygo: new URL("../assets/gouxiong-art/mygo.webp", import.meta.url).href,
+  frieren: new URL("../assets/gouxiong-art/frieren.webp", import.meta.url).href,
+  bochi: new URL("../assets/gouxiong-art/bochi.webp", import.meta.url).href,
+  eva: new URL("../assets/gouxiong-art/eva.webp", import.meta.url).href,
 };
 
 export const GOUXIONG_GAL_PHOTO_ASSETS: Record<string, { src: string; caption: string }> = {
-  dabi_1: { src: 'https://picsum.photos/seed/gx_photo_dabi_1/900/560', caption: '窗边的侧影，配文：别再说空话。' },
-  maodun_1: { src: 'https://picsum.photos/seed/gx_photo_maodun_1/900/560', caption: '训练场手套照，配文：明天按清单执行。' },
-  lante_1: { src: 'https://picsum.photos/seed/gx_photo_lante_1/900/560', caption: '游戏截图，配文：今晚通关，心情+1。' },
-  wushuo_1: { src: 'https://picsum.photos/seed/gx_photo_wushuo_1/900/560', caption: '手稿边角，配文：这一段终于像话了。' },
+  dabi_1: { src: new URL("../assets/gouxiong-art/dabi_1.webp", import.meta.url).href, caption: '窗边的侧影，配文：别再说空话。' },
+  maodun_1: { src: new URL("../assets/gouxiong-art/maodun_1.webp", import.meta.url).href, caption: '训练场手套照，配文：明天按清单执行。' },
+  lante_1: { src: new URL("../assets/gouxiong-art/lante_1.webp", import.meta.url).href, caption: '游戏截图，配文：今晚通关，心情+1。' },
+  wushuo_1: { src: new URL("../assets/gouxiong-art/wushuo_1.webp", import.meta.url).href, caption: '手稿边角，配文：这一段终于像话了。' },
 };
 
 const ENDING_IMAGE_KEY_BY_ID: Record<string, AssetKey> = {

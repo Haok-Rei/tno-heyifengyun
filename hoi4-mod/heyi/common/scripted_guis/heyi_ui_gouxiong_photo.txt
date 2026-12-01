@@ -1,0 +1,15 @@
+scripted_gui = { heyi_ui_gouxiong_photo = { context_type = player_context window_name = heyi_gouxiong_photo_window dirty = heyi_gui_dirty visible = { tag = HEF has_country_flag = heyi_ui_gouxiong_chat_open has_country_flag = heyi_gal_photo_open has_country_flag = heyi_route_active_gouxiong_tree NOT = { has_country_flag = heyi_ended } } effects = {
+heyi_ui_gouxiong_photo_close_click = { if = { limit = { always = yes } clr_country_flag = heyi_gal_photo_open heyi_refresh_gui = yes heyi_refresh_gui = yes } }
+} triggers = {
+heyi_ui_gouxiong_photo_scene_dabi_visible = { check_variable = { heyi_gal_photo_selected = 1 } }
+heyi_ui_gouxiong_photo_scene_maodun_visible = { check_variable = { heyi_gal_photo_selected = 2 } }
+heyi_ui_gouxiong_photo_scene_lante_visible = { check_variable = { heyi_gal_photo_selected = 3 } }
+heyi_ui_gouxiong_photo_scene_wushuo_visible = { check_variable = { heyi_gal_photo_selected = 4 } }
+heyi_ui_gouxiong_photo_close_click_enabled = { always = yes }
+heyi_ui_gouxiong_photo_caption_dabi_visible = { check_variable = { heyi_gal_photo_selected = 1 } }
+heyi_ui_gouxiong_photo_caption_maodun_visible = { check_variable = { heyi_gal_photo_selected = 2 } }
+heyi_ui_gouxiong_photo_caption_lante_visible = { check_variable = { heyi_gal_photo_selected = 3 } }
+heyi_ui_gouxiong_photo_caption_wushuo_visible = { check_variable = { heyi_gal_photo_selected = 4 } }
+} properties = {
+
+} } }

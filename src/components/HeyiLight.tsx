@@ -3,6 +3,8 @@ import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } fr
 import { X } from 'lucide-react';
 import type { GameState } from '../types';
 import { getHeyiLightSnapshot, type HeyiZone } from '../engine/heyiLight';
+import HeyiLightSpirit from './HeyiLightSpirit';
+import { CAMPUS_PANORAMAS } from '../config/campusPanoramas';
 import './heyiLight.css';
 import {CampusBuilding,CampusEntrance,CampusGatehouse,getStructureProfile} from './CampusStructures';
 import './campusStructures.css';
@@ -11,6 +13,7 @@ import { CampusGround, CampusTrees, StreetFurniture, CampusRouteObjects, CampusE
 
 interface Props { state: GameState; onClose: () => void }
 type Snapshot = ReturnType<typeof getHeyiLightSnapshot>;
+const OBSERVATION_ORDER: HeyiZone[] = ['gate', 'sign', 'building', 'road', 'trees', 'guard', 'students', 'teachers'];
 type Point = { x: number; y: number };
 function Person({ x, y, teacher = false, tired = false, stride = 0, active, snapshot, onZone, onPointer }: { x: number; y: number; teacher?: boolean; tired?: boolean; stride?: number; active: HeyiZone | null; snapshot: Snapshot; onZone: (zone: HeyiZone | null, anchor?: Point) => void; onPointer: (event: PointerEvent<SVGElement>, zone: HeyiZone) => void }) {
   const zone: HeyiZone = teacher ? 'teachers' : 'students';
@@ -71,6 +74,11 @@ function Scene({ snapshot, chapter, branch, month, viewBox, active, onZone, onPo
 export default function HeyiLight({ state, onClose }: Props) {
   const snapshot = getHeyiLightSnapshot(state);
   const artScene = getCampusArtScene(state,snapshot);
+  const chapter = getCampusArtChapter(state, artScene);
+  const branch = getCampusArtBranch(state);
+  const panorama = CAMPUS_PANORAMAS[branch === 'spring' ? 'spring' : artScene.route];
+  const [sceneMode, setSceneMode] = useState<'panorama' | 'map'>('panorama');
+  const [selectedZone, setSelectedZone] = useState<HeyiZone>('gate');
   const [active, setActive] = useState<HeyiZone | null>(null);
   const [point, setPoint] = useState<Point>({ x: 0, y: 0 });
   const [viewBox, setViewBox] = useState('0 0 1200 700');
@@ -114,13 +122,18 @@ export default function HeyiLight({ state, onClose }: Props) {
     document.addEventListener('keydown', keydown);
     return () => document.removeEventListener('keydown', keydown);
   }, [onClose]);
+  const zone = snapshot.zones[selectedZone];
+  const observationDate = String(state.date.getFullYear()) + '年' + (state.date.getMonth() + 1) + '月' + state.date.getDate() + '日';
   const trend = snapshot.target > snapshot.value + 1 ? '↗' : snapshot.target < snapshot.value - 1 ? '↘' : '→';
   const trendText = trend === '↗' ? '缓慢回升' : trend === '↘' ? '持续下行' : '基本平稳';
   const gaugeColor = snapshot.value < 25 ? '#c56f63' : snapshot.value < 48 ? '#c4a079' : snapshot.value < 72 ? '#89c2c5' : '#a9d2b1';
   const toneColor = active ? snapshot.zones[active].tone === 'danger' ? '#d47870' : snapshot.zones[active].tone === 'strained' ? '#d2a77f' : snapshot.zones[active].tone === 'good' ? '#a8d3b0' : '#81c9d4' : '#81c9d4';
   return <section className={"heyi-light-v2 heyi-light-v2--"+snapshot.route} role="region" aria-labelledby="heyi-light-title">
     <header className="heyi-light-v2__header">
-      <div className="heyi-light-v2__title"><span>{snapshot.route==='uprising'?snapshot.headline+' / B3':'档案 / CAMPUS OBSERVATION'}</span><h2 id="heyi-light-title">合一之光</h2></div>
+      <div className="heyi-light-v2__title">
+        <HeyiLightSpirit state={state} />
+        <div><span>{observationDate}</span><h2 id="heyi-light-title">合一之光</h2></div>
+      </div>
       <div className="heyi-light-v2__value" role="meter" aria-label="合一值" aria-valuemin={0} aria-valuemax={100} aria-valuenow={snapshot.value} aria-valuetext={snapshot.value + '，' + trendText} style={{ '--heyi-gauge': gaugeColor } as CSSProperties}>
         <div className="heyi-light-v2__readout"><span>合一值 <small>HE YI INDEX</small></span><strong>{snapshot.value.toString().padStart(2, '0')}</strong><div className="heyi-light-v2__trend">
           <svg viewBox="0 0 58 34" role="img" aria-label={`当前${snapshot.value}，长期趋向${Math.round(snapshot.target)}，${trendText}`}>
@@ -136,14 +149,35 @@ export default function HeyiLight({ state, onClose }: Props) {
       </div>
       <button type="button" className="heyi-light-v2__close" onClick={onClose} aria-label="关闭合一之光"><X size={18} /></button>
     </header>
-    <div ref={sceneRef} className="heyi-light-v2__scene-wrap">
-      <Scene snapshot={artScene} chapter={getCampusArtChapter(state,artScene)} branch={getCampusArtBranch(state)} month={state.date.getMonth()} viewBox={viewBox} active={active} onZone={onZone} onPointer={onPointer} />
-      {active && sceneRef.current && <Preview anchor={sceneRef.current} point={point} dismiss={()=>setActive(null)}><div className="heyi-light-v2__tooltip" role="status" style={{
-        left: Math.min(point.x + 18, Math.max(8, (sceneRef.current?.clientWidth ?? 600) - 284)),
-        top: Math.min(point.y + 18, Math.max(8, (sceneRef.current?.clientHeight ?? 400) - 118)),
-        '--heyi-status': toneColor,
-      } as CSSProperties}><span>观察 / {snapshot.zones[active].label} <b>{snapshot.zones[active].status}</b></span><p>{snapshot.zones[active].description}</p></div></Preview>}
-      <div className="heyi-light-v2__stamp" aria-hidden="true">{state.date.getFullYear()} / {String(state.date.getMonth() + 1).padStart(2, '0')} / {String(state.date.getDate()).padStart(2, '0')}</div>
+    <div className="heyi-observation-layout">
+      <div ref={sceneRef} className="heyi-light-v2__scene-wrap">
+        {sceneMode === 'panorama' && <img className="heyi-panorama" src={panorama} alt={snapshot.headline} data-mood={snapshot.mood} />}
+        <div className="heyi-view-mode" role="group" aria-label="校园视图">
+          <button type="button" aria-pressed={sceneMode === 'panorama'} onClick={() => { setSceneMode('panorama'); setActive(null); }}>校园画卷</button>
+          <button type="button" aria-pressed={sceneMode === 'map'} onClick={() => setSceneMode('map')}>互动示意</button>
+        </div>
+        {sceneMode === 'map' && <Scene snapshot={artScene} chapter={chapter} branch={branch} month={state.date.getMonth()} viewBox={viewBox} active={active} onZone={onZone} onPointer={onPointer} />}
+        {active && sceneRef.current && <Preview anchor={sceneRef.current} point={point} dismiss={()=>setActive(null)}><div className="heyi-light-v2__tooltip" role="status" style={{
+          left: Math.min(point.x + 18, Math.max(8, (sceneRef.current?.clientWidth ?? 600) - 284)),
+          top: Math.min(point.y + 18, Math.max(8, (sceneRef.current?.clientHeight ?? 400) - 118)),
+          '--heyi-status': toneColor,
+        } as CSSProperties}><span>观察 / {snapshot.zones[active].label} <b>{snapshot.zones[active].status}</b></span><p>{snapshot.zones[active].description}</p></div></Preview>}
+      </div>
+      <aside className="heyi-observation">
+        <div className="heyi-observation__summary">
+          <h3>{snapshot.headline}</h3><p>{snapshot.overview}</p>
+          <div className="heyi-observation__target"><span>当前 {snapshot.value}</span><span>长期趋向 {Math.round(snapshot.target)}</span></div>
+        </div>
+        <div className="heyi-observation__zones" role="group" aria-label="校园观察点">
+          {OBSERVATION_ORDER.map(id => <button key={id} type="button" aria-pressed={selectedZone === id}
+            onClick={() => setSelectedZone(id)} data-tone={snapshot.zones[id].tone}>
+            <span>{snapshot.zones[id].label}</span><small>{snapshot.zones[id].status}</small>
+          </button>)}
+        </div>
+        <div className="heyi-observation__detail" aria-live="polite" data-tone={zone.tone}>
+          <h4>{zone.label}<span>{zone.status}</span></h4><p>{zone.description}</p>
+        </div>
+      </aside>
     </div>
   </section>;
 }

@@ -1,0 +1,227 @@
+{
+  "opening": {
+    "maze_score": 0.0005455537370430987,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "uprising": {
+    "maze_score": 0.0008183306055646482,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "democracy": {
+    "maze_score": 0.0010911074740861974,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "despair": {
+    "maze_score": 0.0019094380796508457,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "haobang": {
+    "maze_score": 0.00027277686852154935,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "yang": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "jidi": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "gouxiong": {
+    "maze_score": 0.00027277686852154935,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "wu": {
+    "maze_score": 0.00027277686852154935,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "bill_student_welfare_failed": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "bill_club_freedom_passed": {
+    "maze_score": 0.0004492362982929021,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "yang_yule_write_papers": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "gx_cyber_complete_frieren": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "gx_cyber_start_mygo": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "haobang_merge_bear_done": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "jidi_riot_lockdown_3": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "wu_uprising_aud_event": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "newOriental_rnd_product_2": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "mock_exam_approach_event": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "reform_capital_crisis": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "yy_title_stage3_defense": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "yang_yule_welcome_inspection": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "committee_vanguard": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "campus_trees": {
+    "maze_score": 0.0004492362982929021,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "campus_library": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "revolution": {
+    "maze_score": 0.0001320829480914014,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "reform": {
+    "maze_score": 0.0005283317923656056,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "jidi_riot": {
+    "maze_score": 0.0001320829480914014,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "spring": {
+    "maze_score": 0.0002641658961828028,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "dabi": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "maodun": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "lante": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "wushuo": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "demon_slayer": {
+    "maze_score": 0.001358080579447714,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "aot": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "takagi": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "mygo": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "frieren": {
+    "maze_score": 0.0004526935264825713,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "bochi": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "eva": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "dabi_1": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "maodun_1": {
+    "maze_score": 0.033952014486192846,
+    "action": "demaze",
+    "grid_removed": false
+  },
+  "lante_1": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "wushuo_1": {
+    "maze_score": 0.0004526935264825713,
+    "action": "no-op",
+    "grid_removed": false
+  },
+  "projection": {
+    "maze_score": 0.0,
+    "action": "no-op",
+    "grid_removed": false
+  }
+}

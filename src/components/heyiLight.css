@@ -45,7 +45,6 @@
 .heyi-light-v2__tooltip span { display: block; margin-bottom: 6px; color: #81c9d4; font: bold 11px 'Courier New', monospace; letter-spacing: .08em; }
 .heyi-light-v2__tooltip span b { float: right; margin-left: 12px; color: var(--heyi-status); font-size: 11px; }
 .heyi-light-v2__tooltip p { margin: 0; font-size: 12px; line-height: 1.6; }
-.heyi-light-v2__stamp { position: absolute; right: 13px; bottom: 10px; color: #77969b; font: 11px 'Courier New', monospace; letter-spacing: .1em; pointer-events: none; text-shadow: 0 1px 3px #000; }
 @keyframes heyi-ember { from { opacity: .65; transform: scaleY(.94); } to { opacity: 1; transform: scaleY(1.06); } }
 @keyframes heyi-window-breathe { 0%, 12%, 100% { opacity: .28; } 24%, 74% { opacity: 1; } 84% { opacity: .52; } }
 @keyframes heyi-walk { 0%, 100% { translate: -20px 0; } 45% { translate: 31px -1px; } 55% { translate: 31px -1px; } }
@@ -102,3 +101,45 @@
 @keyframes uprising-broadcast { 0%, 100% { opacity: .22; } 48% { opacity: .95; } }
 @media (prefers-reduced-motion: reduce) { .campus-uprising-courier, .campus-broadcast { animation: none; } }
 .campus-uprising .heyi-cloth, .campus-uprising-gate .heyi-cloth, .campus-building-details[data-route="uprising"] .heyi-cloth { fill: #251615; }
+
+
+.heyi-light-v2__title { display:flex; align-items:center; gap:10px; }
+.heyi-light-v2__title .heyi-spirit { display:block; width:46px; height:50px; flex:none; }
+.heyi-observation-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,280px); flex:1; min-height:0; }
+.heyi-panorama { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 54%; }
+.heyi-panorama[data-mood="weary"] { filter:saturate(.82) brightness(.86); }
+.heyi-panorama[data-mood="ruin"] { filter:saturate(.65) brightness(.73); }
+.heyi-view-mode { position:absolute; z-index:1; top:9px; left:9px; display:flex; gap:2px; border:1px solid #677774; background:#081315ed; padding:2px; }
+.heyi-view-mode button { padding:5px 9px; color:#d2ddd6; font-size:11px; }
+.heyi-view-mode button[aria-pressed="true"] { background:#35565c; color:#f2f4e8; }
+.heyi-observation { overflow:auto; padding:12px; display:flex; flex-direction:column; gap:12px; background:linear-gradient(140deg,#17252a,#0b1316); border-left:1px solid #527780; }
+.heyi-observation h3,.heyi-observation h4 { margin:0 0 5px; color:#e5d8ba; font:700 16px 'SimSun',serif; }
+.heyi-observation p { margin:0; color:#c7d4cf; font-size:12px; line-height:1.65; }
+.heyi-observation__target { display:flex; flex-wrap:wrap; gap:5px 12px; margin-top:7px; color:#9eb7ad; font-size:11px; }
+.heyi-observation__zones { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px; }
+.heyi-observation__zones button { padding:5px 7px; text-align:left; border:1px solid #405a5e; background:#101e23; color:#e4e7dc; font-size:12px; }
+.heyi-observation__zones button[aria-pressed="true"] { background:#234049; border-color:#89b8bd; }
+.heyi-observation__zones small { display:block; color:var(--observation-tone,#a4bbc0); font-size:10px; }
+.heyi-observation__detail { padding:8px; border-left:2px solid var(--observation-tone,#89b8bd); background:#0c171b; }
+.heyi-observation__detail h4 { display:flex; justify-content:space-between; align-items:baseline; gap:5px; }
+.heyi-observation__detail h4 span { color:var(--observation-tone,#a4bbc0); font:11px 'Microsoft YaHei',sans-serif; }
+.heyi-observation [data-tone="good"] { --observation-tone:#add5ae; }
+.heyi-observation [data-tone="strained"] { --observation-tone:#e2bd8a; }
+.heyi-observation [data-tone="danger"] { --observation-tone:#e2a29c; }
+.heyi-view-mode button:focus-visible,.heyi-observation button:focus-visible { outline:2px solid #d0e3dd; outline-offset:-2px; }
+@media(max-width:780px) {
+  .heyi-observation-layout { display:block; overflow:auto; }
+  .heyi-light-v2__scene-wrap { height:clamp(140px,32vh,260px); }
+  .heyi-observation { overflow:visible; border-left:0; border-top:1px solid #527780; }
+  .heyi-observation__zones { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .heyi-light-v2__header { height:auto; min-height:62px; gap:5px; }
+  .heyi-light-v2__value { width:min(48%,210px); }
+  .heyi-light-v2__title .heyi-spirit { display:none; }
+  .heyi-light-v2__title h2 { font-size:15px; white-space:nowrap; letter-spacing:.06em; }
+  .heyi-light-v2__trend svg { width:36px; }
+}
+@media(max-width:480px) {
+  .heyi-light-v2__trend svg { display:none; }
+  .heyi-light-v2__trend em { white-space:nowrap; }
+  .heyi-observation__zones button { padding-inline:4px; }
+}

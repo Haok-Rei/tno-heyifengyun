@@ -1,0 +1,1190 @@
+add_namespace = heyi_jidi
+country_event = { id = heyi_jidi.1000
+title = heyi_jidi_repeat_jidi_sell_gdp_for_stab_t
+desc = heyi_jidi_repeat_jidi_sell_gdp_for_stab_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_jidi_sell_gdp_for_stab_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_jidi_sell_gdp_for_stab }
+clr_country_flag = heyi_jidi_pending_jidi_sell_gdp_for_stab
+if = { limit = { check_variable = { heyi_jidi_gdp > 99.99 }
+NOT = { has_country_flag = heyi_jidi_locked_gdp } }
+add_to_variable = { heyi_jidi_gdp = -100 }
+add_stability = 0.1 }
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_12f500e024511beb }
+country_event = { id = heyi_jidi.1001
+title = heyi_jidi_repeat_jidi_sell_gdp_for_pp_t
+desc = heyi_jidi_repeat_jidi_sell_gdp_for_pp_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_jidi_sell_gdp_for_pp_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_jidi_sell_gdp_for_pp }
+clr_country_flag = heyi_jidi_pending_jidi_sell_gdp_for_pp
+if = { limit = { check_variable = { heyi_jidi_gdp > 99.99 }
+NOT = { has_country_flag = heyi_jidi_locked_gdp } }
+add_to_variable = { heyi_jidi_gdp = -100 }
+add_political_power = 50 }
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_c3ee3004c5f4f0ed }
+country_event = { id = heyi_jidi.1
+title = heyi_jidi_1_t
+desc = heyi_jidi_1_d
+is_triggered_only = yes
+option = { name = heyi_jidi_1_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_1 } }
+set_country_flag = heyi_jidi_event_settled_1
+custom_effect_tooltip = heyi_jidi_1_effects
+hidden_effect = { add_to_variable = { heyi_tile_admin_main = -8 } }
+hidden_effect = { add_to_variable = { heyi_tile_dorm_1_4 = -5 } }
+hidden_effect = { add_to_variable = { heyi_tile_canteen = -5 } }
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_3d1b13f4a0ad3fe2 }
+country_event = { id = heyi_jidi.2
+title = heyi_jidi_2_t
+desc = heyi_jidi_2_d
+is_triggered_only = yes
+option = { name = heyi_jidi_2_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_2 } }
+set_country_flag = heyi_jidi_event_settled_2
+custom_effect_tooltip = heyi_jidi_2_effects
+hidden_effect = { add_to_variable = { heyi_tile_admin_main = -5 } }
+hidden_effect = { add_to_variable = { heyi_tile_court_area = -5 } }
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_afa44e1d7d8c6682 }
+country_event = { id = heyi_jidi.3
+title = heyi_jidi_3_t
+desc = heyi_jidi_3_d
+is_triggered_only = yes
+option = { name = heyi_jidi_3_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_3 } }
+set_country_flag = heyi_jidi_event_settled_3 } }
+picture = GFX_heyi_feature_effea14dac3a33a7 }
+country_event = { id = heyi_jidi.4
+title = heyi_jidi_4_t
+desc = heyi_jidi_4_d
+is_triggered_only = yes
+option = { name = heyi_jidi_4_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_4 } }
+set_country_flag = heyi_jidi_event_settled_4 } }
+picture = GFX_heyi_feature_9e6698a9342da208 }
+country_event = { id = heyi_jidi.5
+title = heyi_jidi_5_t
+desc = heyi_jidi_5_d
+is_triggered_only = yes
+option = { name = heyi_jidi_5_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_5 } }
+set_country_flag = heyi_jidi_event_settled_5 } }
+picture = GFX_heyi_feature_36ea9244a527d196 }
+country_event = { id = heyi_jidi.6
+title = heyi_jidi_6_t
+desc = heyi_jidi_6_d
+is_triggered_only = yes
+option = { name = heyi_jidi_6_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_6 } }
+set_country_flag = heyi_jidi_event_settled_6 } }
+picture = GFX_heyi_feature_e39147a3f1e16b4c }
+country_event = { id = heyi_jidi.7
+title = heyi_jidi_7_t
+desc = heyi_jidi_7_d
+is_triggered_only = yes
+option = { name = heyi_jidi_7_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_7 } }
+set_country_flag = heyi_jidi_event_settled_7 } }
+picture = GFX_heyi_feature_370a4fa61704d9e4 }
+country_event = { id = heyi_jidi.8
+title = heyi_jidi_8_t
+desc = heyi_jidi_8_d
+is_triggered_only = yes
+option = { name = heyi_jidi_8_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_8 } }
+set_country_flag = heyi_jidi_event_settled_8 } }
+picture = GFX_heyi_feature_39986ee0b9a134fd }
+country_event = { id = heyi_jidi.9
+title = heyi_jidi_9_t
+desc = heyi_jidi_9_d
+is_triggered_only = yes
+option = { name = heyi_jidi_9_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_9 } }
+set_country_flag = heyi_jidi_event_settled_9 } }
+picture = GFX_heyi_feature_e9d57adc18552414 }
+country_event = { id = heyi_jidi.10
+title = heyi_jidi_10_t
+desc = heyi_jidi_10_d
+is_triggered_only = yes
+option = { name = heyi_jidi_10_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_10 } }
+set_country_flag = heyi_jidi_event_settled_10 } }
+picture = GFX_heyi_feature_6012b0b3874e415c }
+country_event = { id = heyi_jidi.11
+title = heyi_jidi_11_t
+desc = heyi_jidi_11_d
+is_triggered_only = yes
+option = { name = heyi_jidi_11_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_11 } }
+set_country_flag = heyi_jidi_event_settled_11 } }
+picture = GFX_heyi_feature_7f9f6f32e87c918b }
+country_event = { id = heyi_jidi.12
+title = heyi_jidi_12_t
+desc = heyi_jidi_12_d
+is_triggered_only = yes
+option = { name = heyi_jidi_12_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_12 } }
+set_country_flag = heyi_jidi_event_settled_12 } }
+picture = GFX_heyi_feature_e834c22aeb0a21af }
+country_event = { id = heyi_jidi.13
+title = heyi_jidi_13_t
+desc = heyi_jidi_13_d
+is_triggered_only = yes
+option = { name = heyi_jidi_13_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_13 } }
+set_country_flag = heyi_jidi_event_settled_13 } }
+picture = GFX_heyi_feature_490659b5463c6275 }
+country_event = { id = heyi_jidi.14
+title = heyi_jidi_14_t
+desc = heyi_jidi_14_d
+is_triggered_only = yes
+option = { name = heyi_jidi_14_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_14 } }
+set_country_flag = heyi_jidi_event_settled_14 } }
+picture = GFX_heyi_feature_ee0b867e59fe9557 }
+country_event = { id = heyi_jidi.15
+title = heyi_jidi_15_t
+desc = heyi_jidi_15_d
+is_triggered_only = yes
+option = { name = heyi_jidi_15_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_15 } }
+set_country_flag = heyi_jidi_event_settled_15 } }
+picture = GFX_heyi_feature_b7477c7f85f90605 }
+country_event = { id = heyi_jidi.16
+title = heyi_jidi_16_t
+desc = heyi_jidi_16_d
+is_triggered_only = yes
+option = { name = heyi_jidi_16_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_16 } }
+set_country_flag = heyi_jidi_event_settled_16 } }
+picture = GFX_heyi_feature_2ad5d32068ce23f5 }
+country_event = { id = heyi_jidi.17
+title = heyi_jidi_17_t
+desc = heyi_jidi_17_d
+is_triggered_only = yes
+option = { name = heyi_jidi_17_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_17 } }
+set_country_flag = heyi_jidi_event_settled_17 } }
+picture = GFX_heyi_feature_55f74f77c6ed4dfd }
+country_event = { id = heyi_jidi.18
+title = heyi_jidi_18_t
+desc = heyi_jidi_18_d
+is_triggered_only = yes
+option = { name = heyi_jidi_18_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_18 } }
+set_country_flag = heyi_jidi_event_settled_18 } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.19
+title = heyi_jidi_19_t
+desc = heyi_jidi_19_d
+is_triggered_only = yes
+option = { name = heyi_jidi_19_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_19 } }
+set_country_flag = heyi_jidi_event_settled_19 } }
+picture = GFX_heyi_feature_842400b9f83aa3b6 }
+country_event = { id = heyi_jidi.20
+title = heyi_jidi_20_t
+desc = heyi_jidi_20_d
+is_triggered_only = yes
+option = { name = heyi_jidi_20_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_20 } }
+set_country_flag = heyi_jidi_event_settled_20 } }
+picture = GFX_heyi_feature_c5f95cfb14ab4c56 }
+country_event = { id = heyi_jidi.21
+title = heyi_jidi_21_t
+desc = heyi_jidi_21_d
+is_triggered_only = yes
+option = { name = heyi_jidi_21_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_21 } }
+set_country_flag = heyi_jidi_event_settled_21 } }
+picture = GFX_heyi_feature_8cb21ee47337f083 }
+country_event = { id = heyi_jidi.22
+title = heyi_jidi_22_t
+desc = heyi_jidi_22_d
+is_triggered_only = yes
+option = { name = heyi_jidi_22_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_22 } }
+set_country_flag = heyi_jidi_event_settled_22 } }
+picture = GFX_heyi_feature_e1fa3b3953192cf7 }
+country_event = { id = heyi_jidi.23
+title = heyi_jidi_23_t
+desc = heyi_jidi_23_d
+is_triggered_only = yes
+option = { name = heyi_jidi_23_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_23 } }
+set_country_flag = heyi_jidi_event_settled_23
+heyi_jidi_event_jidi_ending_2_event = yes } }
+picture = GFX_heyi_feature_78338e953a2981b9 }
+country_event = { id = heyi_jidi.24
+title = heyi_jidi_24_t
+desc = heyi_jidi_24_d
+is_triggered_only = yes
+option = { name = heyi_jidi_24_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_24 } }
+set_country_flag = heyi_jidi_event_settled_24
+heyi_jidi_event_jidi_ending_3_event = yes } }
+picture = GFX_heyi_feature_63366b889d4cefa6 }
+country_event = { id = heyi_jidi.25
+title = heyi_jidi_25_t
+desc = heyi_jidi_25_d
+is_triggered_only = yes
+option = { name = heyi_jidi_25_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_25 } }
+set_country_flag = heyi_jidi_event_settled_25
+set_country_flag = heyi_ended
+set_country_flag = heyi_ending_jidi_2
+heyi_jidi_close_panels = yes
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_5a1e33055a989613 }
+country_event = { id = heyi_jidi.26
+title = heyi_jidi_26_t
+desc = heyi_jidi_26_d
+is_triggered_only = yes
+option = { name = heyi_jidi_26_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_26 } }
+set_country_flag = heyi_jidi_event_settled_26
+set_country_flag = heyi_ended
+set_country_flag = heyi_ending_jidi_1
+heyi_jidi_close_panels = yes
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_48e7e0673f8d3168 }
+country_event = { id = heyi_jidi.27
+title = heyi_jidi_27_t
+desc = heyi_jidi_27_d
+is_triggered_only = yes
+option = { name = heyi_jidi_27_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_27 } }
+set_country_flag = heyi_jidi_event_settled_27 } }
+picture = GFX_heyi_feature_ed6f0c6bdb56892a }
+country_event = { id = heyi_jidi.28
+title = heyi_jidi_28_t
+desc = heyi_jidi_28_d
+is_triggered_only = yes
+option = { name = heyi_jidi_28_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_28 } }
+set_country_flag = heyi_jidi_event_settled_28 } }
+picture = GFX_heyi_feature_306ab4315c1c42d3 }
+country_event = { id = heyi_jidi.29
+title = heyi_jidi_29_t
+desc = heyi_jidi_29_d
+is_triggered_only = yes
+option = { name = heyi_jidi_29_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_29 } }
+set_country_flag = heyi_jidi_event_settled_29 } }
+picture = GFX_heyi_feature_7133afe2e685e45a }
+country_event = { id = heyi_jidi.30
+title = heyi_jidi_30_t
+desc = heyi_jidi_30_d
+is_triggered_only = yes
+option = { name = heyi_jidi_30_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_30 } }
+set_country_flag = heyi_jidi_event_settled_30 } }
+picture = GFX_heyi_feature_7944d370952df60c }
+country_event = { id = heyi_jidi.31
+title = heyi_jidi_31_t
+desc = heyi_jidi_31_d
+is_triggered_only = yes
+option = { name = heyi_jidi_31_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_31 } }
+set_country_flag = heyi_jidi_event_settled_31 } }
+picture = GFX_heyi_feature_98c2688be0a6e380 }
+country_event = { id = heyi_jidi.32
+title = heyi_jidi_32_t
+desc = heyi_jidi_32_d
+is_triggered_only = yes
+option = { name = heyi_jidi_32_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_32 } }
+set_country_flag = heyi_jidi_event_settled_32 } }
+picture = GFX_heyi_feature_24dcb28c06a0abd3 }
+country_event = { id = heyi_jidi.33
+title = heyi_jidi_33_t
+desc = heyi_jidi_33_d
+is_triggered_only = yes
+option = { name = heyi_jidi_33_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_33 } }
+set_country_flag = heyi_jidi_event_settled_33 } }
+picture = GFX_heyi_feature_ebb08184abe6804e }
+country_event = { id = heyi_jidi.34
+title = heyi_jidi_34_t
+desc = heyi_jidi_34_d
+is_triggered_only = yes
+option = { name = heyi_jidi_34_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_34 } }
+set_country_flag = heyi_jidi_event_settled_34 } }
+picture = GFX_heyi_feature_644c13e3cd193d5c }
+country_event = { id = heyi_jidi.35
+title = heyi_jidi_35_t
+desc = heyi_jidi_35_d
+is_triggered_only = yes
+option = { name = heyi_jidi_35_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_35 } }
+set_country_flag = heyi_jidi_event_settled_35 } }
+picture = GFX_heyi_feature_a7041d70785e0b0a }
+country_event = { id = heyi_jidi.36
+title = heyi_jidi_36_t
+desc = heyi_jidi_36_d
+is_triggered_only = yes
+option = { name = heyi_jidi_36_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_36 } }
+set_country_flag = heyi_jidi_event_settled_36 } }
+picture = GFX_heyi_feature_16004060c4b4eea3 }
+country_event = { id = heyi_jidi.37
+title = heyi_jidi_37_t
+desc = heyi_jidi_37_d
+is_triggered_only = yes
+option = { name = heyi_jidi_37_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_37 } }
+set_country_flag = heyi_jidi_event_settled_37 } }
+picture = GFX_heyi_feature_f3f738b5e05a3502 }
+country_event = { id = heyi_jidi.38
+title = heyi_jidi_38_t
+desc = heyi_jidi_38_d
+is_triggered_only = yes
+option = { name = heyi_jidi_38_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_38 } }
+set_country_flag = heyi_jidi_event_settled_38 } }
+picture = GFX_heyi_feature_1f85f943b4c1c19a }
+country_event = { id = heyi_jidi.39
+title = heyi_jidi_39_t
+desc = heyi_jidi_39_d
+is_triggered_only = yes
+option = { name = heyi_jidi_39_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_39 } }
+set_country_flag = heyi_jidi_event_settled_39 } }
+picture = GFX_heyi_feature_cc12fda74b97e739 }
+country_event = { id = heyi_jidi.40
+title = heyi_jidi_40_t
+desc = heyi_jidi_40_d
+is_triggered_only = yes
+option = { name = heyi_jidi_40_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_40 } }
+set_country_flag = heyi_jidi_event_settled_40 } }
+picture = GFX_heyi_feature_e487617f12099d15 }
+country_event = { id = heyi_jidi.41
+title = heyi_jidi_41_t
+desc = heyi_jidi_41_d
+is_triggered_only = yes
+option = { name = heyi_jidi_41_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_41 } }
+set_country_flag = heyi_jidi_event_settled_41 } }
+picture = GFX_heyi_feature_a566067cd85d389f }
+country_event = { id = heyi_jidi.42
+title = heyi_jidi_42_t
+desc = heyi_jidi_42_d
+is_triggered_only = yes
+option = { name = heyi_jidi_42_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_42 } }
+set_country_flag = heyi_jidi_event_settled_42 } }
+picture = GFX_heyi_feature_cb85043de6d878c3 }
+country_event = { id = heyi_jidi.43
+title = heyi_jidi_43_t
+desc = heyi_jidi_43_d
+is_triggered_only = yes
+option = { name = heyi_jidi_43_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_43 } }
+set_country_flag = heyi_jidi_event_settled_43 } }
+picture = GFX_heyi_feature_b213c99a5617f0d8 }
+country_event = { id = heyi_jidi.44
+title = heyi_jidi_44_t
+desc = heyi_jidi_44_d
+is_triggered_only = yes
+option = { name = heyi_jidi_44_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_44 } }
+set_country_flag = heyi_jidi_event_settled_44 } }
+picture = GFX_heyi_feature_50359beadcfe3d92 }
+country_event = { id = heyi_jidi.45
+title = heyi_jidi_45_t
+desc = heyi_jidi_45_d
+is_triggered_only = yes
+option = { name = heyi_jidi_45_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_45 } }
+set_country_flag = heyi_jidi_event_settled_45 } }
+picture = GFX_heyi_feature_c98f3134fd4d284b }
+country_event = { id = heyi_jidi.46
+title = heyi_jidi_46_t
+desc = heyi_jidi_46_d
+is_triggered_only = yes
+option = { name = heyi_jidi_46_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_46 } }
+set_country_flag = heyi_jidi_event_settled_46 } }
+picture = GFX_heyi_feature_8e870c133734bb9f }
+country_event = { id = heyi_jidi.47
+title = heyi_jidi_47_t
+desc = heyi_jidi_47_d
+is_triggered_only = yes
+option = { name = heyi_jidi_47_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_47 } }
+set_country_flag = heyi_jidi_event_settled_47 } }
+picture = GFX_heyi_feature_03a43edaeec8a01b }
+country_event = { id = heyi_jidi.48
+title = heyi_jidi_48_t
+desc = heyi_jidi_48_d
+is_triggered_only = yes
+option = { name = heyi_jidi_48_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_48 } }
+set_country_flag = heyi_jidi_event_settled_48 } }
+picture = GFX_heyi_feature_fd2a4f38f152e221 }
+country_event = { id = heyi_jidi.49
+title = heyi_jidi_49_t
+desc = heyi_jidi_49_d
+is_triggered_only = yes
+option = { name = heyi_jidi_49_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_49 } }
+set_country_flag = heyi_jidi_event_settled_49 } }
+picture = GFX_heyi_feature_8491d4a6c9fd4061 }
+country_event = { id = heyi_jidi.50
+title = heyi_jidi_50_t
+desc = heyi_jidi_50_d
+is_triggered_only = yes
+option = { name = heyi_jidi_50_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_50 } }
+set_country_flag = heyi_jidi_event_settled_50 } }
+picture = GFX_heyi_feature_9e9592bfd5333855 }
+country_event = { id = heyi_jidi.51
+title = heyi_jidi_51_t
+desc = heyi_jidi_51_d
+is_triggered_only = yes
+option = { name = heyi_jidi_51_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_51 } }
+set_country_flag = heyi_jidi_event_settled_51 } }
+picture = GFX_heyi_feature_6497f5efd0459118 }
+country_event = { id = heyi_jidi.52
+title = heyi_jidi_52_t
+desc = heyi_jidi_52_d
+is_triggered_only = yes
+option = { name = heyi_jidi_52_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_52 } }
+set_country_flag = heyi_jidi_event_settled_52 } }
+picture = GFX_heyi_feature_7b4825bade373929 }
+country_event = { id = heyi_jidi.53
+title = heyi_jidi_53_t
+desc = heyi_jidi_53_d
+is_triggered_only = yes
+option = { name = heyi_jidi_53_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_53 } }
+set_country_flag = heyi_jidi_event_settled_53 } }
+picture = GFX_heyi_feature_7e41ac8c0dcc6f31 }
+country_event = { id = heyi_jidi.54
+title = heyi_jidi_54_t
+desc = heyi_jidi_54_d
+is_triggered_only = yes
+option = { name = heyi_jidi_54_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_54 } }
+set_country_flag = heyi_jidi_event_settled_54
+custom_effect_tooltip = heyi_jidi_54_effects
+hidden_effect = { add_to_variable = { heyi_jidi_riot_progress = 10 } }
+hidden_effect = { clamp_variable = { var = heyi_jidi_riot_progress
+min = 0
+max = 100 } }
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_917bc3020673521a }
+country_event = { id = heyi_jidi.55
+title = heyi_jidi_55_t
+desc = heyi_jidi_55_d
+is_triggered_only = yes
+option = { name = heyi_jidi_55_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_55 } }
+set_country_flag = heyi_jidi_event_settled_55
+custom_effect_tooltip = heyi_jidi_55_effects
+hidden_effect = { add_to_variable = { heyi_jidi_riot_progress = 10 } }
+hidden_effect = { clamp_variable = { var = heyi_jidi_riot_progress
+min = 0
+max = 100 } }
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_e89643eb0a435301 }
+country_event = { id = heyi_jidi.56
+title = heyi_jidi_56_t
+desc = heyi_jidi_56_d
+is_triggered_only = yes
+option = { name = heyi_jidi_56_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_56 } }
+set_country_flag = heyi_jidi_event_settled_56
+custom_effect_tooltip = heyi_jidi_56_effects
+hidden_effect = { add_to_variable = { heyi_jidi_riot_progress = 10 } }
+hidden_effect = { clamp_variable = { var = heyi_jidi_riot_progress
+min = 0
+max = 100 } }
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes
+heyi_jidi_event_jidi_riot_feng_death_event = yes } }
+picture = GFX_heyi_feature_8f13230835c497f5 }
+country_event = { id = heyi_jidi.57
+title = heyi_jidi_57_t
+desc = heyi_jidi_57_d
+is_triggered_only = yes
+option = { name = heyi_jidi_57_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_57 } }
+set_country_flag = heyi_jidi_event_settled_57
+heyi_jidi_install_vacant_leader = yes
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_4917e7bf5e3cc28a }
+country_event = { id = heyi_jidi.58
+title = heyi_jidi_58_t
+desc = heyi_jidi_58_d
+is_triggered_only = yes
+option = { name = heyi_jidi_58_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_58 } }
+set_country_flag = heyi_jidi_event_settled_58
+set_country_flag = heyi_jidi_locked_gdp
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_14e4cb5dec7df222 }
+country_event = { id = heyi_jidi.59
+title = heyi_jidi_59_t
+desc = heyi_jidi_59_d
+is_triggered_only = yes
+option = { name = heyi_jidi_59_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_59 } }
+set_country_flag = heyi_jidi_event_settled_59
+set_country_flag = heyi_jidi_locked_rnd
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_9b25ee72bb704adc }
+country_event = { id = heyi_jidi.60
+title = heyi_jidi_60_t
+desc = heyi_jidi_60_d
+is_triggered_only = yes
+option = { name = heyi_jidi_60_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_60 } }
+set_country_flag = heyi_jidi_event_settled_60
+set_country_flag = heyi_jidi_locked_committee
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_8f5e46c943517210 }
+country_event = { id = heyi_jidi.61
+title = heyi_jidi_61_t
+desc = heyi_jidi_61_d
+is_triggered_only = yes
+option = { name = heyi_jidi_61_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_61 } }
+set_country_flag = heyi_jidi_event_settled_61
+custom_effect_tooltip = heyi_jidi_61_effects
+hidden_effect = { add_to_variable = { heyi_sanity = -10 } }
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.62
+title = heyi_jidi_62_t
+desc = heyi_jidi_62_d
+is_triggered_only = yes
+option = { name = heyi_jidi_62_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_62 } }
+set_country_flag = heyi_jidi_event_settled_62
+add_stability = 0.2
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_63c781bda0cc3eef }
+country_event = { id = heyi_jidi.63
+title = heyi_jidi_63_t
+desc = heyi_jidi_63_d
+is_triggered_only = yes
+option = { name = heyi_jidi_63_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_63 } }
+set_country_flag = heyi_jidi_event_settled_63
+add_stability = 0.1
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_2a5ce74e73aaa279 }
+country_event = { id = heyi_jidi.64
+title = heyi_jidi_64_t
+desc = heyi_jidi_64_d
+is_triggered_only = yes
+option = { name = heyi_jidi_64_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_64 } }
+set_country_flag = heyi_jidi_event_settled_64
+custom_effect_tooltip = heyi_jidi_64_effects
+add_stability = -0.2
+hidden_effect = { add_to_variable = { heyi_anger = 30 } }
+set_country_flag = heyi_jidi_venting_active
+hidden_effect = { set_variable = { heyi_jidi_venting_due = heyi_day } }
+hidden_effect = { add_to_variable = { heyi_jidi_venting_due = 30 } }
+heyi_clamp_campus_stats = yes
+heyi_sync_regions = yes } }
+picture = GFX_heyi_feature_c5a24b0585989fc0 }
+country_event = { id = heyi_jidi.65
+title = heyi_jidi_65_t
+desc = heyi_jidi_65_d
+is_triggered_only = yes
+option = { name = heyi_jidi_65_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_65 } }
+set_country_flag = heyi_jidi_event_settled_65 } }
+picture = GFX_heyi_feature_be70ad0cd3b1b305 }
+country_event = { id = heyi_jidi.66
+title = heyi_jidi_66_t
+desc = heyi_jidi_66_d
+is_triggered_only = yes
+option = { name = heyi_jidi_66_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_66 } }
+set_country_flag = heyi_jidi_event_settled_66 } }
+picture = GFX_heyi_feature_9942475c48294ca2 }
+country_event = { id = heyi_jidi.67
+title = heyi_jidi_67_t
+desc = heyi_jidi_67_d
+is_triggered_only = yes
+option = { name = heyi_jidi_67_o
+if = { limit = { OR = { has_country_flag = heyi_route_active_jidi_tree }
+NOT = { has_country_flag = heyi_jidi_event_settled_67 } }
+set_country_flag = heyi_jidi_event_settled_67 } }
+picture = GFX_heyi_feature_e480c08a2246ff0b }
+country_event = { id = heyi_jidi.2000
+title = heyi_jidi_mock_choice_t
+desc = heyi_jidi_mock_choice_d
+is_triggered_only = yes
+option = { name = heyi_jidi_mock_choice_0
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+NOT = { has_country_flag = heyi_jidi_mock_choice_settled } }
+set_country_flag = heyi_jidi_mock_choice_settled
+add_to_variable = { heyi_sanity = -15 }
+add_to_variable = { heyi_jidi_gdp = 1000 }
+heyi_jidi_clamp = yes } }
+option = { name = heyi_jidi_mock_choice_1
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+NOT = { has_country_flag = heyi_jidi_mock_choice_settled } }
+set_country_flag = heyi_jidi_mock_choice_settled
+add_to_variable = { heyi_sanity = 10 }
+add_to_variable = { heyi_jidi_admission = -5 }
+heyi_jidi_clamp = yes } }
+picture = GFX_heyi_feature_ef84cf4b5dbbe4f4 }
+country_event = { id = heyi_jidi.1002
+title = heyi_jidi_repeat_bureau_target_t
+desc = heyi_jidi_repeat_bureau_target_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bureau_target_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bureau_target }
+clr_country_flag = heyi_jidi_pending_bureau_target
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1003
+title = heyi_jidi_repeat_jidi_rnd_product_1_t
+desc = heyi_jidi_repeat_jidi_rnd_product_1_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_jidi_rnd_product_1_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_jidi_rnd_product_1 }
+clr_country_flag = heyi_jidi_pending_jidi_rnd_product_1
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_ed6f0c6bdb56892a }
+country_event = { id = heyi_jidi.1004
+title = heyi_jidi_repeat_jidi_rnd_product_2_t
+desc = heyi_jidi_repeat_jidi_rnd_product_2_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_jidi_rnd_product_2_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_jidi_rnd_product_2 }
+clr_country_flag = heyi_jidi_pending_jidi_rnd_product_2
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_306ab4315c1c42d3 }
+country_event = { id = heyi_jidi.1005
+title = heyi_jidi_repeat_jidi_rnd_product_3_t
+desc = heyi_jidi_repeat_jidi_rnd_product_3_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_jidi_rnd_product_3_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_jidi_rnd_product_3 }
+clr_country_flag = heyi_jidi_pending_jidi_rnd_product_3
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_7133afe2e685e45a }
+country_event = { id = heyi_jidi.1006
+title = heyi_jidi_repeat_newOriental_rnd_product_1_t
+desc = heyi_jidi_repeat_newOriental_rnd_product_1_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_newOriental_rnd_product_1_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_newOriental_rnd_product_1 }
+clr_country_flag = heyi_jidi_pending_newOriental_rnd_product_1
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_7944d370952df60c }
+country_event = { id = heyi_jidi.1007
+title = heyi_jidi_repeat_newOriental_rnd_product_2_t
+desc = heyi_jidi_repeat_newOriental_rnd_product_2_d
+picture = GFX_heyi_repaint_newOriental_rnd_product_2
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_newOriental_rnd_product_2_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_newOriental_rnd_product_2 }
+clr_country_flag = heyi_jidi_pending_newOriental_rnd_product_2
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_98c2688be0a6e380 }
+country_event = { id = heyi_jidi.1008
+title = heyi_jidi_repeat_newOriental_rnd_product_3_t
+desc = heyi_jidi_repeat_newOriental_rnd_product_3_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_newOriental_rnd_product_3_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_newOriental_rnd_product_3 }
+clr_country_flag = heyi_jidi_pending_newOriental_rnd_product_3
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_24dcb28c06a0abd3 }
+country_event = { id = heyi_jidi.1009
+title = heyi_jidi_repeat_teachers_rnd_product_1_t
+desc = heyi_jidi_repeat_teachers_rnd_product_1_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_teachers_rnd_product_1_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_teachers_rnd_product_1 }
+clr_country_flag = heyi_jidi_pending_teachers_rnd_product_1
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_ebb08184abe6804e }
+country_event = { id = heyi_jidi.1010
+title = heyi_jidi_repeat_teachers_rnd_product_2_t
+desc = heyi_jidi_repeat_teachers_rnd_product_2_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_teachers_rnd_product_2_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_teachers_rnd_product_2 }
+clr_country_flag = heyi_jidi_pending_teachers_rnd_product_2
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_644c13e3cd193d5c }
+country_event = { id = heyi_jidi.1011
+title = heyi_jidi_repeat_teachers_rnd_product_3_t
+desc = heyi_jidi_repeat_teachers_rnd_product_3_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_teachers_rnd_product_3_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_teachers_rnd_product_3 }
+clr_country_flag = heyi_jidi_pending_teachers_rnd_product_3
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_a7041d70785e0b0a }
+country_event = { id = heyi_jidi.1012
+title = heyi_jidi_repeat_rnd_completed_jidi_success_t
+desc = heyi_jidi_repeat_rnd_completed_jidi_success_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_rnd_completed_jidi_success_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_rnd_completed_jidi_success }
+clr_country_flag = heyi_jidi_pending_rnd_completed_jidi_success
+clr_country_flag = heyi_jidi_rnd_report_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1013
+title = heyi_jidi_repeat_rnd_completed_jidi_fail_t
+desc = heyi_jidi_repeat_rnd_completed_jidi_fail_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_rnd_completed_jidi_fail_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_rnd_completed_jidi_fail }
+clr_country_flag = heyi_jidi_pending_rnd_completed_jidi_fail
+clr_country_flag = heyi_jidi_rnd_report_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1014
+title = heyi_jidi_repeat_rnd_completed_newOriental_success_t
+desc = heyi_jidi_repeat_rnd_completed_newOriental_success_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_rnd_completed_newOriental_success_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_rnd_completed_newOriental_success }
+clr_country_flag = heyi_jidi_pending_rnd_completed_newOriental_success
+clr_country_flag = heyi_jidi_rnd_report_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1015
+title = heyi_jidi_repeat_rnd_completed_newOriental_fail_t
+desc = heyi_jidi_repeat_rnd_completed_newOriental_fail_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_rnd_completed_newOriental_fail_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_rnd_completed_newOriental_fail }
+clr_country_flag = heyi_jidi_pending_rnd_completed_newOriental_fail
+clr_country_flag = heyi_jidi_rnd_report_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1016
+title = heyi_jidi_repeat_rnd_completed_teachers_success_t
+desc = heyi_jidi_repeat_rnd_completed_teachers_success_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_rnd_completed_teachers_success_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_rnd_completed_teachers_success }
+clr_country_flag = heyi_jidi_pending_rnd_completed_teachers_success
+clr_country_flag = heyi_jidi_rnd_report_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1017
+title = heyi_jidi_repeat_rnd_completed_teachers_fail_t
+desc = heyi_jidi_repeat_rnd_completed_teachers_fail_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_rnd_completed_teachers_fail_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_rnd_completed_teachers_fail }
+clr_country_flag = heyi_jidi_pending_rnd_completed_teachers_fail
+clr_country_flag = heyi_jidi_rnd_report_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1018
+title = heyi_jidi_repeat_bill_passed_extend_study_t
+desc = heyi_jidi_repeat_bill_passed_extend_study_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_passed_extend_study_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_passed_extend_study }
+clr_country_flag = heyi_jidi_pending_bill_passed_extend_study
+clr_country_flag = heyi_jidi_bill_pending
+add_to_variable = { heyi_jidi_gdp = 500 }
+add_to_variable = { heyi_jidi_admission = 2 }
+add_to_variable = { heyi_sanity = -10 }
+add_to_variable = { heyi_jidi_sat_teachers = -15 }
+clamp_variable = { var = heyi_jidi_sat_teachers
+min = 0
+max = 100 }
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1019
+title = heyi_jidi_repeat_bill_failed_extend_study_t
+desc = heyi_jidi_repeat_bill_failed_extend_study_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_failed_extend_study_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_failed_extend_study }
+clr_country_flag = heyi_jidi_pending_bill_failed_extend_study
+clr_country_flag = heyi_jidi_bill_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1020
+title = heyi_jidi_repeat_bill_passed_reduce_food_t
+desc = heyi_jidi_repeat_bill_passed_reduce_food_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_passed_reduce_food_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_passed_reduce_food }
+clr_country_flag = heyi_jidi_pending_bill_passed_reduce_food
+clr_country_flag = heyi_jidi_bill_pending
+add_to_variable = { heyi_jidi_gdp = 300 }
+add_to_variable = { heyi_sanity = -5 }
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1021
+title = heyi_jidi_repeat_bill_failed_reduce_food_t
+desc = heyi_jidi_repeat_bill_failed_reduce_food_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_failed_reduce_food_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_failed_reduce_food }
+clr_country_flag = heyi_jidi_pending_bill_failed_reduce_food
+clr_country_flag = heyi_jidi_bill_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1022
+title = heyi_jidi_repeat_bill_passed_ban_clubs_t
+desc = heyi_jidi_repeat_bill_passed_ban_clubs_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_passed_ban_clubs_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_passed_ban_clubs }
+clr_country_flag = heyi_jidi_pending_bill_passed_ban_clubs
+clr_country_flag = heyi_jidi_bill_pending
+add_to_variable = { heyi_jidi_admission = 3 }
+add_to_variable = { heyi_sanity = -15 }
+add_to_variable = { heyi_jidi_sat_newOriental = 10 }
+clamp_variable = { var = heyi_jidi_sat_newOriental
+min = 0
+max = 100 }
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1023
+title = heyi_jidi_repeat_bill_failed_ban_clubs_t
+desc = heyi_jidi_repeat_bill_failed_ban_clubs_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_failed_ban_clubs_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_failed_ban_clubs }
+clr_country_flag = heyi_jidi_pending_bill_failed_ban_clubs
+clr_country_flag = heyi_jidi_bill_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1024
+title = heyi_jidi_repeat_bill_passed_performance_bonus_t
+desc = heyi_jidi_repeat_bill_passed_performance_bonus_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_passed_performance_bonus_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_passed_performance_bonus }
+clr_country_flag = heyi_jidi_pending_bill_passed_performance_bonus
+clr_country_flag = heyi_jidi_bill_pending
+hidden_effect = { set_variable = { heyi_papers = num_equipment@heyi_paper_equipment }
+set_variable = { heyi_paper_before = heyi_papers }
+add_to_variable = { heyi_papers = 5 }
+clamp_variable = { var = heyi_papers
+min = 0 }
+set_variable = { heyi_paper_delta = heyi_papers }
+subtract_from_variable = { heyi_paper_delta = heyi_paper_before }
+add_to_variable = { heyi_paper_delta = heyi_paper_fraction }
+set_variable = { heyi_paper_fraction = heyi_paper_delta }
+round_variable = heyi_paper_delta
+subtract_from_variable = { heyi_paper_fraction = heyi_paper_delta }
+add_equipment_to_stockpile = { type = heyi_paper_equipment_0
+amount = heyi_paper_delta }
+set_country_flag = heyi_paper_unified }
+hidden_effect = { set_variable = { heyi_papers = num_equipment@heyi_paper_equipment }
+set_variable = { heyi_paper_before = heyi_papers }
+clamp_variable = { var = heyi_papers
+min = 0
+max = 100 }
+clamp_variable = { var = heyi_papers
+min = 0 }
+set_variable = { heyi_paper_delta = heyi_papers }
+subtract_from_variable = { heyi_paper_delta = heyi_paper_before }
+add_to_variable = { heyi_paper_delta = heyi_paper_fraction }
+set_variable = { heyi_paper_fraction = heyi_paper_delta }
+round_variable = heyi_paper_delta
+subtract_from_variable = { heyi_paper_fraction = heyi_paper_delta }
+add_equipment_to_stockpile = { type = heyi_paper_equipment_0
+amount = heyi_paper_delta }
+set_country_flag = heyi_paper_unified }
+add_to_variable = { heyi_jidi_gdp = -200 }
+add_to_variable = { heyi_jidi_sat_newOriental = 15 }
+clamp_variable = { var = heyi_jidi_sat_newOriental
+min = 0
+max = 100 }
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1025
+title = heyi_jidi_repeat_bill_failed_performance_bonus_t
+desc = heyi_jidi_repeat_bill_failed_performance_bonus_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_failed_performance_bonus_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_failed_performance_bonus }
+clr_country_flag = heyi_jidi_pending_bill_failed_performance_bonus
+clr_country_flag = heyi_jidi_bill_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1026
+title = heyi_jidi_repeat_bill_passed_protect_teachers_t
+desc = heyi_jidi_repeat_bill_passed_protect_teachers_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_passed_protect_teachers_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_passed_protect_teachers }
+clr_country_flag = heyi_jidi_pending_bill_passed_protect_teachers
+clr_country_flag = heyi_jidi_bill_pending
+hidden_effect = { set_variable = { heyi_papers = num_equipment@heyi_paper_equipment }
+set_variable = { heyi_paper_before = heyi_papers }
+add_to_variable = { heyi_papers = -5 }
+clamp_variable = { var = heyi_papers
+min = 0 }
+set_variable = { heyi_paper_delta = heyi_papers }
+subtract_from_variable = { heyi_paper_delta = heyi_paper_before }
+add_to_variable = { heyi_paper_delta = heyi_paper_fraction }
+set_variable = { heyi_paper_fraction = heyi_paper_delta }
+round_variable = heyi_paper_delta
+subtract_from_variable = { heyi_paper_fraction = heyi_paper_delta }
+add_equipment_to_stockpile = { type = heyi_paper_equipment_0
+amount = heyi_paper_delta }
+set_country_flag = heyi_paper_unified }
+add_stability = 0.05
+add_to_variable = { heyi_jidi_sat_teachers = 20 }
+clamp_variable = { var = heyi_jidi_sat_teachers
+min = 0
+max = 100 }
+add_to_variable = { heyi_jidi_sat_jidi = -15 }
+clamp_variable = { var = heyi_jidi_sat_jidi
+min = 0
+max = 100 }
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1027
+title = heyi_jidi_repeat_bill_failed_protect_teachers_t
+desc = heyi_jidi_repeat_bill_failed_protect_teachers_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_failed_protect_teachers_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_failed_protect_teachers }
+clr_country_flag = heyi_jidi_pending_bill_failed_protect_teachers
+clr_country_flag = heyi_jidi_bill_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1028
+title = heyi_jidi_repeat_bill_passed_strict_patrols_t
+desc = heyi_jidi_repeat_bill_passed_strict_patrols_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_passed_strict_patrols_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_passed_strict_patrols }
+clr_country_flag = heyi_jidi_pending_bill_passed_strict_patrols
+clr_country_flag = heyi_jidi_bill_pending
+add_stability = 0.1
+add_to_variable = { heyi_sanity = -10 }
+add_to_variable = { heyi_jidi_sat_disciplineCommittee = 15 }
+clamp_variable = { var = heyi_jidi_sat_disciplineCommittee
+min = 0
+max = 100 }
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1029
+title = heyi_jidi_repeat_bill_failed_strict_patrols_t
+desc = heyi_jidi_repeat_bill_failed_strict_patrols_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_bill_failed_strict_patrols_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_bill_failed_strict_patrols }
+clr_country_flag = heyi_jidi_pending_bill_failed_strict_patrols
+clr_country_flag = heyi_jidi_bill_pending
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1030
+title = heyi_jidi_repeat_testing_phase_t
+desc = heyi_jidi_repeat_testing_phase_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_testing_phase_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_testing_phase }
+clr_country_flag = heyi_jidi_pending_testing_phase
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }
+country_event = { id = heyi_jidi.1031
+title = heyi_jidi_repeat_dumping_phase_t
+desc = heyi_jidi_repeat_dumping_phase_d
+is_triggered_only = yes
+option = { name = heyi_jidi_repeat_dumping_phase_o
+if = { limit = { has_country_flag = heyi_route_active_jidi_tree
+NOT = { has_country_flag = heyi_ended }
+has_country_flag = heyi_jidi_pending_dumping_phase }
+clr_country_flag = heyi_jidi_pending_dumping_phase
+heyi_jidi_clamp = yes
+heyi_refresh_gui = yes } }
+picture = GFX_heyi_feature_3ba7f056caf63b99 }

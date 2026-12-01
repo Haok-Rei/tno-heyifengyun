@@ -1,0 +1,48 @@
+{
+  "bill_student_welfare_failed": {
+    "texture": "gfx/event_pictures/art_refresh_973/bill_student_welfare_failed.dds",
+    "active": true
+  },
+  "bill_club_freedom_passed": {
+    "texture": "gfx/event_pictures/art_refresh_973/bill_club_freedom_passed.dds",
+    "active": true
+  },
+  "yang_yule_write_papers": {
+    "active": false
+  },
+  "gx_cyber_complete_frieren": {
+    "active": false
+  },
+  "gx_cyber_start_mygo": {
+    "active": false
+  },
+  "haobang_merge_bear_done": {
+    "active": false
+  },
+  "jidi_riot_lockdown_3": {
+    "active": false
+  },
+  "wu_uprising_aud_event": {
+    "active": false
+  },
+  "newOriental_rnd_product_2": {
+    "texture": "gfx/event_pictures/art_refresh_973/newOriental_rnd_product_2.dds",
+    "active": true
+  },
+  "mock_exam_approach_event": {
+    "active": false
+  },
+  "reform_capital_crisis": {
+    "active": false
+  },
+  "yy_title_stage3_defense": {
+    "active": false
+  },
+  "yang_yule_welcome_inspection": {
+    "active": false
+  },
+  "committee_vanguard": {
+    "texture": "gfx/event_pictures/dispatch/committee_vanguard.dds",
+    "active": true
+  }
+}

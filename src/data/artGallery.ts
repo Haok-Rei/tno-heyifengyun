@@ -16,6 +16,8 @@ export interface Artwork {
 }
 
 export const ARTWORKS: Artwork[] = [
+  { name:'校道晨修', route:'校园', note:'秋晨 · 校道养护', unlockHint:'初始开放', scenery:true },
+  { name:'阅览室重开', route:'校园', note:'放学后 · 阅览室', unlockHint:'初始开放', scenery:true },
   { name:'暗夜分流', route:'联合革命', note:'9.6.1 · 暗夜分流', unlockHint:'经历联合革委会的暗夜抉择', events:['treeA_counterattack_choice_event'], sensitive:true },
   { name:'B3三层', route:'绝望', note:'9.6.1 · 暗夜分流', unlockHint:'进入潘仁越绝望线', events:['despair_route_entry_event'], sensitive:true },
   { name:'焦土黎明', route:'绝望', note:'9.6.1 · 暗夜分流', unlockHint:'走完绝望线的胜利终章', events:['despair_dawn_break_event'], sensitive:true },

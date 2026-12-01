@@ -1,0 +1,8 @@
+spriteTypes = {
+spriteType = { name = "GFX_heyi_ui_gouxiong_photo_close_button" texturefile = "gfx/interface/campus_panels/heyi_gouxiong_photo_close_button.dds" noOfFrames = 3 }
+spriteType = { name = "GFX_heyi_ui_gouxiong_photo_background" texturefile = "gfx/interface/campus_panels/heyi_gouxiong_photo_background.dds" noOfFrames = 1 }
+spriteType = { name = "GFX_heyi_ui_gouxiong_photo_scene_dabi" texturefile = "gfx/interface/campus_panels/heyi_photo_dabi.dds" noOfFrames = 1 }
+spriteType = { name = "GFX_heyi_ui_gouxiong_photo_scene_maodun" texturefile = "gfx/interface/campus_panels/heyi_photo_maodun.dds" noOfFrames = 1 }
+spriteType = { name = "GFX_heyi_ui_gouxiong_photo_scene_lante" texturefile = "gfx/interface/campus_panels/heyi_photo_lante.dds" noOfFrames = 1 }
+spriteType = { name = "GFX_heyi_ui_gouxiong_photo_scene_wushuo" texturefile = "gfx/interface/campus_panels/heyi_photo_wushuo.dds" noOfFrames = 1 }
+}

@@ -43,7 +43,7 @@ test('new cabinet portraits and explicitly labelled dossier cards are bundled', 
 test('all supplied loading art is optimized and every local super-event scene exists', () => {
   const originals = readdirSync(join(root, 'art/载入图')).filter(name => /\.(png|jpe?g|webp)$/i.test(name));
   const optimized = readdirSync(join(root, 'src/assets/loading')).filter(name => name.endsWith('.webp'));
-  const newGallery = ['暗夜分流', 'B3三层', '焦土黎明', '天台回声', '戒严台账', '行政楼夜餐'];
+  const newGallery = ['暗夜分流', 'B3三层', '焦土黎明', '天台回声', '戒严台账', '行政楼夜餐', '校道晨修', '阅览室重开'];
   for (const name of newGallery) assert.ok(optimized.includes(name + '.webp'), name);
   assert.equal(optimized.length, originals.length + newGallery.length);
   assert.equal(LOADING_ART_URLS.length, optimized.length + Object.keys(ENDING_CG).length);

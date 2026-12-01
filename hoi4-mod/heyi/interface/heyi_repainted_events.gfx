@@ -1,0 +1,5 @@
+spriteTypes = {
+    spriteType = { name = "GFX_heyi_repaint_bill_student_welfare_failed" texturefile = "gfx/event_pictures/art_refresh_973/bill_student_welfare_failed.dds" }
+    spriteType = { name = "GFX_heyi_repaint_bill_club_freedom_passed" texturefile = "gfx/event_pictures/art_refresh_973/bill_club_freedom_passed.dds" }
+    spriteType = { name = "GFX_heyi_repaint_newOriental_rnd_product_2" texturefile = "gfx/event_pictures/art_refresh_973/newOriental_rnd_product_2.dds" }
+}
