@@ -19,7 +19,7 @@ export function CampusGround({observation}:{observation:Observation}) {
   const crossings:Face=[crossLeft,crossRight,acrossStreet(crossRight,728),acrossStreet(crossLeft,728)];
   return <Observe zone="road" anchor={{x:610,y:635}} observation={observation}>
     <path d={path([{x:-500,y:340},{x:720,y:435},{x:1700,y:335},...inner.slice().reverse()],true)} fill="#070e11"/>
-    <path d={path([...curb,{x:1700,y:700},{x:-500,y:700}],true)} fill="#060e12"/>
+    <path d={path([...curb,{x:1700,y:700},{x:-500,y:700}],true)} fill="url(#campus-road-tone)"/>
     <path d={path(strip,true)} fill="#0b1518" stroke={EDGE} strokeWidth=".7"/>
     <defs><clipPath id="campus-walkway"><path d={path(strip,true)}/></clipPath></defs>
     <g clipPath="url(#campus-walkway)" fill="none" stroke="#425c61" strokeWidth=".55">
@@ -30,6 +30,9 @@ export function CampusGround({observation}:{observation:Observation}) {
     <path d={path(road)} stroke={EDGE} strokeWidth=".7" fill="none"/>
     <path d={path(streetLine(662))} stroke="#aaab93" strokeWidth=".8" strokeDasharray="44 22" fill="none"/>
     {Array.from({length:7},(_,i)=><path key={i} d={path(inset(crossings,i/7,.03,.048,.94),true)} fill={ruined?'#34413c':'#7b8880'} opacity=".55"/>)}
+    <g pointerEvents="none" stroke="#86908a" opacity=".3" fill="none">
+      {[0,1,2,3].map(i=><path key={i} d={`M${80+285*i} ${650-i*8}l17 -3 9 2 18 -4m-26 4-2 4-7 3`} strokeWidth=".9"/>)}
+    </g>
     <ellipse cx="211" cy="617" rx="28" ry="9" fill={BLACK} stroke={INK} strokeWidth=".8"/>
     <ellipse cx="211" cy="617" rx="24" ry="6.5" fill="none" stroke={EDGE} strokeWidth=".6"/>
     <path d="M191 615l39 2m-36 3 33-1m-24-9v13m10-12v12" stroke={EDGE} strokeWidth=".55" fill="none"/>

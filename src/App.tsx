@@ -49,6 +49,7 @@ import ArtworkUnlockToast from './components/ArtworkUnlockToast';
 import GuidedTutorial, { GUIDE_STEPS } from './components/GuidedTutorial';
 import HeyiLight from './components/HeyiLight';
 import { newCampusPhotos } from './config/campusPanoramas';
+import { campusDailyPP, settleCampusMilestones } from './engine/heyiRewards';
 import { advanceHeyiLight, getHeyiSceneKey, getHeyiRoute, observeHeyiLight } from './engine/heyiLight';
 import { reconcileRouteSpirits } from './engine/routeSpirits';
 import './components/guidedTutorial.css';
@@ -1382,7 +1383,7 @@ export default function App() {
         let newNationalSpirits = [...prev.nationalSpirits];
 
         // Calculate modifiers from advisors and national spirits
-        let ppMod = 1.0;
+        let ppMod = 1 + campusDailyPP(prev.heyiLightValue);
         let stabMod = 0;
         let ssMod = 0;
         let tprMod = 0;
@@ -4459,7 +4460,7 @@ export default function App() {
         const cleaned = reconcileRouteSpirits(cleanAssemblyCrises(nextDay));
         const value = advanceHeyiLight(cleaned);
         const history = cleaned.heyiLightHistory ?? [cleaned.heyiLightValue ?? 50];
-        return { ...cleaned, heyiLightValue: value, heyiLightHistory: [...history.slice(-13), value] };
+        return settleCampusMilestones({ ...cleaned, heyiLightValue: value, heyiLightHistory: [...history.slice(-13), value] });
       });
     }, delay);
 

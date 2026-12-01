@@ -228,3 +228,19 @@
 .heyi-contact-sheet button[aria-current=true] { outline:2px solid #755732; outline-offset:-1px; }
 .heyi-contact-sheet img { width:65px; height:36px; object-fit:cover; }
 @media(max-width:780px) { .heyi-photo-pin .pin-face {transform:scale(1.75);} }
+
+.heyi-instrument { background:none; border:0; box-shadow:none; padding-block:0; }
+.heyi-dial svg { width:clamp(94px,10vw,145px); background:none; box-shadow:none; }
+.heyi-dial em {color:#efbf83;font-size:9px;}
+.heyi-index-track { display:block; width:78px; height:5px; background:#182e31; box-shadow:inset 0 1px 2px #0009; }
+.heyi-index-track i { display:block;height:100%;background:linear-gradient(90deg,#506c78,#78acac 55%,#e2cf98);transition:width .8s; }
+@media(max-width:780px){.heyi-dial svg{width:78px}.heyi-index-track{width:50px}}
+@media(prefers-reduced-motion:reduce){.heyi-index-track i{transition:none}}
+
+.campus-high-cloud {animation:campus-cloud-drift 45s ease-in-out infinite alternate;}
+.campus-swifts {animation:campus-bird-flight 23s linear infinite;}
+@keyframes campus-cloud-drift {to{transform:translate(67px,-5px)}}
+@keyframes campus-bird-flight {0%{transform:translate(-185px,8px)}50%{transform:translate(510px,-20px)}100%{transform:translate(1100px,2px)}}
+@media(prefers-reduced-motion:reduce){.campus-high-cloud,.campus-swifts{animation:none}}
+
+.heyi-milestones {border-top:1px solid #425b5e;padding-top:9px;color:#c3cabe;font-size:11px}.heyi-milestones summary{cursor:pointer}.heyi-milestones p{margin-top:5px;font-size:11px}

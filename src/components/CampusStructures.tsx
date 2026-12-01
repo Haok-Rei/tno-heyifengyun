@@ -127,6 +127,7 @@ function Window({face,kind,lit,index,ruined=false}:{key?:number;face:Face;kind:C
       {!ruined&&<path d={line(inner,[[.12,.09],[.27,.18]])+line(inner,[[.65,.77],[.83,.86]])} stroke="#66858b" strokeWidth=".45" opacity=".65" fill="none"/>}
     </>}
     </g>
+    {!ruined && kind !== 'shutter' && <path d={path(inset(inner,.07,.05,.21,.88),true)} fill="#94b3b6" opacity={index%3===0 ? '.12' : '.055'} />}
     <Sill face={face}/>
     {ruined&&<path d={line(face,[[.2,.05],[.55,.37],[.33,.66],[.75,.96]])} fill="none" stroke="#a58e77" strokeWidth=".75"/>}
   </g>;
@@ -257,6 +258,7 @@ function BuildingFace({face,floors,bays,segment,profile}:{face:Face;floors:numbe
   const windowBays=body.windows==='ribbon'?Math.max(2,Math.floor(bays/2)):bays;
   return <g className={'campus-mass-face campus-mass-face--'+segment} data-facade-segment={segment}>
     <path d={path(face,true)} fill={side?'#030c11':'#09161a'} stroke={side?'#8ca69e':'#c0c8b7'} strokeWidth="1.05"/>
+    <path d={path(face,true)} fill={side?'url(#campus-wall-shade)':'url(#campus-wall-sun)'}/>
     <Masonry face={face} skin={body.skin}/><FacadeCourses face={face} floors={floors} bays={windowBays} skin={body.skin}/>
     {Array.from({length:floors},(_,row)=>{
       if(body.arcade&&row===floors-1)return null;

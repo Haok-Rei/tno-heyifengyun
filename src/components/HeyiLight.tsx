@@ -1,3 +1,5 @@
+import { HEYI_MILESTONES, campusDailyPP } from '../engine/heyiRewards';
+import CampusSky from './CampusSky';
 import { Preview } from './FocusHoverCard';
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from 'react';
 import { X } from 'lucide-react';
@@ -6,7 +8,7 @@ import { getHeyiLightSnapshot, type HeyiZone } from '../engine/heyiLight';
 import HeyiLightSpirit from './HeyiLightSpirit';
 import CampusPhotoAlbum from './CampusPhotoAlbum';
 import HeyiInstrument from './HeyiInstrument';
-import { CAMPUS_PANORAMAS, getCampusPhotoId, type CampusPhotoId } from '../config/campusPanoramas';
+import { type CampusPhotoId } from '../config/campusPanoramas';
 import './heyiLight.css';
 import {CampusBuilding,CampusEntrance,CampusGatehouse,getStructureProfile} from './CampusStructures';
 import './campusStructures.css';
@@ -49,8 +51,8 @@ function Person({ x, y, teacher = false, tired = false, stride = 0, active, snap
       onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();onZone(zone,{x,y:y-35});}}} />
   </g>;
 }
-function Scene({ panorama, markerLayer, snapshot, chapter, branch, month, viewBox, active, onZone, onPointer }: {
-  panorama: string; markerLayer: (el: SVGGElement | null) => void; snapshot: Snapshot; chapter: CampusChapter; branch: CampusBranch; month: number; viewBox: string; active: HeyiZone | null;
+function Scene({ markerLayer, snapshot, chapter, branch, month, viewBox, active, onZone, onPointer }: {
+  markerLayer: (el: SVGGElement | null) => void; snapshot: Snapshot; chapter: CampusChapter; branch: CampusBranch; month: number; viewBox: string; active: HeyiZone | null;
   onZone: (zone: HeyiZone | null, anchor?: Point) => void;
   onPointer: (event: PointerEvent<SVGElement>, zone: HeyiZone) => void;
 }) {
@@ -59,7 +61,7 @@ function Scene({ panorama, markerLayer, snapshot, chapter, branch, month, viewBo
   const observation={snapshot,active,onZone,onPointer};
   return <svg className="heyi-light-v2__scene" viewBox={viewBox} preserveAspectRatio="xMidYMid meet" role="group" aria-label={'合肥一中校门：'+snapshot.headline}>
     <rect x="-500" width="2200" height="700" fill="#020b10" />
-    <image href={panorama} width="1200" height="700" opacity=".56" preserveAspectRatio="xMidYMid slice" />
+    <CampusSky mood={mood} />
     <CampusGround observation={observation}/>
     <CampusBuilding profile={profile} observation={observation}/>
     <CampusEdges observation={observation}/>
@@ -80,7 +82,6 @@ export default function HeyiLight({ state, onClose, onReadPhoto }: Props) {
   const artScene = getCampusArtScene(state,snapshot);
   const chapter = getCampusArtChapter(state, artScene);
   const branch = getCampusArtBranch(state);
-  const panorama = CAMPUS_PANORAMAS[getCampusPhotoId(state)];
   const [markerLayer,setMarkerLayer] = useState<SVGGElement | null>(null);
   const [selectedZone, setSelectedZone] = useState<HeyiZone>('gate');
   const [active, setActive] = useState<HeyiZone | null>(null);
@@ -133,7 +134,7 @@ export default function HeyiLight({ state, onClose, onReadPhoto }: Props) {
     </header>
     <div className="heyi-observation-layout">
       <div ref={sceneRef} className="heyi-light-v2__scene-wrap">
-        <Scene panorama={panorama} markerLayer={setMarkerLayer} snapshot={artScene} chapter={chapter} branch={branch} month={state.date.getMonth()} viewBox="0 0 1200 700" active={active} onZone={onZone} onPointer={onPointer} />
+        <Scene markerLayer={setMarkerLayer} snapshot={artScene} chapter={chapter} branch={branch} month={state.date.getMonth()} viewBox="0 0 1200 700" active={active} onZone={onZone} onPointer={onPointer} />
         <CampusPhotoAlbum photos={state.campusPhotos ?? []} onRead={onReadPhoto} markerLayer={markerLayer} />
         {active && sceneRef.current && <Preview anchor={sceneRef.current} point={point} dismiss={()=>setActive(null)}><div className="heyi-light-v2__tooltip" role="status" style={{
           left: Math.min(point.x + 18, Math.max(8, (sceneRef.current?.clientWidth ?? 600) - 284)),
@@ -155,6 +156,9 @@ export default function HeyiLight({ state, onClose, onReadPhoto }: Props) {
         <div className="heyi-observation__detail" aria-live="polite" data-tone={zone.tone}>
           <h4>{zone.label}<span>{zone.status}</span></h4><p>{zone.description}</p>
         </div>
+        <details className="heyi-milestones"><summary>校园协作 · 每日政治点数 +{campusDailyPP(state.heyiLightValue).toFixed(2)}</summary>
+          {HEYI_MILESTONES.map(m => <p key={m.threshold}>{m.threshold} · {m.title}　{state.flags['heyi_milestone_'+m.threshold] ? '已收录' : '政治点数 +'+m.pp+(m.stability ? '，稳定度 +'+m.stability : '')}</p>)}
+        </details>
       </aside>
     </div>
   </section>;

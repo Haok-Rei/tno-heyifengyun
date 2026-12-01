@@ -10,6 +10,7 @@
 
 import { GameState, SuperEventData, NationalSpirit } from '../types';
 import { LAWS, LAW_CATEGORIES, getLawSystem } from '../data/laws';
+import { campusDailyPP } from './heyiRewards';
 import { getPaperUpkeep } from './campaignStats';
 
 // ============================================================
@@ -131,7 +132,7 @@ export function calculateModifiers(state: GameState): {
   modifiers: ModifierValues;
   updatedSpirits: NationalSpirit[];
 } {
-  let ppMod = 1.0;
+  let ppMod = 1 + campusDailyPP(state.heyiLightValue);
   let stabMod = 0;
   let ssMod = 0;
   let tprMod = 0;
@@ -467,6 +468,7 @@ export function calculateModifierBreakdown(state: GameState): ModifierEntry[] {
 
   // 基础产出（仅 PP）
   add('pp', '基础产出', 1.0);
+  add('pp', '合一之光 · 校园协作', campusDailyPP(state.heyiLightValue));
 
   // 领袖加成
   switch (state.leader.name) {

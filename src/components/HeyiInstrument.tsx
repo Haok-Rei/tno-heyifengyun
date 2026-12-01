@@ -26,15 +26,16 @@ export default function HeyiInstrument({ value, target, history, date }: Props) 
   const monthDay = (d: Date) => (d.getMonth() + 1) + '/' + d.getDate();
   const tint = value < 25 ? '#e59079' : value < 48 ? '#deb47b' : '#a6d8c5';
   return <div className="heyi-instrument" style={{ '--needle-color': tint } as CSSProperties}>
-    <div className="heyi-dial" role="meter" aria-label="合一值" aria-valuemin={0} aria-valuemax={100} aria-valuenow={value}>
+    <div className="heyi-dial" role="meter" aria-label="合一值" aria-valuemin={0} aria-valuemax={100} aria-valuenow={value} aria-valuetext={value.toFixed(1) + '，菱标为长期趋向 ' + target.toFixed(1)}>
       <svg viewBox="0 0 100 60" aria-hidden="true">
         <path d="M8 50a42 42 0 0 1 84 0" fill="none" stroke="#334945" strokeWidth="5" />
         <path d="M8 50a42 42 0 0 1 84 0" pathLength="100" fill="none" stroke="currentColor" strokeWidth="3" strokeDasharray={value + ' 100'} />
         {Array.from({length:21}, (_,i) => <path key={i} d={i%5===0 ? 'M9 50h7' : 'M9 50h3'} transform={'rotate(' + i*9 + ' 50 50)'} stroke="#b1b7a5" />)}
+        <path d="M5 50l4-3 4 3-4 3Z" fill="#ffba70" stroke="#30231b" strokeWidth=".6" transform={'rotate(' + target*1.8 + ' 50 50)'} />
         <g className="heyi-dial__needle" style={{transform:'rotate(' + value * 1.8 + 'deg)'}}><path d="M13 50l39-2v4Z" fill="#f1dab1" /></g>
         <circle cx="50" cy="50" r="4" fill="#ccbb90" /><text x="7" y="59">0</text><text x="77" y="59">100</text>
       </svg>
-      <div><small>合一值</small><strong>{value.toFixed(1)}</strong><em>趋向 {target.toFixed(1)}</em></div>
+      <div><small>合一值</small><strong>{value.toFixed(1)}</strong><span className="heyi-index-track" aria-hidden="true"><i style={{width:value+'%'}} /></span><em>◆ 长期趋向</em></div>
     </div>
     <div className="heyi-trace">
       <header><span>{inspecting ? monthDay(cursorDay) + ' 读数' : '逐日走势'}</span><b>{inspecting ? readings[index].toFixed(2) : last ? (change > 0 ? '+' : '') + change.toFixed(2) : '首日读数'}</b></header>

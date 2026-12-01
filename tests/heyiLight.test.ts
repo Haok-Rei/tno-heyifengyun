@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { settleCampusMilestones, campusDailyPP } from '../src/engine/heyiRewards';
 import type { GameState } from '../src/types';
 import { advanceHeyiLight, getHeyiLightSnapshot, getHeyiLightTarget, getHeyiRoute, getHeyiSceneChanges, observeHeyiLight } from '../src/engine/heyiLight';
 import { isReminderDismissed, campaignDay } from '../src/engine/actionReminders';
@@ -101,4 +102,16 @@ test('value and target remain finite and inside 0–100 with malformed legacy da
   assert.ok(Number.isFinite(next));
   assert.ok(next >= 0 && next <= 100);
   assert.ok(getHeyiLightTarget(state) >= 0 && getHeyiLightTarget(state) <= 100);
+});
+
+test('campus milestones queue behind live events and never pay twice after loading', () => {
+  const state = makeState({heyiLightValue:70,activeEvent:{id:'ongoing',title:'会议',description:'开会'},activeStoryEvents:[]});
+  const settled = settleCampusMilestones(state);
+  assert.equal(settled.activeEvent?.id,'ongoing');
+  assert.equal(settled.activeStoryEvents.length,3);
+  assert.equal(settled.stats.pp,75);
+  assert.equal(settled.stats.stab,55);
+  const loaded = JSON.parse(JSON.stringify(settled));
+  assert.equal(settleCampusMilestones(loaded),loaded);
+  assert.deepEqual([59.99,60,69.99,70].map(campusDailyPP),[0,.15,.15,.30]);
 });
