@@ -1,4 +1,4 @@
-import { HEYI_MILESTONES, campusDailyPP } from '../engine/heyiRewards';
+import { campusMilestones, campusDailyPP } from '../engine/heyiRewards';
 import CampusSky from './CampusSky';
 import { Preview } from './FocusHoverCard';
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from 'react';
@@ -61,7 +61,7 @@ function Scene({ markerLayer, snapshot, chapter, branch, month, viewBox, active,
   const observation={snapshot,active,onZone,onPointer};
   return <svg className="heyi-light-v2__scene" viewBox={viewBox} preserveAspectRatio="xMidYMid meet" role="group" aria-label={'合肥一中校门：'+snapshot.headline}>
     <rect x="-500" width="2200" height="700" fill="#020b10" />
-    <CampusSky mood={mood} />
+    <CampusSky mood={mood} route={route} branch={branch} chapter={chapter} />
     <CampusGround observation={observation}/>
     <CampusBuilding profile={profile} observation={observation}/>
     <CampusEdges observation={observation}/>
@@ -157,7 +157,7 @@ export default function HeyiLight({ state, onClose, onReadPhoto }: Props) {
           <h4>{zone.label}<span>{zone.status}</span></h4><p>{zone.description}</p>
         </div>
         <details className="heyi-milestones"><summary>校园协作 · 每日政治点数 +{campusDailyPP(state.heyiLightValue).toFixed(2)}</summary>
-          {HEYI_MILESTONES.map(m => <p key={m.threshold}>{m.threshold} · {m.title}　{state.flags['heyi_milestone_'+m.threshold] ? '已收录' : '政治点数 +'+m.pp+(m.stability ? '，稳定度 +'+m.stability : '')}</p>)}
+          {campusMilestones(state).map(m => <p key={m.id}>{m.falling?'≤':'≥'}{m.threshold} · {m.title}　{state.flags[m.id] ? '已收录' : m.reward}</p>)}
         </details>
       </aside>
     </div>

@@ -108,10 +108,20 @@ test('campus milestones queue behind live events and never pay twice after loadi
   const state = makeState({heyiLightValue:70,activeEvent:{id:'ongoing',title:'会议',description:'开会'},activeStoryEvents:[]});
   const settled = settleCampusMilestones(state);
   assert.equal(settled.activeEvent?.id,'ongoing');
-  assert.equal(settled.activeStoryEvents.length,3);
+  assert.equal(settled.activeStoryEvents.length,5);
   assert.equal(settled.stats.pp,75);
   assert.equal(settled.stats.stab,55);
   const loaded = JSON.parse(JSON.stringify(settled));
   assert.equal(settleCampusMilestones(loaded),loaded);
   assert.deepEqual([59.99,60,69.99,70].map(campusDailyPP),[0,.15,.15,.30]);
+});
+
+test('a siege unlocks falling milestones while other route rewards stay locked', () => {
+  const state = makeState({ currentFocusTree:'treeA_pan_despair', heyiLightValue:35 });
+  const settled = settleCampusMilestones(state);
+  assert.equal(settled.stats.ss,52);
+  assert.equal(settled.stats.stab,52);
+  assert.equal(settled.activeEvent?.id,'heyi_despair_44');
+  assert.equal(settled.activeStoryEvents[0].id,'heyi_despair_35');
+  assert.equal(settleCampusMilestones(settled),settled);
 });
