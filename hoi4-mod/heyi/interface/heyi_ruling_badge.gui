@@ -3,6 +3,14 @@ guiTypes = {
         name = "heyi_ruling_badge"
         position = { x = 12 y = 260 }
         size = { width = 46 height = 44 }
+        iconType = { name = "doctrine_jidi_corporate_utopia" spriteType = "GFX_leader_capital" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_jidi_corporate_utopia" }
+        iconType = { name = "doctrine_jidi_monopoly" spriteType = "GFX_leader_capital" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_jidi_monopoly" }
+        iconType = { name = "doctrine_jidi_establish_committee" spriteType = "GFX_leader_capital" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_jidi_establish_committee" }
+        iconType = { name = "doctrine_ultimate_master_teacher" spriteType = "GFX_leader_teacher_rod" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_ultimate_master_teacher" }
+        iconType = { name = "doctrine_gx_dual_engine_sync" spriteType = "GFX_leader_cyber" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_gx_dual_engine_sync" }
+        iconType = { name = "doctrine_gx_cyber_bootstrap" spriteType = "GFX_leader_cyber" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_gx_cyber_bootstrap" }
+        iconType = { name = "doctrine_sole_helmsman" spriteType = "GFX_leader_purge" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_sole_helmsman" }
+        iconType = { name = "doctrine_commune_federation_charter" spriteType = "GFX_leader_commune" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_commune_federation_charter" }
         iconType = { name = "badge_frame" spriteType = "GFX_heyi_badge_plaque" scale = 1.28 alwaystransparent = yes }
         iconType = { name = "leader_guard_compact" spriteType = "GFX_leader_guard_compact" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_guard_compact" }
         iconType = { name = "leader_campus" spriteType = "GFX_leader_campus" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_doctrine_campus" }

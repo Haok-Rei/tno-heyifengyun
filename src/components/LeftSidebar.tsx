@@ -76,14 +76,14 @@ export default function LeftSidebar({ state, hireAdvisor, dismissAdvisor, cancel
     const startAngle = currentAngle;
     currentAngle += percentage;
     const dossier = getFactionDossier(state, key);
-    return { key, doctrine: getLeaderDoctrine(key, dossier.leader, dossier), percentage, startAngle, color: FACTION_COLORS[key] ?? '#a1a1aa', dossier };
+    return { key, doctrine: getLeaderDoctrine(key, dossier.leader, dossier, state), percentage, startAngle, color: FACTION_COLORS[key] ?? '#a1a1aa', dossier };
   });
 
   const conicGradient = totalIdeology > 0 ? `conic-gradient(${pieSegments.map(s => `${s.color} ${s.startAngle}% ${s.startAngle + s.percentage}%`).join(', ')})` : '#394144';
   const leadingFaction = pieSegments[0];
   const rulingKey = state.leader.ideology;
   const rulingFaction = getFactionDossier(state, rulingKey);
-  const doctrine = getLeaderDoctrine(rulingKey, state.leader.name, rulingFaction);
+  const doctrine = getLeaderDoctrine(rulingKey, state.leader.name, rulingFaction, state);
   const heyiLight = getHeyiLightSnapshot(state);
   const activeFocusNode = getFocusNodes(state.currentFocusTree).find(node => node.id === state.activeFocus?.id);
 
@@ -139,7 +139,7 @@ export default function LeftSidebar({ state, hireAdvisor, dismissAdvisor, cancel
                 placement="right"
                 content={
                   <div className="nation-faction-dossier" style={{ '--faction-accent': s.color } as React.CSSProperties}>
-                    <div className="nation-faction-dossier-heading"><img className="nation-faction-emblem" src={`${import.meta.env.BASE_URL}doctrine/${s.doctrine.id}.png`} alt="" /><div><strong>{s.dossier.name}</strong><p className="faction-doctrine">{s.doctrine.name}</p></div><span>{s.dossier.period}</span></div>
+                    <div className="nation-faction-dossier-heading"><img className="nation-faction-emblem" src={`${import.meta.env.BASE_URL}doctrine/${s.doctrine.id}.png`} alt="" /><div className="faction-dossier-titles"><strong>{s.dossier.name}</strong><p className="faction-doctrine">{s.doctrine.name}</p><span>{s.dossier.period}</span></div></div>
                     <div className="nation-faction-dossier-leader">
                       <img src={s.dossier.portraitDomain === 'advisor' ? getAdvisorPortraitUrl(s.dossier.portrait, s.dossier.portrait) : getLeaderPortraitUrl(s.dossier.portrait)} alt="" loading="lazy" />
                       <div><small>当前领导人</small><strong>{s.dossier.leader}</strong><span>{s.dossier.role}</span></div>

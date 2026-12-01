@@ -56,35 +56,107 @@
     "deconstructivism": "cinema"
   },
   "names": {
-    "campus": "校务建制主义",
-    "guard_compact": "校警共治思想",
-    "guard_rule": "护校训政主义",
-    "guard_front": "校防动员理论",
-    "trustee": "托管协商主义",
-    "security": "革命保卫思想",
-    "purge": "集中肃反主义",
+    "campus": "合一校规本位",
+    "guard_compact": "校长与护校队共治",
+    "guard_rule": "吴福军式铁腕",
+    "guard_front": "行政楼防线",
+    "trustee": "封氏旧制",
+    "security": "保卫革命论",
+    "purge": "吕波汉肃反路线",
     "red_toad": "红蛤先锋主义",
-    "toad_front": "红蛤联防思想",
-    "toad_orthodox": "红蛤正统主义",
-    "toad_network": "地下组织理论",
-    "commune": "公社自治主义",
-    "reform": "校园自由主义",
-    "coalition": "联合改革主义",
-    "parliament": "议会民主主义",
-    "b3_defense": "学生联防思想",
-    "rebuild": "协商重建理论",
-    "network": "学生自治主义",
-    "faculty": "教员保守主义",
-    "teacher_rod": "名师训导主义",
-    "market": "教辅市场主义",
-    "capital": "契约治校理论",
-    "cinema": "礼堂解构主义",
-    "cyber": "赛博解构主义",
-    "exam": "应试优先主义",
-    "mutual": "学习互助思想",
-    "exam_reform": "做题改良理论",
+    "toad_front": "B3联防纲领",
+    "toad_orthodox": "王照凯路线",
+    "toad_network": "地下红蛤",
+    "commune": "豪邦公社思想",
+    "reform": "学生会自治纲领",
+    "coalition": "潘仁越联合纲领",
+    "parliament": "学生议会宪政",
+    "b3_defense": "围城自治纲领",
+    "rebuild": "校园和解纲领",
+    "network": "自治联络网纲领",
+    "faculty": "讲台保守主义",
+    "teacher_rod": "杨玉乐思想",
+    "market": "教辅市场派纲领",
+    "capital": "安资斯坦",
+    "cinema": "礼堂迷因政治",
+    "cyber": "赛博娱乐主义",
+    "exam": "分数本位论",
+    "mutual": "书桌自治",
+    "exam_reform": "做题改良论",
     "vacant": "当局空缺",
     "anarchy": "自由联合主义",
     "philosophy": "网络批判理论"
-  }
+  },
+  "milestones": [
+    [
+      "封安祥",
+      "jidi_tree",
+      "jidi_corporate_utopia",
+      "及第企业乌托邦",
+      "capital"
+    ],
+    [
+      "封安祥",
+      "jidi_tree",
+      "jidi_monopoly",
+      "及第垄断资本主义",
+      "capital"
+    ],
+    [
+      "封安祥",
+      "jidi_tree",
+      "jidi_establish_committee",
+      "联合托管纲领",
+      "market"
+    ],
+    [
+      "杨玉乐",
+      "treeB",
+      "ultimate_master_teacher",
+      "杨玉乐特级教条",
+      "teacher_rod"
+    ],
+    [
+      "狗熊",
+      "gouxiong_tree",
+      "gx_dual_engine_sync",
+      "礼堂双轨制",
+      "cyber"
+    ],
+    [
+      "狗熊",
+      "gouxiong_tree",
+      "gx_cyber_bootstrap",
+      "赛博解构论",
+      "cyber"
+    ],
+    [
+      "王照凯",
+      "treeA_true_left",
+      "true_left_consolidation",
+      "王照凯先锋队思想",
+      "toad_orthodox"
+    ],
+    [
+      "潘仁越",
+      "treeA_pan",
+      "first_democratic_election",
+      "潘仁越议会纲领",
+      "parliament"
+    ],
+    [
+      "吕波汉",
+      "treeA_lu_bohan",
+      "sole_helmsman",
+      "唯一舵手论",
+      "purge"
+    ],
+    [
+      "豪邦",
+      "treeA_haobang",
+      "commune_federation_charter",
+      "公社联邦论",
+      "commune"
+    ]
+  ]
 }

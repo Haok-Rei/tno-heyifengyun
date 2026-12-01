@@ -4,7 +4,7 @@
 .nation-leader-identity { display:flex; flex-direction:column; align-items:center; width:100%; }
 .nation-leader-section .nation-leader-portrait { width:122px; max-width:100%; aspect-ratio:3/4; box-shadow:0 3px 15px #000c; }
 .nation-leader-name { width:122px; max-width:100%; margin-top:4px; padding:4px 3px; font-size:12px; line-height:1.25; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.nation-ideology-section { min-width:0; }
+.nation-ideology-section { min-width:0; display:flex; flex-direction:column; }
 .nation-ideology-heading { display:flex; justify-content:space-between; align-items:baseline; gap:4px; padding-bottom:4px; margin-bottom:5px; border-bottom:1px solid #5c5446; color:#d9d1c1; font-size:11px; font-weight:700; white-space:nowrap; }
 .nation-ideology-heading small { color:#87928e; font-size:8px; font-weight:400; }
 .nation-ideology-layout { display:flex; align-items:center; gap:8px; margin-bottom:9px; }
@@ -126,5 +126,10 @@
 .nation-module--cabinet .nation-advisor-empty { min-height: 88px; }
 
 .nation-ruling-plaque { flex-direction:column; justify-content:center; gap:0; padding:3px 1px 5px; text-align:center; }
-.nation-ruling-plaque strong,.nation-ruling-plaque small { white-space:nowrap; }
+.nation-ruling-plaque strong { overflow-wrap:anywhere; } .nation-ruling-plaque small { white-space:nowrap; }
 .nation-faction-dossier .faction-doctrine { margin:2px 0 0; font-size:11px; color:#dacaab; }
+
+.nation-leader-section > div:has(.nation-ruling-plaque) { margin-top:auto; }
+.nation-ideology-list { flex:1; grid-auto-rows:minmax(min-content,1fr); }
+.nation-faction-row { height:100%; }
+.faction-dossier-titles { margin-inline-start:auto; text-align:right; }
