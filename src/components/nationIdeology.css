@@ -13,7 +13,7 @@
 .nation-ideology-lead { min-width:0; display:flex; flex-direction:column; gap:4px; color:#8f9e99; font-size:9px; }
 .nation-ruling-plaque { box-sizing:border-box; width:128px; max-width:100%; margin:4px auto 0; display:flex; gap:5px; align-items:center; min-height:38px; padding:2px 5px; background:linear-gradient(115deg,#302d24,#191d1c); border:1px solid #70634c; box-shadow:inset 0 0 0 2px #222420; cursor:help; }
 .nation-ruling-plaque:focus-visible { outline:2px solid #d7bf88; }
-.nation-ruling-plaque img { width:32px; height:32px; object-fit:contain; flex:none; }
+.nation-ruling-plaque img { width:clamp(42px,4vw,56px); height:auto; aspect-ratio:1; object-fit:contain; flex:none; }
 .nation-ruling-plaque small,.nation-ruling-plaque strong { display:block; line-height:1.35; }
 .nation-ruling-plaque small,.ruling-dossier small { color:#b2afa0; font-size:9px; }
 .nation-ruling-plaque strong { font-size:11px; color:#eee0bc; }
@@ -25,7 +25,7 @@
 .nation-ideology-chart,.nation-ideology-ring { border-radius:50% !important; }
 .nation-ideology-list { display: grid; gap: 1px; min-width: 0; }
 .nation-ideology-list > div { min-width: 0; }
-.nation-faction-row { position: relative; min-height: 18px; display: grid; grid-template-columns: 22px minmax(0,1fr) 27px; align-items: center; gap: 5px; padding: 1px 2px 2px; border-bottom: 1px solid #55575180; color: #c2c9c2; cursor: help; transition: background .12s, color .12s; }
+.nation-faction-row { position: relative; min-height: 18px; display: grid; grid-template-columns: minmax(0,1fr) 27px; align-items: center; gap: 5px; padding: 1px 2px 2px; border-bottom: 1px solid #55575180; color: #c2c9c2; cursor: help; transition: background .12s, color .12s; }
 .nation-faction-row::after { content: ''; position: absolute; bottom: -1px; left: 0; height: 2px; width: var(--faction-share); max-width: 100%; background: var(--faction-accent); opacity: .58; }
 .nation-faction-row:hover { background: #ffffff10; color: #fff0d6; }
 .nation-faction-row:hover::after { opacity: 1; }
@@ -34,7 +34,9 @@
 .nation-faction-row strong { justify-self: end; color: #e2d9c8; font: 700 9px Consolas, monospace; }
 .nation-faction-dossier { --faction-accent: #bbaa84; padding: 12px; border: 1px solid #756d5c; border-left: 3px solid var(--faction-accent); background: linear-gradient(140deg, #242928, #111718 70%); color: #d8d7ce; box-shadow: 0 12px 30px #000d; }
 .nation-faction-dossier-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 9px; padding-bottom: 6px; border-bottom: 1px solid #5a5c55; }
-.nation-faction-dossier-heading strong { color: var(--faction-accent); font-size: 14px; }
+.nation-faction-dossier-heading .nation-faction-emblem { width:46px; height:46px; object-fit:contain; }
+.nation-faction-dossier-heading { align-items:center; }
+.nation-faction-dossier-heading strong { flex:1; color: var(--faction-accent); font-size: 14px; }
 .nation-faction-dossier-heading span { color: #9caaa4; font-size: 9px; text-align: right; }
 .nation-faction-dossier-leader { display: flex; gap: 10px; align-items: center; margin-bottom: 10px; }
 .nation-faction-dossier-leader img { width: 55px; height: 65px; flex: none; object-fit: cover; object-position: center 24%; border: 1px solid #867a64; filter: grayscale(.78) sepia(.18) contrast(1.14); }

@@ -1,42 +1,42 @@
 guiTypes = {
     containerWindowType = {
         name = "heyi_ruling_badge"
-        position = { x = 18 y = 263 }
-        size = { width = 36 height = 34 }
-        iconType = { name = "badge_frame" spriteType = "GFX_heyi_badge_plaque" alwaystransparent = yes }
-        iconType = { name = "conservatism_badge" spriteType = "GFX_ideology_conservatism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_conservatism" }
-        iconType = { name = "liberalism_badge" spriteType = "GFX_ideology_liberalism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_liberalism" }
-        iconType = { name = "socialism_badge" spriteType = "GFX_ideology_socialism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_socialism" }
-        iconType = { name = "populism_badge" spriteType = "GFX_ideology_populism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_populism" }
-        iconType = { name = "democratic_badge" spriteType = "GFX_ideology_democratic_group" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_democratic" }
-        iconType = { name = "red_toad_badge" spriteType = "GFX_heyi_badge_red_toad" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_red_toad" }
-        iconType = { name = "marxism_badge" spriteType = "GFX_ideology_marxism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_marxism" }
-        iconType = { name = "leninism_badge" spriteType = "GFX_ideology_leninism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_leninism" }
-        iconType = { name = "stalinism_badge" spriteType = "GFX_ideology_stalinism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_stalinism" }
-        iconType = { name = "anti_revisionism_badge" spriteType = "GFX_ideology_anti_revisionism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_anti_revisionism" }
-        iconType = { name = "anarchist_communism_badge" spriteType = "GFX_ideology_anarchist_communism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_anarchist_communism" }
-        iconType = { name = "buddhist_socialism_badge" spriteType = "GFX_ideology_buddhist_socialism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_buddhist_socialism" }
-        iconType = { name = "communism_badge" spriteType = "GFX_ideology_communism_group" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_communism" }
-        iconType = { name = "teacher_rod_badge" spriteType = "GFX_heyi_badge_teacher_rod" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_teacher_rod" }
-        iconType = { name = "nazism_badge" spriteType = "GFX_ideology_nazism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_nazism" }
-        iconType = { name = "gen_nazism_badge" spriteType = "GFX_ideology_gen_nazism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_gen_nazism" }
-        iconType = { name = "fascism_ideology_badge" spriteType = "GFX_ideology_fascism_ideology" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_fascism_ideology" }
-        iconType = { name = "falangism_badge" spriteType = "GFX_ideology_falangism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_falangism" }
-        iconType = { name = "rexism_badge" spriteType = "GFX_ideology_rexism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_rexism" }
-        iconType = { name = "emperor_fascism_badge" spriteType = "GFX_ideology_emperor_fascism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_emperor_fascism" }
-        iconType = { name = "fascism_badge" spriteType = "GFX_ideology_fascism_group" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_fascism" }
-        iconType = { name = "despotism_badge" spriteType = "GFX_ideology_despotism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_despotism" }
-        iconType = { name = "oligarchism_badge" spriteType = "GFX_ideology_oligarchism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_oligarchism" }
-        iconType = { name = "anarchism_badge" spriteType = "GFX_ideology_anarchism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_anarchism" }
-        iconType = { name = "moderatism_badge" spriteType = "GFX_ideology_moderatism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_moderatism" }
-        iconType = { name = "centrism_badge" spriteType = "GFX_ideology_centrism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_centrism" }
-        iconType = { name = "japan_militarism_ideology_badge" spriteType = "GFX_ideology_japan_militarism_ideology" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_japan_militarism_ideology" }
-        iconType = { name = "neutrality_badge" spriteType = "GFX_ideology_neutrality_group" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_neutrality" }
-        iconType = { name = "heyi_anarcho_capitalism_badge" spriteType = "GFX_ideology_heyi_anarcho_capitalism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_heyi_anarcho_capitalism" }
-        iconType = { name = "anarcho_capitalism_badge" spriteType = "GFX_ideology_anarcho_capitalism_group" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_anarcho_capitalism" }
-        iconType = { name = "heyi_deconstructivism_badge" spriteType = "GFX_ideology_heyi_deconstructivism" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_heyi_deconstructivism" }
-        iconType = { name = "deconstructivism_badge" spriteType = "GFX_ideology_deconstructivism_group" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_deconstructivism" }
-        iconType = { name = "heyi_test_taking_badge" spriteType = "GFX_ideology_heyi_test_taking" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_heyi_test_taking" }
-        iconType = { name = "test_taking_badge" spriteType = "GFX_ideology_test_taking_group" position = { x = 3 y = 2 } scale = 0.44 pdx_tooltip = "heyi_badge_info_test_taking" }
+        position = { x = 12 y = 260 }
+        size = { width = 46 height = 44 }
+        iconType = { name = "badge_frame" spriteType = "GFX_heyi_badge_plaque" scale = 1.28 alwaystransparent = yes }
+        iconType = { name = "conservatism_badge" spriteType = "GFX_ideology_conservatism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_conservatism" }
+        iconType = { name = "liberalism_badge" spriteType = "GFX_ideology_liberalism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_liberalism" }
+        iconType = { name = "socialism_badge" spriteType = "GFX_ideology_socialism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_socialism" }
+        iconType = { name = "populism_badge" spriteType = "GFX_ideology_populism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_populism" }
+        iconType = { name = "democratic_badge" spriteType = "GFX_ideology_democratic_group" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_democratic" }
+        iconType = { name = "red_toad_badge" spriteType = "GFX_heyi_badge_red_toad" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_red_toad" }
+        iconType = { name = "marxism_badge" spriteType = "GFX_ideology_marxism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_marxism" }
+        iconType = { name = "leninism_badge" spriteType = "GFX_ideology_leninism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_leninism" }
+        iconType = { name = "stalinism_badge" spriteType = "GFX_ideology_stalinism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_stalinism" }
+        iconType = { name = "anti_revisionism_badge" spriteType = "GFX_ideology_anti_revisionism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_anti_revisionism" }
+        iconType = { name = "anarchist_communism_badge" spriteType = "GFX_ideology_anarchist_communism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_anarchist_communism" }
+        iconType = { name = "buddhist_socialism_badge" spriteType = "GFX_ideology_buddhist_socialism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_buddhist_socialism" }
+        iconType = { name = "communism_badge" spriteType = "GFX_ideology_communism_group" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_communism" }
+        iconType = { name = "teacher_rod_badge" spriteType = "GFX_heyi_badge_teacher_rod" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_teacher_rod" }
+        iconType = { name = "nazism_badge" spriteType = "GFX_ideology_nazism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_nazism" }
+        iconType = { name = "gen_nazism_badge" spriteType = "GFX_ideology_gen_nazism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_gen_nazism" }
+        iconType = { name = "fascism_ideology_badge" spriteType = "GFX_ideology_fascism_ideology" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_fascism_ideology" }
+        iconType = { name = "falangism_badge" spriteType = "GFX_ideology_falangism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_falangism" }
+        iconType = { name = "rexism_badge" spriteType = "GFX_ideology_rexism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_rexism" }
+        iconType = { name = "emperor_fascism_badge" spriteType = "GFX_ideology_emperor_fascism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_emperor_fascism" }
+        iconType = { name = "fascism_badge" spriteType = "GFX_ideology_fascism_group" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_fascism" }
+        iconType = { name = "despotism_badge" spriteType = "GFX_ideology_despotism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_despotism" }
+        iconType = { name = "oligarchism_badge" spriteType = "GFX_ideology_oligarchism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_oligarchism" }
+        iconType = { name = "anarchism_badge" spriteType = "GFX_ideology_anarchism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_anarchism" }
+        iconType = { name = "moderatism_badge" spriteType = "GFX_ideology_moderatism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_moderatism" }
+        iconType = { name = "centrism_badge" spriteType = "GFX_ideology_centrism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_centrism" }
+        iconType = { name = "japan_militarism_ideology_badge" spriteType = "GFX_ideology_japan_militarism_ideology" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_japan_militarism_ideology" }
+        iconType = { name = "neutrality_badge" spriteType = "GFX_ideology_neutrality_group" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_neutrality" }
+        iconType = { name = "heyi_anarcho_capitalism_badge" spriteType = "GFX_ideology_heyi_anarcho_capitalism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_heyi_anarcho_capitalism" }
+        iconType = { name = "anarcho_capitalism_badge" spriteType = "GFX_ideology_anarcho_capitalism_group" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_anarcho_capitalism" }
+        iconType = { name = "heyi_deconstructivism_badge" spriteType = "GFX_ideology_heyi_deconstructivism" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_heyi_deconstructivism" }
+        iconType = { name = "deconstructivism_badge" spriteType = "GFX_ideology_deconstructivism_group" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_deconstructivism" }
+        iconType = { name = "heyi_test_taking_badge" spriteType = "GFX_ideology_heyi_test_taking" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_heyi_test_taking" }
+        iconType = { name = "test_taking_badge" spriteType = "GFX_ideology_test_taking_group" position = { x = 3 y = 2 } scale = 0.58 pdx_tooltip = "heyi_badge_info_test_taking" }
     }
 }

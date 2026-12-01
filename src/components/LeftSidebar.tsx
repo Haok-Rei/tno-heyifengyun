@@ -140,7 +140,7 @@ export default function LeftSidebar({ state, hireAdvisor, dismissAdvisor, cancel
                 placement="right"
                 content={
                   <div className="nation-faction-dossier" style={{ '--faction-accent': s.color } as React.CSSProperties}>
-                    <div className="nation-faction-dossier-heading"><strong>{s.dossier.name}</strong><span>{s.dossier.period}</span></div>
+                    <div className="nation-faction-dossier-heading"><img className="nation-faction-emblem" src={`${import.meta.env.BASE_URL}ideology/${s.key}.png`} alt="" /><strong>{s.dossier.name}</strong><span>{s.dossier.period}</span></div>
                     <div className="nation-faction-dossier-leader">
                       <img src={s.dossier.portraitDomain === 'advisor' ? getAdvisorPortraitUrl(s.dossier.portrait, s.dossier.portrait) : getLeaderPortraitUrl(s.dossier.portrait)} alt="" loading="lazy" />
                       <div><small>当前领导人</small><strong>{s.dossier.leader}</strong><span>{s.dossier.role}</span></div>
@@ -150,8 +150,7 @@ export default function LeftSidebar({ state, hireAdvisor, dismissAdvisor, cancel
                   </div>
                 }
               >
-                <div className="nation-faction-row" style={{ '--faction-accent': s.color, '--faction-share': `${s.percentage}%` } as React.CSSProperties}>
-                  <img className="nation-faction-emblem" src={`${import.meta.env.BASE_URL}ideology/${s.key}.png`} alt="" />
+                <div className="nation-faction-row" tabIndex={0} style={{ '--faction-accent': s.color, '--faction-share': `${s.percentage}%` } as React.CSSProperties}>
                   <span className="nation-faction-name">{s.dossier.name}</span>
                   <strong>{s.percentage.toFixed(0)}%</strong>
                 </div>

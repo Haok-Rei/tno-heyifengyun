@@ -1,0 +1,4 @@
+spriteTypes = {
+    spriteType = { name = "GFX_heyi_committee_echo_compromise" texturefile = "gfx/event_pictures/committee_echo_compromise.dds" }
+    spriteType = { name = "GFX_heyi_committee_echo_trial" texturefile = "gfx/event_pictures/committee_echo_trial.dds" }
+}

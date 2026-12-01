@@ -1,0 +1,130 @@
+{
+  "committee_b3_fortification_event": {
+    "action": "no-op",
+    "maze_score": 0.00033068783068783067
+  },
+  "committee_counter_infiltration_event": {
+    "action": "no-op",
+    "maze_score": 0.000992063492063492
+  },
+  "committee_echo_compromise": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "committee_echo_trial": {
+    "action": "degrid",
+    "maze_score": 0.0006677350427350427
+  },
+  "committee_exam_question_event": {
+    "action": "no-op",
+    "maze_score": 0.0006858710562414266
+  },
+  "committee_external_siege_event": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "committee_logistics_event": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "committee_student_charter_event": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "phase1_ban_books": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "phase1_echo_clubs": {
+    "action": "degrid",
+    "maze_score": 0.004540598290598291
+  },
+  "phase1_echo_handover": {
+    "action": "degrid",
+    "maze_score": 0.0008012820512820513
+  },
+  "phase1_faculty_rift": {
+    "action": "no-op",
+    "maze_score": 0.00037037037037037035
+  },
+  "phase1_jidi_deal": {
+    "action": "no-op",
+    "maze_score": 0.00037037037037037035
+  },
+  "phase1_october_exam": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "phase1_rally_classes": {
+    "action": "no-op",
+    "maze_score": 0.0003429355281207133
+  },
+  "phase1_yang_studio": {
+    "action": "no-op",
+    "maze_score": 0.0014814814814814814
+  },
+  "yang_desk_alumni_donation": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_anonymous_note": {
+    "action": "degrid",
+    "maze_score": 0.0008928571428571428
+  },
+  "yang_desk_buy_exams": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_contraband_list": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_destroy_books": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_health_scare": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_informant_report": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_mocking_letter": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_oath_rally": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_paper_authorship": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_parent_petition": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_pe_cancellation": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_standing_reading": {
+    "action": "no-op",
+    "maze_score": 0.0008928571428571428
+  },
+  "yang_desk_textbook_scandal": {
+    "action": "no-op",
+    "maze_score": 0.0004464285714285714
+  },
+  "yang_desk_tutoring_center": {
+    "action": "no-op",
+    "maze_score": 0.0
+  },
+  "yang_desk_young_teacher_quit": {
+    "action": "no-op",
+    "maze_score": 0.0
+  }
+}
